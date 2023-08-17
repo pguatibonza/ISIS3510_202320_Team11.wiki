@@ -15,7 +15,7 @@ Problem 4 :
 0. Contract
 1. Sprint 1 
 > 
-  * MS1
-  * MS2
-  * MS3
-  * MS4
+  * [MS1](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms1)
+  * [MS2](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms2)
+  * [MS3](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms3)
+  * [MS4](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms4)
