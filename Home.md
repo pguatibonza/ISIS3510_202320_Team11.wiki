@@ -4,8 +4,11 @@ team 11
 * Laura Isabela Martinez Galindo - l.martinezg@uniandes.edu.co - [ isamgalindo ]
 
 Problem 1 : Lack of a cheap/free and high quality expense and income tracker
+
 Problem 2 : Improper disposal of recyclable and reusable materials
+
 Problem 3 : Difficulties contacting truck owners(Truck Driver app)
+
 Problem 4 : Dificulties finding people to practice sports
 
 ***
