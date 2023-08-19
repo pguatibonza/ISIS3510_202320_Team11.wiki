@@ -6,13 +6,9 @@ This is an app that connects people who owns or have trucks and people or enterp
 
 -Truck Driver app  Pablo Guatibonza
 
-1. Interview Structure.
-
-2. Interview summary.
-[Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/89c505f8-0b89-42b4-aedf-4d705a8d219f)
-
-[Highlights](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/6f45f339-87f9-4f53-8c8b-2df88c377d6b)
-
+1. Interview Structure
+[Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/f25432f6-d652-4ef1-8ce4-acd2688e8b17)
+2. Interview summary
 3. "What, How, Why, Who" Metodology
 
 > * What? : Connect individuals who own heavy-duty cargo transportation vehicles with companies, factories, and individuals who need to move their cargo and ensure it reaches its destination safely. 
@@ -24,6 +20,9 @@ Income tracker: Laura Isabela Martinez
 This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
 
 1. Interview Structure
+[ Complete interview ] https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/fa1292f4-d6a8-4135-ac6e-ac23a5725edb
+[ Questions ] [questions.pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386754/questions.pdf)
+[ Transcript Spanish ]
 2. Interview Summary
 3. "What, How, Why, Who" Metodology
 
@@ -59,7 +58,7 @@ Martin Ubaque - Group Finder for sports
 This is an app that helps people to find group around campus to play sports with.
 
 1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
-2. [Full Interview](C:\Users\marti\Downloads\full_interview.ma4)
+2. 
 2. "What, How, Why, Who" Metodology
 
 > * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
