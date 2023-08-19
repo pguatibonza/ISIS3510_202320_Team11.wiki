@@ -28,7 +28,7 @@ This is an app that helps people to manage their incomes and expenses. For examp
 > * Why?: They forget the deadline of their payments that causes an increase in their debts.
 > * Who?: People that are starting their credit life and also, people that have been involved for a long a time.
 
-Juan Carlos Ferrer Echeverría
+Recyclable and reusable materials at the university (Juan Carlos Ferrer Echeverría)
 
 1. Interview structure:
 * During your high school and college´s studies, which where the actions taken by these two institutions for the waste reduction inside their campus? 
