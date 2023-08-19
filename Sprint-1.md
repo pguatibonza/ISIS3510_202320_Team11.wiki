@@ -7,8 +7,12 @@ This is an app that connects people who owns or have trucks and people or enterp
 -Truck Driver app  Pablo Guatibonza
 
 1. Interview Structure
-[Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/f25432f6-d652-4ef1-8ce4-acd2688e8b17)
+
 2. Interview summary
+[Full interview](https://https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/0b0e4eef-d003-4972-a3bb-d93769ef70c6)
+
+[Highlights](github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/f25432f6-d652-4ef1-8ce4-acd2688e8b17)
+
 3. "What, How, Why, Who" Metodology
 
 > * What? : Connect individuals who own heavy-duty cargo transportation vehicles with companies, factories, and individuals who need to move their cargo and ensure it reaches its destination safely. 
