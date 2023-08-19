@@ -6,6 +6,7 @@ This is an app that connects people who owns or have trucks and people or enterp
 -Truck Driver app  Pablo Guatibonza
 
 1. Interview Structure
+[Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/f25432f6-d652-4ef1-8ce4-acd2688e8b17)
 2. Interview summary
 3. "What, How, Why, Who" Metodology
 
