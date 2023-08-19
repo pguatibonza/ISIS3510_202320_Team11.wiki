@@ -16,7 +16,7 @@ This is an app that connects people who owns or have trucks and people or enterp
 > * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
 > * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
 
-- Income tracker: Laura Isabela Martinez
+Income tracker: Laura Isabela Martinez
 This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
 
 1. Interview Structure
@@ -50,6 +50,18 @@ Juan Carlos Ferrer Echeverría
 | 2 | | | | |
 | 3 | | | | | 
 | 4 | | | | | 
+
+Martin Ubaque - Group Finder for sports
+This is an app that helps people to find group around campus to play sports with.
+
+1. Interview Structure
+2. Interview Summary
+3. "What, How, Why, Who" Metodology
+
+> * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
+> * How?: They are worried about their responsibilities with the banks, such as credit cards, debts or bills payment.
+> * Why?: They forget the deadline of their payments that causes an increase in their debts.
+> * Who?: People that are starting their credit life and also, people that have been involved for a long a time.
 
 # MS3
 # MS4
