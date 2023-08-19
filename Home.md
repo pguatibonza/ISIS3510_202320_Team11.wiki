@@ -1,13 +1,12 @@
 team 11
 
 * Pablo Alejandro Guatibonza Briceño - p.guatibonza@uniandes.edu.co - [Pablo Guatibonza ](https://github.com/pguatibonza)
-* Laura Isabela Martinez Galindo - l.martinezg@uniandes.edu.co - [isamgalindo](https://github.com/isamgalindo)
+* Laura Isabela Martinez Galindo - l.martinezg@uniandes.edu.co - [isamgalindo]
 
-Problem 1 :
-Problem 2 :
-Problem 3 :
-Problem 4 :
-
+Problem 1 : Lack of a cheap/free and high quality expense and income tracker
+Problem 2 : Improper disposal of recyclable and reusable materials
+Problem 3 : Difficulties contacting truck owners(Truck Driver app)
+Problem 4 : Dificulties finding people to practice sports
 
 ***
 
