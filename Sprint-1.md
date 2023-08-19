@@ -1,5 +1,7 @@
 # MS1
 # MS2
+
+## 1. Problems choosen:
 - Truck Driver app 
 This is an app that connects people who owns or have trucks and people or enterprises that need to transport a material from one place to another. For example, a company of coal need to move its load from a place to another but they do not  have any contacts of any person who has a truck, so this is why the application is going to be very useful. This app will help to reactivate the economy, because nowadays there are a lot of people who owns trucks but do not get contacted to often, and also there are a lot of companies and invidual people who do not have the contact of truck drivers.
 
@@ -15,10 +17,7 @@ This is an app that connects people who owns or have trucks and people or enterp
 > * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
 > * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
 
-
-
-Laura Isabela Martinez
-- Income tracker:
+- Income tracker: Laura Isabela Martinez
 This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
 
 1. Interview Structure
@@ -30,19 +29,21 @@ This is an app that helps people to manage their incomes and expenses. For examp
 > * Why?: They forget the deadline of their payments that causes an increase in their debts.
 > * Who?: People that are starting their credit life and also, people that have been involved for a long a time.
 
-Martín Ubaque
-- Group finder for sports:
-This is an app that helps people to find other people who would like to do sports around the university.
+Juan Carlos Ferrer Echeverría
 
-1. Interview Structure: 
-2. Interview Summary
-3. "What, How, Why, Who" Metodology
+1. Interview structure:
+* During your high school and college´s studies, which where the actions taken by these two institutions for the waste reduction inside their campus? 
+* Were you involved in some of this waste reductions effort?
+* Why did you consider it is important for our society to implement material recycling and waste reductions measures?
+* How do you or your family manage waste and garbage at home?
+* In your major program, has it ever been considered recycling and waste reduction topics? 
+* How does the Tripple Bottom Line work? Could you bring an example?
 
-> * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
-> * How?: They are worried about their responsibilities with the banks, such as credit cards, debts or bills payment.
-> * Why?: They forget the deadline of their payments that causes an increase in their debts.
-> * Who?: People that are starting their credit life and also, people that have been involved for a long a time.
+2. Interview file and interview summary
+* Audio file of the interview: 
+* Interview highlights audio file: 
 
+3. "What, How, Why, Who" Methodology:
 
 # MS3
 # MS4
