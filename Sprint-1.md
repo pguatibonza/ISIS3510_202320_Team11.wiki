@@ -73,7 +73,7 @@ This is an app that helps people to find group around campus to play sports with
 2. "What, How, Why, Who" Metodology
 
 > * What?: People are sitting around the campus doing absolutely nothing.
-> * How?: They are worried about their responsibilities with the banks, such as credit cards, debts or bills payment.
+> * How?: They are doing nothing. They are bored and are suffering of boredom. They want to play sports but have no one to play with.
 > * Why?: They forget the deadline of their payments that causes an increase in their debts.
 > * Who?: People that are starting their credit life and also, people that have been involved for a long a time.
 
