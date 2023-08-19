@@ -35,12 +35,12 @@ This is an app that helps people to manage their incomes and expenses. For examp
 Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverría
 
 1. Interview structure:
-* During your high school and college´s studies, which where the actions taken by these two institutions for the waste reduction inside their campus? 
-* Were you involved in some of this waste reductions effort?
-* Why did you consider it is important for our society to implement material recycling and waste reductions measures?
-* How do you or your family manage waste and garbage at home?
-* In your major program, has it ever been considered recycling and waste reduction topics? 
-* How does the Triple Bottom Line work? Could you bring an example?
+* During your high school and college´s studies, which where the actions taken by these two institutions for the waste reduction inside their campus?: This questions is for understanding the interviewee environment education in her recent school experiences.
+* Were you involved in some of this waste reductions effort?: This question has the purpose of knowing the involvement level of the interviewee in the solution of the problem.
+* Why did you consider it is important for our society to implement material recycling and waste reductions measures?: This question has the purpose to understand the interviewee opinion of the implementation of the solution in our environment.
+* How do you or your family manage waste and garbage at home?: This question has the purpose of knowing the interviewee environmental care habits. 
+* In your major program, has it ever been considered recycling and waste reduction topics?: The purpose of this question is knowing if the actual major program of the interviewee implements the awareness of waste reduction and recycling. 
+* How does the Triple Bottom Line work? Could you bring an example?: This question has the purpose of knowing how a management method, which the interviewee has used before, implements environmental care measures. 
 
 2. Interview file and interview summary
 * Audio file of the interview: 
