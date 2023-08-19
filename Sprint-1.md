@@ -54,9 +54,8 @@ Juan Carlos Ferrer Echeverría
 Martin Ubaque - Group Finder for sports
 This is an app that helps people to find group around campus to play sports with.
 
-1. Interview Structure
-2. Interview Summary
-3. "What, How, Why, Who" Metodology
+1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
+2. "What, How, Why, Who" Metodology
 
 > * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
 > * How?: They are worried about their responsibilities with the banks, such as credit cards, debts or bills payment.
