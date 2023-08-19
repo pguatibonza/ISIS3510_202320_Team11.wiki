@@ -97,10 +97,12 @@ Mobile app that connects undergraduate students with projects seeking financial 
 
 **What, How, Why, Who Methodology:**
 
-> * What?: Many talented undergraduate students have innovative projects but lack the necessary funds and guidance to bring them to fruition.
-> * How?: Students are often left with untapped potential due to a lack of resources. They face challenges in accessing funding and expertise required to nurture their projects.
-> * Why?: The limitations stem from the absence of a platform that directly connects students with investors and experts willing to support their ideas.
-> * Who?: The app targets undergraduates across various disciplines who are passionate about their projects but struggle to find the necessary backing.
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | A student is sitting between classes without doing anything. | He or she is extremely bored and wants to play a sport. | His or her friends are still in class and some dont even have classes that day. | An undergraduate student. | 
+| 2 | A student has finished classes but is waiting for his friend to pick him up. | He or she is curious about the trash can but has no one to go with. | His or her friends do not like sports and hate exercising, so they refus to go to the trash can. | An undergraduate student. |
+| 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
+| 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
 
 
 # MS3
