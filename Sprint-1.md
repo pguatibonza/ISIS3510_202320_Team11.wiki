@@ -76,10 +76,7 @@ Martin Ubaque - Group Finder for sports
 This is an app that helps people to find group around campus to play sports with.
 
 1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
-2. 
-
-[Full Interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/56fe9cc7-7946-4ae5-ae0c-ef6cd218c93f)
-
+2. [Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/56fe9cc7-7946-4ae5-ae0c-ef6cd218c93f)
 
 2. "What, How, Why, Who" Metodology
 
