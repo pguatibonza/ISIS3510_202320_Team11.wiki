@@ -87,5 +87,21 @@ This is an app that helps people to find group around campus to play sports with
 > * Why?: They are like this because all their friends are either in class or do not like sports in the same way.
 > * Who?: They are all students around the university that do not know each other.
 
+Juan David Díaz - Find investors for Uniandes undergrad students projects
+
+**Summary:**
+Mobile app that connects undergraduate students with projects seeking financial support and guidance from experts and investors.
+
+1. 
+2. 
+
+**What, How, Why, Who Methodology:**
+
+> * What?: Many talented undergraduate students have innovative projects but lack the necessary funds and guidance to bring them to fruition.
+> * How?: Students are often left with untapped potential due to a lack of resources. They face challenges in accessing funding and expertise required to nurture their projects.
+> * Why?: The limitations stem from the absence of a platform that directly connects students with investors and experts willing to support their ideas.
+> * Who?: The app targets undergraduates across various disciplines who are passionate about their projects but struggle to find the necessary backing.
+
+
 # MS3
 # MS4
