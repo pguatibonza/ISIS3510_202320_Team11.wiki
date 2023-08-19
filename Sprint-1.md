@@ -38,9 +38,11 @@ This is an app that helps people to manage their incomes and expenses. For examp
 
 [Transcript Spanish](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386768/transcriptSpanish.pdf)
 
-2. Interview Summary
+2. [Interview Summary](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/11f72a84-fa71-4b0b-9ccd-d090980bbe6e)
 
 3. "What, How, Why, Who" Metodology
+
+
 
 > * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
 > * How?: They are worried about their responsibilities with the banks, such as credit cards, debts or bills payment.
