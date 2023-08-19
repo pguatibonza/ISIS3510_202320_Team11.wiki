@@ -43,11 +43,13 @@ This is an app that helps people to manage their incomes and expenses. For examp
 3. "What, How, Why, Who" Metodology
 
 
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | People forgetting about the deadlines of their credit cards payments. | They are worried about paying extra money or paying more fees. | They don't have the deadlines written down somewhere or they just forget to verify this deadlines. | People with credit life or with loans. | 
+| 2 | People not knowing how much they have to spend taking into account their incomes. | They are concerned about spending more than they actually have. | People would have to ask for loans | People without experience with their financial responsibilities. |
+| 3 | People not knowing how to prioritize their debt payments. | They seem to be frustrated about what debt they have to pay first. | They don't want to delay their payments. | People with multiple debts. | 
+| 4 | People not knowing how to use their money correctly. | They are stuck thinking about how they can invest their money. | They know that people don't leave their money behind just in a bank account instead they invest in something, but they don't know where to start | Young adults from 20 to 30 years old. | 
 
-> * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
-> * How?: They are worried about their responsibilities with the banks, such as credit cards, debts or bills payment.
-> * Why?: They forget the deadline of their payments that causes an increase in their debts.
-> * Who?: People that are starting their credit life and also, people that have been involved for a long a time.
 
 Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverría
 
