@@ -82,10 +82,12 @@ This is an app that helps people to find group around campus to play sports with
 3. [Interview transcript](https://uniandes-my.sharepoint.com/:w:/r/personal/m_ubaque_uniandes_edu_co/Documents/Interview%20transcript.docx?d=w76132461c64b4988bd076f358ecc286b&csf=1&web=1&e=9LshxA)
 4. "What, How, Why, Who" Metodology
 
-> * What?: People are sitting around the campus doing absolutely nothing.
-> * How?: They are doing nothing. They are bored and are suffering of boredom. They want to play sports but have no one to play with.
-> * Why?: They are like this because all their friends are either in class or do not like sports in the same way.
-> * Who?: They are all students around the university that do not know each other.
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | A student is sitting between classes without doing anything. | He or she is extremely bored and wants to play a sport. | His or her friends are still in class and some dont even have classes that day. | An undergraduate student. | 
+| 2 | A student has finished classes but is waiting for his friend to pick him up. | He or she is curious about the trash can but has no one to go with. | His or her friends do not like sports and hate exercising, so they refus to go to the trash can. | An undergraduate student. |
+| 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
+| 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
 
 Juan David Díaz - Find investors for Uniandes undergrad students projects
 
@@ -97,12 +99,7 @@ Mobile app that connects undergraduate students with projects seeking financial 
 
 **What, How, Why, Who Methodology:**
 
-| Situation | What? | How? | Why? | Who? |
-| --------- | ----- | ---- | ---- | ---- |
-| 1 | A student is sitting between classes without doing anything. | He or she is extremely bored and wants to play a sport. | His or her friends are still in class and some dont even have classes that day. | An undergraduate student. | 
-| 2 | A student has finished classes but is waiting for his friend to pick him up. | He or she is curious about the trash can but has no one to go with. | His or her friends do not like sports and hate exercising, so they refus to go to the trash can. | An undergraduate student. |
-| 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
-| 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
+
 
 
 # MS3
