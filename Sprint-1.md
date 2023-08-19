@@ -30,15 +30,15 @@ This is an app that helps people to manage their incomes and expenses. For examp
 
 1. Interview Structure
 
-[Complete interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/fa1292f4-d6a8-4135-ac6e-ac23a5725edb)
+> * [Complete interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/fa1292f4-d6a8-4135-ac6e-ac23a5725edb)
 
-[Questions](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386754/questions.pdf)
+> * [Questions](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386754/questions.pdf)
 
-[Transcript English](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386766/transcriptEnglish.pdf)
+> * [Transcript English](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386766/transcriptEnglish.pdf)
 
-[Transcript Spanish](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386768/transcriptSpanish.pdf)
+> * [Transcript Spanish](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386768/transcriptSpanish.pdf)
 
-2. [Interview Summary](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/11f72a84-fa71-4b0b-9ccd-d090980bbe6e)
+> * [Interview Summary](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/11f72a84-fa71-4b0b-9ccd-d090980bbe6e)
 
 3. "What, How, Why, Who" Metodology
 
