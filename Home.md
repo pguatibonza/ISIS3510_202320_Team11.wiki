@@ -1,7 +1,7 @@
 team 11
 
 * Pablo Alejandro Guatibonza Briceño - p.guatibonza@uniandes.edu.co - [Pablo Guatibonza ](https://github.com/pguatibonza)
-* Laura Isabela Martinez Galindo - l.martinezg@uniandes.edu.co - [ isamgalindo ]
+* Laura Isabela Martinez Galindo - l.martinezg@uniandes.edu.co - isamgalindo
 
 Problem 1 : Lack of a cheap/free and high quality expense and income tracker
 
