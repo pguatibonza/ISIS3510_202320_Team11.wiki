@@ -99,7 +99,10 @@ Mobile app that connects undergraduate students with projects seeking financial 
 
 **What, How, Why, Who Methodology:**
 
-
+> * How is the process for a truck driver or owner to get in touch with the company or individual needing cargo transportation?
+> * What about the rates? Are they agreed upon mutually or determined based on supply and demand?
+> * Are there any legal restrictions?
+> * What is the cost structure for each truck related to the earnings obtained from the trips?
 
 
 # MS3
