@@ -43,6 +43,7 @@ Juan Carlos Ferrer Echeverría
 * Interview highlights audio file: 
 
 3. "What, How, Why, Who" Methodology:
+
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
 | 1 | | | | |
