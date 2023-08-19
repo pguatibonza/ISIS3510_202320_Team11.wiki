@@ -36,13 +36,19 @@ Juan Carlos Ferrer Echeverría
 * Why did you consider it is important for our society to implement material recycling and waste reductions measures?
 * How do you or your family manage waste and garbage at home?
 * In your major program, has it ever been considered recycling and waste reduction topics? 
-* How does the Tripple Bottom Line work? Could you bring an example?
+* How does the Triple Bottom Line work? Could you bring an example?
 
 2. Interview file and interview summary
 * Audio file of the interview: 
 * Interview highlights audio file: 
 
 3. "What, How, Why, Who" Methodology:
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | | 
+| 4 | | | | | 
 
 # MS3
 # MS4
