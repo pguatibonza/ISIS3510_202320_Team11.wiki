@@ -55,6 +55,7 @@ Martin Ubaque - Group Finder for sports
 This is an app that helps people to find group around campus to play sports with.
 
 1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
+2. 
 2. "What, How, Why, Who" Metodology
 
 > * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
