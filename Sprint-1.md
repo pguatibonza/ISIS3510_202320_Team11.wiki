@@ -10,7 +10,13 @@ This is an app that connects people who owns or have trucks and people or enterp
 3. "What, How, Why, Who" Metodology
 > * What 
 
- 
+- Income tracker
+This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
+
+1. Interview Structure
+2. Interview Summary
+
+
 
 
 # MS3
