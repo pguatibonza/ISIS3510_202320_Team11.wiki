@@ -9,9 +9,9 @@ This is an app that connects people who owns or have trucks and people or enterp
 1. Interview Structure.
 
 2. Interview summary.
-> * [Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/89c505f8-0b89-42b4-aedf-4d705a8d219f)
+[Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/89c505f8-0b89-42b4-aedf-4d705a8d219f)
 
-> * [Highlights](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/6f45f339-87f9-4f53-8c8b-2df88c377d6b)
+[Highlights](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/6f45f339-87f9-4f53-8c8b-2df88c377d6b)
 
 3. "What, How, Why, Who" Metodology
 
@@ -59,7 +59,7 @@ Martin Ubaque - Group Finder for sports
 This is an app that helps people to find group around campus to play sports with.
 
 1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
-2. 
+2. [Full Interview](C:\Users\marti\Downloads\full_interview.ma4)
 2. "What, How, Why, Who" Metodology
 
 > * What?: People not knowing how to manage their finances and also with a great amount of bank applications in their phones.
