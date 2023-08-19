@@ -3,12 +3,16 @@
 - Truck Driver app 
 This is an app that connects people who owns or have trucks and people or enterprises that need to transport a material from one place to another. For example, a company of coal need to move its load from a place to another but they do not  have any contacts of any person who has a truck, so this is why the application is going to be very useful. This app will help to reactivate the economy, because nowadays there are a lot of people who owns trucks but do not get contacted to often, and also there are a lot of companies and invidual people who do not have the contact of truck drivers.
 
--Truck Driver app 
+-Truck Driver app  Pablo Guatibonza
 
 1. Interview Structure
 2. Interview summary
 3. "What, How, Why, Who" Metodology
-> * What 
+
+> * What? : Connect individuals who own heavy-duty cargo transportation vehicles with companies, factories, and individuals who need to move their cargo and ensure it reaches its destination safely. 
+> * Who? : Individuals who own cargo-carrying vehicles, and companies, factories, or individuals who need to transport their products and materials from one place to another.
+> * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
+> * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
 
 - Income tracker
 This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
