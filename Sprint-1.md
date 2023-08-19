@@ -33,7 +33,8 @@ This is an app that helps people to manage their incomes and expenses. For examp
 [Complete interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/fa1292f4-d6a8-4135-ac6e-ac23a5725edb)
 
 [Questions](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386754/questions.pdf)
-[ Transcript Spanish ]
+[Transcript Spanish](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386766/transcriptEnglish.pdf)
+
 2. Interview Summary
 3. "What, How, Why, Who" Metodology
 
