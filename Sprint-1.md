@@ -15,7 +15,9 @@ This is an app that connects people who owns or have trucks and people or enterp
 > * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
 > * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
 
-- Income tracker: Laura Isabela Martinez
+
+Laura Isabela Martinez
+- Income tracker:
 This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
 
 1. Interview Structure
