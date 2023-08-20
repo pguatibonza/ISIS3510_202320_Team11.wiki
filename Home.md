@@ -4,6 +4,7 @@ team 11
 * Laura Isabela Martinez Galindo - l.martinezg@uniandes.edu.co - isamgalindo
 * Martín Ubaque Forero - m.ubaque@uniandes.edu.co - martinubaque
 * Juan David Díaz Cristancho - jd.diazc@uniandes.edu.co - juanddiaz13
+* Juan Carlos Ferrer Echeverría - j.ferrere@uniandes.edu.co - JuanFerrxr
 
 Problem 1 : Lack of a cheap/free and high quality expense and income tracker
 
