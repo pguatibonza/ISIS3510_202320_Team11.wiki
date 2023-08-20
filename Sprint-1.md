@@ -4,7 +4,7 @@
 - Truck Driver app 
 This is an app that connects people who owns or have trucks and people or enterprises that need to transport a material from one place to another. For example, a company of coal need to move its load from a place to another but they do not  have any contacts of any person who has a truck, so this is why the application is going to be very useful. This app will help to reactivate the economy, because nowadays there are a lot of people who owns trucks but do not get contacted to often, and also there are a lot of companies and invidual people who do not have the contact of truck drivers.
 
--Truck Driver app  Pablo Guatibonza
+**-Truck Driver app  Pablo Guatibonza**
 
 1. Interview Structure
 
@@ -26,8 +26,8 @@ This is an app that connects people who owns or have trucks and people or enterp
 > * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
 > * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
 
-Income tracker: Laura Isabela Martinez
-This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
+**Income tracker: Laura Isabela Martinez**
+* This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
 
 1. Interview Structure
 
@@ -52,7 +52,7 @@ This is an app that helps people to manage their incomes and expenses. For examp
 | 4 | People not knowing how to use their money correctly. | They are stuck thinking about how they can invest their money. | They know that people don't leave their money behind just in a bank account instead they invest in something, but they don't know where to start | Young adults from 20 to 30 years old. | 
 
 
-Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverría
+**Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverría**
 * There should be a convenient and easy-to-use platform for students and faculty to properly identify and dispose of recyclable materials, as well as connect them with resources for reusing or repurposing items. This platform can also help to support local businesses and organizations that are participating in circular economy initiatives.
 
 1. Interview structure:
@@ -79,7 +79,7 @@ Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverr
 | 4 | University administration staff setting the waste management policies and the recycling program | They are aware of the context we are living in, they are okay with their job, this situation affects them positively because with this labor their make better the campus environment and reduce the waste production. | They connect with the recycling centers, organize events for promote recycling and waste reduction, listenning to students proposal for upgrading the system. | Administrative staff, cleaning staff, students, teachers, recycling centers staff. |
 
 
-Martin Ubaque - Group Finder for sports
+**Martin Ubaque - Group Finder for sports**
 This is an app that helps people to find group around campus to play sports with.
 
 1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
@@ -94,7 +94,7 @@ This is an app that helps people to find group around campus to play sports with
 | 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
 | 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
 
-Juan David Díaz - Group Finder for sports
+**Juan David Díaz - Group Finder for sports**
 
 **Summary:**
 Mobile app that connects Uniandes students to practice sports according to similar interests and availability
