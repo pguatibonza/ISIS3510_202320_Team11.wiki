@@ -110,10 +110,16 @@ Mobile app that connects undergraduate students with projects seeking financial 
 
 **What, How, Why, Who Methodology:**
 
-> *  Many talented undergraduate students have innovative projects but lack the necessary funds and guidance to bring them to fruition.
-> * Students are often left with untapped potential due to a lack of resources. They face challenges in accessing funding and expertise required to nurture their projects.
-> * Why?: The limitations stem from the absence of a platform that directly connects students with investors and experts willing to support their ideas.
-> * The app targets undergraduates across various disciplines who are passionate about their projects but struggle to find the necessary backing.
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | First-semester students creating a project for a course need organization and collaboration tools. | They are struggling to manage tasks and communication effectively for their project. | Lack of experience and tools hinder their project progress. | First-semester students collaborating on a course project. |
+| 2 | An angel investor seeks to support innovative university projects financially. | They are researching potential projects to invest in. | Angel investors are interested in fostering talent and gaining financial returns from promising initiatives. | Angel investor looking to fund university projects. |
+| 3 | Two students working on an independent project outside of school need a platform to manage their project's finances. | They are looking for a tool to track expenses, income, and budget allocation. | They want to ensure efficient financial management to keep their project sustainable. | Students working on an independent project outside of school. |
+| 4 | A group of students who built a startup requires investments to scale their venture. | They are seeking funding to expand their startup's operations and reach a wider audience. | Insufficient funds limit their ability to grow and capitalize on their business potential. | Student entrepreneurs with a startup seeking investments. |
+
+
+
+
 
 
 # MS3
