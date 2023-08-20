@@ -94,6 +94,58 @@ This is an app that helps people to find group around campus to play sports with
 | 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
 | 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
 
+
+### Daniel Felipe Reyes Ramírez - Group Finder for Sports
+
+**Summary:**
+A mobile app that let's you match people who want to play certain sport on the campus sports center based on their interests.
+
+1. **Interview Structure**
+
+> _Introduction (Salute and Warm-up):_
+> Hi there! Thank you for taking the time to chat with us. Could you please introduce yourself and your connection to the sports center on campus?
+
+> _Understanding the Current Situation:_
+> - Can you describe your experience with the sports center on campus and the sports you're interested in playing?
+
+> _What specific challenges have you encountered when trying to find people to play sports like volleyball or tennis?_
+> - How often do you face difficulties in finding players for your preferred sports? Is this a recurring issue?
+
+> _Reasons Behind the Difficulty:_
+> - Could you elaborate on the reasons your friends are unable to join you for these sports? Is it due to scheduling conflicts or lack of interest?
+> - Have you tried any existing methods to find players, like reaching out through social media or bulletin boards? How successful have these methods been?
+
+> _Impact on Participation:_
+> - How does the difficulty in finding fellow players affect your motivation to engage in sports activities at the sports center?
+> -Have there been instances where you wanted to play but couldn't due to the lack of available players? How did that make you feel?
+
+> _Proposed Solution:_
+> - We're considering implementing a feature where users can indicate their interest and availability for specific sports activities. What are your thoughts on this "Looking for Group" feature, and how do you think it might help you?
+> - How do you envision using such a feature? Would you be more likely to participate in sports activities if you knew there were others interested in playing too?
+
+> _Feedback and Improvement:_
+> - In your opinion, what specific features or information should be included in the "Looking for Group" posts to make them more effective?
+
+> _Closing:_
+> - Thank you for sharing your insights and thoughts on this matter. Is there anything else you'd like to add or any suggestions you have to improve the overall sports experience at the campus sports center?
+
+3. Interview recording, interview highlight and transcript.
+
+* [Interview recording](https://youtu.be/usAg8eFazvk)
+* [Interview highlights](https://youtu.be/HbCiH51y4ME)
+* [Interview transcript](https://docs.google.com/document/d/10tSVMlQh1aTtCO-1tKJtaADKstaHd1lFaPT4BFzVGzI/edit?usp=sharing)
+
+4. "What, How, Why, Who" Methodology:
+
+| Situation | What?                                                                                     | How?                                                                                               | Why?                                                                                                                                                                                                                         | Who?                                                    |
+|-----------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| 1         | A student struggles to find a people to play sports with in the University's sport centre | She does not have any known friends who are interested in playing a certain sport with her         | She is not used to finding people outside her circle to play sports with                                                                                                                                                     | Young adult. Female. College student on her first year. |
+| 2         | A student finds it difficult to make friends in her university                            | She is shy and does not usually find good opportunities to make friends during class conversations | She did not train her social skills well as her last school years were remote (lockdown)                                                                                                                                     | Young adult. Female. College student on her first year. |
+| 3         | A student signs up for a basketball class but is not able to practice outside her class   | She must wait until the next class to be able to practice team moves                               | Basketball requires more than one player to be able to practice, and she does not have any friends that are either interested or have time availability                                                                      | Young adult. Female. College student on her first year. |
+| 4         | A student wants to practice tennis in the sports center                                   | She has the intention to play but does not know anyone to play with                                | She did not sign up for a tennis class so she does not know anyone who is interested in playing with her and she does not know when is someone playing so that she can ask them if they would like to play with her sometime | Young adult. Female. College student on her first year. |
+| 5         | A student wants to play sports with her friends but struggles with the time availability  | She has friends to play with but their schedules never match                                       | She has a very tight schedule as well as her friends so they are rarely able to find a time slot to play together                                                                                                            | Young adult. Female. College student on her first year. |
+
+
 **Juan David Díaz - Group Finder for sports**
 
 **Summary:**
