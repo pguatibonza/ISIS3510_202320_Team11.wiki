@@ -209,6 +209,8 @@ The following were our ideas:
 7.- Prototype record:
 > * [TuCamión](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/0ca92786-91ec-4dfd-8de3-ed32d1c920a1)
 
+8.- Unified interviews highlights
+> * [Unified interviews highlights](https://uniandes-my.sharepoint.com/:v:/g/personal/df_reyesr_uniandes_edu_co/EX7F3nAPPnZOnSZS96V4g9gBitIcbwwX_B0cLUR0L9PAaw?e=WFOKc6)
 
 
 
