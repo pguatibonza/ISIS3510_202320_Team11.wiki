@@ -104,17 +104,12 @@ Mobile app that connects undergraduate students with projects seeking financial 
 3. [Intereview highlight](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/94ee1f53-bdd1-48e0-83d2-133940613f88) 
 
 
-
-
-
-
-
 **What, How, Why, Who Methodology:**
 
-> * How is the process for a truck driver or owner to get in touch with the company or individual needing cargo transportation?
-> * What about the rates? Are they agreed upon mutually or determined based on supply and demand?
-> * Are there any legal restrictions?
-> * What is the cost structure for each truck related to the earnings obtained from the trips?
+> *  Many talented undergraduate students have innovative projects but lack the necessary funds and guidance to bring them to fruition.
+> * Students are often left with untapped potential due to a lack of resources. They face challenges in accessing funding and expertise required to nurture their projects.
+> * Why?: The limitations stem from the absence of a platform that directly connects students with investors and experts willing to support their ideas.
+> * The app targets undergraduates across various disciplines who are passionate about their projects but struggle to find the necessary backing.
 
 
 # MS3
