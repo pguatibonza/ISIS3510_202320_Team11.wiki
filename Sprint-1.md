@@ -52,6 +52,7 @@ This is an app that helps people to manage their incomes and expenses. For examp
 
 
 Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverría
+* There should be a convenient and easy-to-use platform for students and faculty to properly identify and dispose of recyclable materials, as well as connect them with resources for reusing or repurposing items. This platform can also help to support local businesses and organizations that are participating in circular economy initiatives.
 
 1. Interview structure:
 
