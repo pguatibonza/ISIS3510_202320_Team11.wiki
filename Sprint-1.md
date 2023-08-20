@@ -119,6 +119,12 @@ Mobile app that connects undergraduate students with projects seeking financial 
 
 
 
+7.- Prototype record:
+> * [TuCamión](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/0ca92786-91ec-4dfd-8de3-ed32d1c920a1)
+
+
+
+
 
 
 
