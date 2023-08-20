@@ -119,6 +119,11 @@ Mobile app that connects Uniandes students to practice sports according to simil
 | 3 | A student wants to release stress by having fun in a group and engaging in recreational and creative activities. | They are searching for opportunities to participate in relaxing and enjoyable activities with other students. | They aim to balance academic demands with moments of leisure and enjoyment. | Student looking to relieve stress through group activities. |
 | 4 | A student wants to do some sport in between classes with friends to stay active and energized throughout the day. | They are seeking a convenient and quick way to engage in physical activities on campus with their friends. | They aim to make use of the gaps between classes to maintain an active and healthy lifestyle. | Student looking to exercise with friends between classes. |
 
+5. Journey Map:
+- Income Tracker:
+<img width="840" alt="JourneyMapIncomeTracker" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/92d9c4de-dfb5-434c-933f-6ed46f4d6513">
+- Truck Driver App:
+
 6. - Brainstorming:
 We started exchanging any ideas that came to our mind and then we decided which were more reachable and matched better with the problem.
 The following were our ideas:
