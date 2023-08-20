@@ -8,12 +8,13 @@ This is an app that connects people who owns or have trucks and people or enterp
 
 1. Interview Structure
 
-> * How is the process for a truck driver or owner to get in touch with the company or individual needing cargo transportation?
-> * What about the rates? Are they agreed upon mutually or determined based on supply and demand?
-> * Are there any legal restrictions?
-> * What is the cost structure for each truck related to the earnings obtained from the trips?
 
-
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | Truck drivers don't have constant work. | They don't have enough contacts to have consistent work. | They aren't familiar with companies or individuals requesting freight transport. | Truck drivers.|
+| 2 | Companies and individuals don't have enough supply of truck drivers | Existing truck drivers are unaware of the existence of these job offers | There isn't an app that connects all companies and individuals with freight carriers | Companies and individuals in need of freight transportation.|
+| 3 | Waiting times are very high for truck drivers | They have to wait to return with more cargo | If they return empty, they are losing time and money | Freight carriers and truck owners. |
+| 4 |  Freight carriers don't have a truck to work with | They can't work in their field if they don't have a vehicle to use | Many workers don't have the purchasing power to buy a transport vehicle | Freight carriers and truck owners. |
 
 2. Interview summary
 > * [Highlights](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/e1ecf77d-cb22-48d2-a116-35eb23aa7010)
