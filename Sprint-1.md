@@ -104,6 +104,10 @@ Mobile app that connects Uniandes students to practice sports according to simil
 
 2. [Full interview audio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/acb6ceb5-74ed-4f22-aeff-25f1653d82c5)
 
+3. [Interview highlight](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/b1c033d2-46b7-429a-b760-d84b986079d5)
+
+
+
 
 
 **What, How, Why, Who Methodology:**
