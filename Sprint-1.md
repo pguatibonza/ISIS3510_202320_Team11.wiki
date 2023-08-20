@@ -94,8 +94,10 @@ Juan David Díaz - Find investors for Uniandes undergrad students projects
 **Summary:**
 Mobile app that connects undergraduate students with projects seeking financial support and guidance from experts and investors.
 
-1. 
-2. 
+1. [Full interview](https://github.co
+
+2. [MS2 - Interview .pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386898/MS2.-.Interview.pdf)
+m/pguatibonza/ISIS3510_202320_Team11/assets/20101153/68bddfd8-d9f0-4e95-b1ab-6c327ab919be)
 
 **What, How, Why, Who Methodology:**
 
