@@ -113,6 +113,29 @@ Mobile app that connects Uniandes students to practice sports according to simil
 | 3 | A student wants to release stress by having fun in a group and engaging in recreational and creative activities. | They are searching for opportunities to participate in relaxing and enjoyable activities with other students. | They aim to balance academic demands with moments of leisure and enjoyment. | Student looking to relieve stress through group activities. |
 | 4 | A student wants to do some sport in between classes with friends to stay active and energized throughout the day. | They are seeking a convenient and quick way to engage in physical activities on campus with their friends. | They aim to make use of the gaps between classes to maintain an active and healthy lifestyle. | Student looking to exercise with friends between classes. |
 
+6. - Brainstorming:
+We started exchanging any ideas that came to our mind and then we decided which were more reachable and matched better with the problem.
+The following were our ideas:
+> * Save information about a driver in case you want to contact him specifically for another job.
+> * Cycle between different sizes of trucks when asking for the service.
+> * Have categories for loads in case there is a problem when accepting a service.
+> * Filtering by truck brands and models if I want a trusting vehicle.
+> * Asking for more than one service at a time in case there is a lot of load.
+> * Prices according to truck size and max load
+> * Program a trip
+> * Selecting your favorite truck or driver
+> * Chat with the driver
+> * Truck’s real time location
+> * Provide trucks to carriers who don't own them
+> * Set the freight price according to supply and demand in the area
+> * Offer return freight to drivers who have already unloaded their cargo
+> * Establish a schedule for driver journeys
+> * Rate the performance of drivers
+> * Possibility to schedule round-trips
+> * Different payment methods
+> * Program a trip up to 30 days in advance
+> * Support service if there is a problem
+> * Rate the trucks
 
 
 7.- Prototype record:
