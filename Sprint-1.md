@@ -69,10 +69,11 @@ Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverr
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | | 
-| 4 | | | | | 
+| 1 | Students throw the garbage and waste where it belongs. | Students seems to be comfortable with the waste reduction methods implemented by the university, they have adapted to these measures and it seems that its no problem for them. | Most elementary and high schools also implements recycling and waste reduction measures, so that students get used to take care of the environment while growing up. | Students, cleaning staff, teachers and administrative staff. |
+| 2 | Local businesses don´t separate waste for garbage reduction | This enterprises don´t invest on a environmental care method or protocol planning, it is not part of their business model | It is not a priority for the company, instead, they prioritize the profit maximization. Also, the Colombian culture isn´t famous for its environmental care habits, so its normal that not much people is aware of this situation and the impact of this problem. | Local businesses, the community, workers, administrative staff |
+| 3 | Uniandes´ cleaning staff can manage efficiently the waste and recycling material | They work hard for taking care of their families. They could be tired of doing this hard labor. | They can separate easier the waste because of the student community labor by their side. By the other hand, their work involves a hard physical labor. | Uniandes´ cleaning staff, administrative staff and student community. | 
+| 4 | University administration staff setting the waste management policies and the recycling program | They are aware of the context we are living in, they are okay with their job, this situation affects them positively because with this labor their make better the campus environment and reduce the waste production. | They connect with the recycling centers, organize events for promote recycling and waste reduction, listenning to students proposal for upgrading the system. | Administrative staff, cleaning staff, students, teachers, recycling centers staff. |
+
 
 Martin Ubaque - Group Finder for sports
 This is an app that helps people to find group around campus to play sports with.
