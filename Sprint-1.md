@@ -94,28 +94,24 @@ This is an app that helps people to find group around campus to play sports with
 | 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
 | 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
 
-Juan David Díaz - Find investors for Uniandes undergrad students projects
+Juan David Díaz - Group Finder for sports
 
 **Summary:**
-Mobile app that connects undergraduate students with projects seeking financial support and guidance from experts and investors.
+Mobile app that connects Uniandes students to practice sports according to similar interests and availability
 
-1. [Full interview audio mp4](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/3508b186-5374-42b7-a764-c7612d980931)
+1. [MS2 - Interview Structure.pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12387051/MS2.-.Interview.Structure.pdf)
 
-2. [MS2 - Interview .pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386899/MS2.-.Interview.pdf)
 
-3. [Intereview highlight](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/94ee1f53-bdd1-48e0-83d2-133940613f88) 
-
-4. [Full interview transcript.pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386993/Full.interview.transcript.pdf)
 
 
 **What, How, Why, Who Methodology:**
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
-| 1 | First-semester students creating a project for a course need organization and collaboration tools. | They are struggling to manage tasks and communication effectively for their project. | Lack of experience and tools hinder their project progress. | First-semester students collaborating on a course project. |
-| 2 | An angel investor seeks to support innovative university projects financially. | They are researching potential projects to invest in. | Angel investors are interested in fostering talent and gaining financial returns from promising initiatives. | Angel investor looking to fund university projects. |
-| 3 | Two students working on an independent project outside of school need a platform to manage their project's finances. | They are looking for a tool to track expenses, income, and budget allocation. | They want to ensure efficient financial management to keep their project sustainable. | Students working on an independent project outside of school. |
-| 4 | A group of students who built a startup requires investments to scale their venture. | They are seeking funding to expand their startup's operations and reach a wider audience. | Insufficient funds limit their ability to grow and capitalize on their business potential. | Student entrepreneurs with a startup seeking investments. |
+| 1 | A student who is beginning his/her career and has not a lot of friends needs a way to connect and socialize on campus. | They are looking for ways to meet new people and establish social relationships in the academic environment. | The lack of social networks and contacts can make their university experience lonely and less enriching. | Student in their early semesters of university seeking social connection. |
+| 2 | A student who practiced a sport for his whole life and looks for competitive colleagues to enhance skills and challenge performance. | They are exploring ways to find individuals with similar levels of skill and passion for the sport. | They seek an environment that allows them to push their own limits and grow in their sports discipline. | Student with sports experience looking for competitive peers. |
+| 3 | A student wants to release stress by having fun in a group and engaging in recreational and creative activities. | They are searching for opportunities to participate in relaxing and enjoyable activities with other students. | They aim to balance academic demands with moments of leisure and enjoyment. | Student looking to relieve stress through group activities. |
+| 4 | A student wants to do some sport in between classes with friends to stay active and energized throughout the day. | They are seeking a convenient and quick way to engage in physical activities on campus with their friends. | They aim to make use of the gaps between classes to maintain an active and healthy lifestyle. | Student looking to exercise with friends between classes. |
 
 
 
