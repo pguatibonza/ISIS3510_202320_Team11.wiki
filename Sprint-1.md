@@ -95,7 +95,7 @@ This is an app that helps people to find group around campus to play sports with
 | 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
 
 
-### Daniel Felipe Reyes Ramírez - Group Finder for Sports
+**Daniel Felipe Reyes Ramírez** - Group Finder for Sports
 
 **Summary:**
 A mobile app that let's you match people who want to play certain sport on the campus sports center based on their interests.
