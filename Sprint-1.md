@@ -101,6 +101,12 @@ Mobile app that connects undergraduate students with projects seeking financial 
 
 2. [MS2 - Interview .pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386899/MS2.-.Interview.pdf)
 
+3. [Intereview highlight](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/94ee1f53-bdd1-48e0-83d2-133940613f88) 
+
+
+
+
+
 
 
 **What, How, Why, Who Methodology:**
