@@ -64,8 +64,8 @@ Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverr
 
 
 2. Interview file and interview summary
-* [Audio file of the interview](https://drive.google.com/file/d/1asnUUc-rdp0DKbQkGRUa6d5a2PX0OrLM/view?usp=sharing)
-* [Interview highlights audio file](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/47cad041-d983-4cf2-ace5-0a3354c84621)
+> * [Audio file of the interview](https://drive.google.com/file/d/1asnUUc-rdp0DKbQkGRUa6d5a2PX0OrLM/view?usp=sharing)
+> * [Interview highlights audio file](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/47cad041-d983-4cf2-ace5-0a3354c84621)
 
 3. "What, How, Why, Who" Methodology:
 
