@@ -218,4 +218,25 @@ The following were our ideas:
 
 
 # MS3
+
+## Brainstorming process
+
+## Problem descriptions and decisions
+
+## Solution description
+
+## Empathy maps
+
+### Pick up truck owner 
+![Empathy map](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/45f8ffb7-8dd7-4cac-a685-719f45c606db)
+
+### 2
+### 3
+### 4
+### 5
+
+
+## Personas
+
+
 # MS4
