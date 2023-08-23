@@ -28,9 +28,7 @@ This is an app that connects people who owns or have trucks and people or enterp
 > * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
 > * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
 
-4. Journey Map
 
-<img width="1350" alt="JourneyMap-Trucks" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c0243109-566d-473e-ac41-e8c9e540e8b7">
 
 ## **Income tracker: Laura Isabela Martinez**
 
@@ -185,6 +183,10 @@ Mobile app that connects Uniandes students to practice sports according to simil
 - Income Tracker:
 <img width="840" alt="JourneyMapIncomeTracker" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/92d9c4de-dfb5-434c-933f-6ed46f4d6513">
 - Truck Driver App:
+
+
+<img width="1350" alt="JourneyMap-Trucks" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c0243109-566d-473e-ac41-e8c9e540e8b7">
+
 
 6. - Brainstorming:
 We started exchanging any ideas that came to our mind and then we decided which were more reachable and matched better with the problem.
