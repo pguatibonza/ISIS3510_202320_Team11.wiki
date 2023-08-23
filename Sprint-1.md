@@ -32,7 +32,7 @@ This is an app that connects people who owns or have trucks and people or enterp
 
 <img width="1350" alt="JourneyMap-Trucks" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c0243109-566d-473e-ac41-e8c9e540e8b7">
 
-## **Income tracker: Laura Isabela Martinez
+## **Income tracker: Laura Isabela Martinez**
 
 * This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
 
