@@ -239,8 +239,12 @@ When choosing the solution for the problem, we first went through a divergent id
 ### Pick up truck owner 
 ![Empathy map](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/45f8ffb7-8dd7-4cac-a685-719f45c606db)
 
-### 2
-### 3
+### Pick up truck owner looking for a driver
+![empathy2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/11e50b4e-1a76-41dd-9c22-c54b79044b8c)
+
+### Small frozen food business owner
+![empathy3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/554bba0b-1369-45ba-8bbc-7f21b8e997d3)
+
 ### 4
 ### 5
 
