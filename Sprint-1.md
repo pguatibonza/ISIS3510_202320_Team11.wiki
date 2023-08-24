@@ -236,16 +236,18 @@ When choosing the solution for the problem, we first went through a divergent id
 
 ## Empathy maps
 
-### Pick up truck owner 
+### 1. Pick up truck owner 
 ![Empathy map](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/45f8ffb7-8dd7-4cac-a685-719f45c606db)
 
-### Pick up truck owner looking for a driver
+### 2. Pick up truck owner looking for a driver
 ![empathy2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/11e50b4e-1a76-41dd-9c22-c54b79044b8c)
 
-### Small frozen food business owner
+### 3. Small frozen food business owner
 ![empathy3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/554bba0b-1369-45ba-8bbc-7f21b8e997d3)
 
-### 4
+### 4. Young Individual Moving to a New City
+![empathy4](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/1c6a3a92-5d6a-40ac-a90d-291b484aeb6e)
+
 ### 5
 
 
