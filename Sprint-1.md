@@ -251,7 +251,8 @@ When choosing the solution for the problem, we first went through a divergent id
 
 ## Personas
 
-### 1
+### Business owner
+![Persona1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/f92e4c79-191e-401f-80ac-34a5b2c4901d)
 
 ### 2
 
