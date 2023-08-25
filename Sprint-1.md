@@ -251,6 +251,9 @@ When choosing the solution for the problem, we first went through a divergent id
 ### 5. Small gas transportation company for remote populations CEO
 ![empathy5](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/68242935-26c8-4424-b2a1-8ac4926142f4)
 
+### 6. Head of company that needs to transport specific loads
+![empathy 6](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/3da54b78-5b89-45db-a220-d13c3bb568cd)
+
 
 ## Personas
 
