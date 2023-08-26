@@ -182,9 +182,8 @@ Mobile app that connects Uniandes students to practice sports according to simil
 5. Journey Map:
 - Income Tracker:
 <img width="840" alt="JourneyMapIncomeTracker" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/92d9c4de-dfb5-434c-933f-6ed46f4d6513">
+
 - Truck Driver App:
-
-
 <img width="1350" alt="JourneyMap-Trucks" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c0243109-566d-473e-ac41-e8c9e540e8b7">
 
 
@@ -228,9 +227,19 @@ The following were our ideas:
 
 ## Brainstorming process
 
-The ideas made were sent to the group chat where we organize and plan our work. 
-![Imagen de WhatsApp 2023-08-25 a las 18 38 34](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/584419d8-650c-493b-8fb9-55160873314c)
+The ideas made were sent to the group chat where we organize and plan our work.
 
+<img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/a8d720f4-6d59-42c7-b2a1-f11bb5b40f5f.png" alt="Image 1" width="300" />
+<br>
+<img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/2659df59-d4bb-44dc-9b29-8da687e9068a.png" alt="Image 2" width="300" />
+<br>
+<img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/cc83f548-9427-44aa-8316-f47e896c2839.png" alt="Image 3" width="300" />
+<br>
+<img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/1654ce35-d2d3-46d9-8d2b-328761d1d497.png" alt="Image 4" width="300" />
+<br>
+<img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/1efb2e6a-022f-406d-80de-66394989e7fc.png" alt="Image 5" width="300" />
+
+Before this, we discussed the ideas and possible functionalities and problems that must be solven in a zoom reunion.
 
 ## Problem descriptions and decisions
 
