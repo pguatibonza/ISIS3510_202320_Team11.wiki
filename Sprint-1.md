@@ -274,6 +274,9 @@ When choosing the solution for the problem, we first went through a divergent id
 ### Truck driver
 ![Persona 2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/0d47e2ab-c3c5-40df-a217-ee1b5bcf5d04)
 
+### Business Transportation driver
+![Persona 3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/d7a58f26-38d9-47db-8e09-b38615afe525)
+
 
 ### 
 
