@@ -271,6 +271,10 @@ When choosing the solution for the problem, we first went through a divergent id
 ### Business owner
 ![Persona1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/f92e4c79-191e-401f-80ac-34a5b2c4901d)
 
+### Truck driver
+![Persona 2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/0d47e2ab-c3c5-40df-a217-ee1b5bcf5d04)
+
+
 ### 
 
 ### Description of the solution
