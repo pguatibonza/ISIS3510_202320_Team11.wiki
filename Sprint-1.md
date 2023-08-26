@@ -271,9 +271,16 @@ When choosing the solution for the problem, we first went through a divergent id
 ### Business owner
 ![Persona1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/f92e4c79-191e-401f-80ac-34a5b2c4901d)
 
-### 2
+### 
 
-### 3
+### Description of the solution
+
+The solution we are designing consists of a platform that connects three types of individuals: distributing companies and traders, owners of cargo-carrying vehicles, and available drivers for transporting said cargo. Through the use of this platform, distributing companies will be able to safely and efficiently move their products to their final destination in accordance with market regulations.
+
+On the other hand, cargo transporters will gain access to increased income opportunities, as well as a steady and secure stream of work. Finally, owners of cargo-carrying vehicles will be able to monetize their investment without the need to actively seek out drivers.
+
+This platform will provide an environment where all involved parties can mutually benefit, optimizing the cargo transportation process from start to finish.
+
 
 
 # MS4
