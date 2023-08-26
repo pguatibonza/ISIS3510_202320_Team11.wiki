@@ -227,7 +227,7 @@ The following were our ideas:
 
 ## Brainstorming process
 
-The ideas made were sent to the group chat where we organize and plan our work.
+The ideas made were sent to the group chat where we organize and plan our work. Before this, we discussed the ideas and possible functionalities and problems that must be solven with the app in a zoom reunion.
 
 <img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/a8d720f4-6d59-42c7-b2a1-f11bb5b40f5f.png" alt="Image 1" width="300" />
 <br>
@@ -238,8 +238,6 @@ The ideas made were sent to the group chat where we organize and plan our work.
 <img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/1654ce35-d2d3-46d9-8d2b-328761d1d497.png" alt="Image 4" width="300" />
 <br>
 <img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/1efb2e6a-022f-406d-80de-66394989e7fc.png" alt="Image 5" width="300" />
-
-Before this, we discussed the ideas and possible functionalities and problems that must be solven in a zoom reunion.
 
 ## Problem descriptions and decisions
 
