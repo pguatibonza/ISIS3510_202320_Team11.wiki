@@ -291,3 +291,16 @@ This platform will provide an environment where all involved parties can mutuall
 
 
 # MS4
+
+## Problem and solution
+
+## Analytics persona
+
+## PAS diagrams
+
+## Context canvas
+![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
+
+## Bussiness questions
+
+## VD map
