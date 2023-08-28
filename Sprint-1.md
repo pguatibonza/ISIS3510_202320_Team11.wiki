@@ -293,6 +293,13 @@ This platform will provide an environment where all involved parties can mutuall
 # MS4
 
 ## Problem and solution
+Problem : 
+In Colombia, There is currently no direct connection between cargo transporters and companies or individuals in need of distributing their goods. This lack of connection hampers the cargo transportation process, leading to inefficiencies, delays, and a shortage of resources to carry out transports optimally.
+
+Solution :
+The solution we are designing consists of a platform that connects three types of individuals: distributing companies and traders, owners of cargo-carrying vehicles, and available drivers for transporting said cargo. Through the use of this platform, distributing companies will be able to safely and efficiently move their products to their final destination in accordance with market regulations.
+
+On the other hand, cargo transporters will gain access to increased income opportunities, as well as a steady and secure stream of work. Finally, owners of cargo-carrying vehicles will be able to monetize their investment without the need to actively seek out drivers.
 
 ## Analytics persona
 
