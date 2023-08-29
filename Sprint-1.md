@@ -303,6 +303,8 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 ## Analytics persona
 
+![PersonaAnalytics](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/241b5349-2bf9-4719-8c76-9c2fe13a9430)
+
 ## PAS diagrams
 
 ## Context canvas
