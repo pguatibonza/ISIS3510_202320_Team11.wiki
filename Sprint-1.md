@@ -311,8 +311,8 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 | Problem | Alternative | Solution |
 | ---- | ---- | ---- |
-|I dont have consistent work and its hard to find jobs.|1. I rely on friends or personal contacts to get jobs. <br> 2. I check traditional job boards or agencies. <br> 3. Sometimes I attend local trucker meetups to network.|An app that centralizes freight transport jobs, offering real-time listings and notifications tailored to the drivers profile and preferences.|
-|Im never sure about the payment terms and rates when negotiating with new clients.|1. I negotiate directly with clients. <br> 2. I consult with other drivers to get an idea of standard rates. <br> 3. I sometimes take a lower rate just to secure the job.|A transparent payment system within the app that standardizes rates, provides clear terms, and offers secure payment gateways.|
+|I dont have consistent work and its hard to find jobs.|- I rely on friends or personal contacts to get jobs. <br> - I check traditional job boards or agencies. <br> - Sometimes I attend local trucker meetups to network.|An app that centralizes freight transport jobs, offering real-time listings and notifications tailored to the drivers profile and preferences.|
+|Im never sure about the payment terms and rates when negotiating with new clients.|- I negotiate directly with clients. <br> - I consult with other drivers to get an idea of standard rates. <br> - I sometimes take a lower rate just to secure the job.|A transparent payment system within the app that standardizes rates, provides clear terms, and offers secure payment gateways.|
 |.|.|.|
 |.|.|.|
 
@@ -320,8 +320,8 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 | Problem | Alternative | Solution |
 | ---- | ---- | ---- |
-|Its costly when my trucks return empty after a delivery.|1. I usually accept the loss as a cost of doing business. <br> 2. I try to find return loads through friends or contacts. <br> 3. I sometimes offer discounted rates for return loads.|An intelligent system within the app that suggests potential return loads using predictive analytics, ensuring trucks are always optimally utilized.|
-|My trucks often sit idle because I cant find drivers.|1. I hire drivers on a contract basis. <br> 2. I ask around in my network to find drivers. <br> 3. I post job listings in local newspapers.|An integrated platform that connects truck owners with vetted drivers, complete with ratings, reviews, and availability schedules.|
+|Its costly when my trucks return empty after a delivery.|- I usually accept the loss as a cost of doing business. <br> - I try to find return loads through friends or contacts. <br> - I sometimes offer discounted rates for return loads.|An intelligent system within the app that suggests potential return loads using predictive analytics, ensuring trucks are always optimally utilized.|
+|My trucks often sit idle because I cant find drivers.|- I hire drivers on a contract basis. <br> - I ask around in my network to find drivers. <br> - I post job listings in local newspapers.|An integrated platform that connects truck owners with vetted drivers, complete with ratings, reviews, and availability schedules.|
 |.|.|.|
 |.|.|.|
 
@@ -331,9 +331,9 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 | Problem | Alternative | Solution |
 | ---- | ---- | ---- |
-|Finding reliable truck drivers or freight carriers is always a challenge.|1. I use traditional logistics companies. <br> 2. I rely on recommendations from friends. <br> 3. I post my requirements on local bulletin boards.|A platform that lists verified drivers and freight carriers, allowing users to view profiles, reviews, and ratings, and even initiate a bidding system for competitive rates.|
-|Im always unsure about delivery times and cant track shipments in real-time.|1. I keep calling or messaging drivers for updates. <br> 2. I use third-party tracking services, but they arent always accurate. <br> 3. I just hope for the best and wait.|A feature within the app that provides real-time tracking of shipments, complete with notifications, estimated delivery times, and route updates.|
-|Managing logistics for multiple shipments is overwhelming.|1. I use spreadsheets. <br> 2. I use basic software. <br> 3. I hire extra staff just for logistics.|An all-in-one dashboard on the platform tailored for businesses, offering automated scheduling, reminders, and a comprehensive view of all shipments.|
+|Finding reliable truck drivers or freight carriers is always a challenge.|- I use traditional logistics companies. <br> - I rely on recommendations from friends. <br> - I post my requirements on local bulletin boards.|A platform that lists verified drivers and freight carriers, allowing users to view profiles, reviews, and ratings, and even initiate a bidding system for competitive rates.|
+|Im always unsure about delivery times and cant track shipments in real-time.|- I keep calling or messaging drivers for updates. <br> - I use third-party tracking services, but they arent always accurate. <br> - I just hope for the best and wait.|A feature within the app that provides real-time tracking of shipments, complete with notifications, estimated delivery times, and route updates.|
+|Managing logistics for multiple shipments is overwhelming.|- I use spreadsheets. <br> - I use basic software. <br> - I hire extra staff just for logistics.|An all-in-one dashboard on the platform tailored for businesses, offering automated scheduling, reminders, and a comprehensive view of all shipments.|
 |.|.|.|
 
 ## Context canvas
