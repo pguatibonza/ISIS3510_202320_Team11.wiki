@@ -334,6 +334,8 @@ On the other hand, cargo transporters will gain access to increased income oppor
 | ---- | ---- | ---- |
 |- Uncertainty in delivery times and lack of real-time tracking.|- Depending on phone calls or messages from drivers for updates.|- Real-time tracking of shipments on the platform. <br> - Estimated delivery times and notifications.|
 |- Challenges in managing logistics for multiple shipments.|- Using spreadsheets or basic software for management. <br> - Hiring additional staff for logistics management.|- A comprehensive dashboard for businesses to manage all their shipments. <br> - Automated scheduling and reminders for recurring shipments.|
+|- Difficulty in finding reliable truck drivers or freight carriers.|- Using traditional logistics companies, which might be more expensive. <br> - Relying on personal contacts or recommendations.|- A platform that lists verified drivers and freight carriers with reviews and ratings. <br> - A bidding system to get competitive rates.|
+|.|.|.|
 
 ## Context canvas
 ![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
