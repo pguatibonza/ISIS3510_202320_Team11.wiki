@@ -365,6 +365,6 @@ On the other hand, cargo transporters will gain access to increased income oppor
 4. Benefits from Data
  * Which vehicles are nearing the renewal of their insurance policies? 
 5. 
- * What are the top 3 cargo types transported in the last month?
+ * What are the top 3 cargo types transported in the last month? (Type 1 and 4)
 
 ## VD map
