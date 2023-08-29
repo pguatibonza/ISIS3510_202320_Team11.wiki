@@ -308,6 +308,31 @@ On the other hand, cargo transporters will gain access to increased income oppor
 ## Context canvas
 ![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
 
-## Bussiness questions
+## Business questions
+
+1. App´s Telemetry
+
+ * Which specific features or actions within the app tend to have slower response times or delays?
+
+2. Direct user experience improvement 
+ * Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. 
+
+ * Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. 
+
+ * What percentage of the journey has the transporter completed?
+
+ * How many consecutive hours has the transporter been driving?
+
+3. Features analysis
+
+ * In the actual market, which are the popular functionalities offered by our competition?
+
+ * Which is the functionality less used by the users?
+
+ * How would the addition of the "Real-Time Traffic Alerts" functionality enhance the user experience?
+4. Benefits from Data
+ * Which vehicles are nearing the renewal of their insurance policies? 
+5. 
+ * What are the top 3 cargo types transported in the last month?
 
 ## VD map
