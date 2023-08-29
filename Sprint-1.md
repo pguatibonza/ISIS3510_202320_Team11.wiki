@@ -307,6 +307,34 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 ## PAS diagrams
 
+**Truck driver**
+
+| Problem | Alternative | Solution |
+| ---- | ---- | ---- |
+|- Inconsistent work leading to unstable income. <br> - Lack of contacts to secure consistent jobs.|- Relying on word of mouth or personal contacts. <br> - Using traditional job boards or agencies.|- A centralized platform that connects drivers with companies/individuals in need of freight transport. <br> - Real-time job listings and notifications for available work.|
+|- Difficulty in finding return loads, leading to wasted trips and fuel.|- Waiting at the destination for potential return loads. <br> - Making empty return trips.|- A feature on the platform that allows drivers to find return loads easily. <br> - A system that matches drivers with return loads based on their destination.|
+|.|.|.|
+|.|.|.|
+
+
+**Truck owner**
+
+| Problem | Alternative | Solution |
+| ---- | ---- | ---- |
+|- High operational costs when trucks return empty.|- Accepting the loss as a cost of doing business. <br> - Trying to find return loads through personal contacts.|- A system that matches trucks with return loads, optimizing each trip. <br> - Predictive analytics to suggest potential return loads.|
+|- Difficulty in managing multiple trucks and drivers.|- Using manual logs or basic software which might not be tailored for freight management.|- A comprehensive dashboard on the platform for truck owners to manage their fleet. <br> - Analytics and reports to optimize operations.|
+|.|.|.|
+|.|.|.|
+
+
+
+**People Needing Truck & Logistics Services**
+
+| Problem | Alternative | Solution |
+| ---- | ---- | ---- |
+|- Uncertainty in delivery times and lack of real-time tracking.|- Depending on phone calls or messages from drivers for updates.|- Real-time tracking of shipments on the platform. <br> - Estimated delivery times and notifications.|
+|- Challenges in managing logistics for multiple shipments.|- Using spreadsheets or basic software for management. <br> - Hiring additional staff for logistics management.|- A comprehensive dashboard for businesses to manage all their shipments. <br> - Automated scheduling and reminders for recurring shipments.|
+
 ## Context canvas
 ![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
 
