@@ -356,7 +356,7 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 3. Features analysis
 
- * In the actual market, which are the popular functionalities offered by our competition?
+ * Which is the most used payment method?
 
  * Which is the functionality less used by the users?
 
