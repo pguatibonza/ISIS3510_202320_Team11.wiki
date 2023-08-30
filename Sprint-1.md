@@ -367,3 +367,4 @@ On the other hand, cargo transporters will gain access to increased income oppor
  * What are the top 3 cargo types transported in the last month? (Type 1 and 4)
 
 ## VD map
+![TuCamion Visualization Data Map drawio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/f34f14d3-c2a7-4ef7-9efe-48bb0c49f54b)
