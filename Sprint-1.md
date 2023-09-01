@@ -334,7 +334,9 @@ On the other hand, cargo transporters will gain access to increased income oppor
 |Finding reliable truck drivers or freight carriers is always a challenge.|- I use traditional logistics companies. <br> - I rely on recommendations from friends. <br> - I post my requirements on local bulletin boards.|A platform that lists verified drivers and freight carriers, allowing users to view profiles, reviews, and ratings, and even initiate a bidding system for competitive rates.|
 |Im always unsure about delivery times and cant track shipments in real-time.|- I keep calling or messaging drivers for updates. <br> - I use third-party tracking services, but they arent always accurate. <br> - I just hope for the best and wait.|A feature within the app that provides real-time tracking of shipments, complete with notifications, estimated delivery times, and route updates.|
 |Managing logistics for multiple shipments is overwhelming.|- I use spreadsheets. <br> - I use basic software. <br> - I hire extra staff just for logistics.|An all-in-one dashboard on the platform tailored for businesses, offering automated scheduling, reminders, and a comprehensive view of all shipments.|
-|.|.|.|
+|Ensuring the security and safety of my shipments is a constant concern.|- I rely on trust alone when choosing carriers, which can be risky.
+- I use insurance to mitigate potential losses, but it doesn't prevent incidents.
+- I often have to monitor the shipments closely, which is time-consuming.|Within the platform, create a dedicated "Shipment Monitoring and Security Dashboard" that allows users (People Needing Truck & Logistics Services) to have real-time visibility into the safety and security of their shipments. |
 
 ## Context canvas
 ![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
