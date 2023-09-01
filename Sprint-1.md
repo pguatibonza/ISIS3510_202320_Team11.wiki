@@ -313,8 +313,8 @@ On the other hand, cargo transporters will gain access to increased income oppor
 | ---- | ---- | ---- |
 |I dont have consistent work and its hard to find jobs.|- I rely on friends or personal contacts to get jobs. <br> - I check traditional job boards or agencies. <br> - Sometimes I attend local trucker meetups to network.|An app that centralizes freight transport jobs, offering real-time listings and notifications tailored to the drivers profile and preferences.|
 |Im never sure about the payment terms and rates when negotiating with new clients.|- I negotiate directly with clients. <br> - I consult with other drivers to get an idea of standard rates. <br> - I sometimes take a lower rate just to secure the job.|A transparent payment system within the app that standardizes rates, provides clear terms, and offers secure payment gateways.|
-|.|.|.|
-|.|.|.|
+|I often face delays and confusion at loading and unloading points.|-I rely on verbal instructions and paper documents provided at the site. -I occasionally use GPS apps, but they don't provide specific guidance within industrial areas.-I spend extra time looking for the exact location, which affects my schedule.|A "Digital Site Navigation" feature within the app that offers GPS-based navigation to guide drivers to precise loading and unloading points.|
+|Managing and organizing my expenses and receipts is a hassle.|-I keep paper receipts and manually track expenses, which is time-consuming.-I use generic expense tracking apps that aren't tailored to trucking needs.-I sometimes lose track of receipts, leading to financial discrepancies.|An "Expense Tracker" feature within the app that provides an option to scan and upload receipts directly into the app for easy documentation and a digital expense log for recording all truck-related expenses, including fuel, maintenance, and tolls.|
 
 **Truck owner**
 
