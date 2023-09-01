@@ -322,8 +322,8 @@ On the other hand, cargo transporters will gain access to increased income oppor
 | ---- | ---- | ---- |
 |Its costly when my trucks return empty after a delivery.|- I usually accept the loss as a cost of doing business. <br> - I try to find return loads through friends or contacts. <br> - I sometimes offer discounted rates for return loads.|An intelligent system within the app that suggests potential return loads using predictive analytics, ensuring trucks are always optimally utilized.|
 |My trucks often sit idle because I cant find drivers.|- I hire drivers on a contract basis. <br> - I ask around in my network to find drivers. <br> - I post job listings in local newspapers.|An integrated platform that connects truck owners with vetted drivers, complete with ratings, reviews, and availability schedules.|
-|.|.|.|
-|.|.|.|
+|Maintaining and repairing trucks is challenging and costly.|-I rely on local mechanics, but quality and reliability vary.-I hire in-house mechanics, which is expensive.-I use generic maintenance software, but it's not tailored to trucking needs.|A "Truck Maintenance Scheduler" feature within the app that allows to schedule routine maintenance and repairs for their trucks, Automated reminders and notifications for upcoming maintenance tasks.|
+|Managing administrative tasks for multiple trucks is time-consuming.|-I manually track each truck's documentation, which is error-prone.-I hire administrative staff, increasing operational costs.-I use generic office software that doesn't meet trucking industry needs.|An "Admin Document Organizer" feature within the app that provides digital storage for important truck-related documents, including insurance certificates, permits, and maintenance logs.|
 
 
 
