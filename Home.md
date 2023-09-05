@@ -22,7 +22,7 @@ Problem 4 : Dificulties finding people to practice sports
 0. Contract
 1. Sprint 1 
 > 
-  * [MS1](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms1)
-  * [MS2](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms2)
-  * [MS3](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms3)
-  * [MS4](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/Sprint-1#ms4)
+  
+  * [MS2](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/MS-2)
+  * [MS3](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/MS-3)
+  * [MS4](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/MS-4)
