@@ -1,1 +1,218 @@
-.
+
+## **-Truck Driver app: Pablo Guatibonza**
+
+- Truck Driver app 
+This is an app that connects people who owns or have trucks and people or enterprises that need to transport a material from one place to another. For example, a company of coal need to move its load from a place to another but they do not  have any contacts of any person who has a truck, so this is why the application is going to be very useful. This app will help to reactivate the economy, because nowadays there are a lot of people who owns trucks but do not get contacted to often, and also there are a lot of companies and invidual people who do not have the contact of truck drivers.
+
+
+
+1. Interview Structure
+
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | Truck drivers don't have constant work. | They don't have enough contacts to have consistent work. | They aren't familiar with companies or individuals requesting freight transport. | Truck drivers.|
+| 2 | Companies and individuals don't have enough supply of truck drivers | Existing truck drivers are unaware of the existence of these job offers | There isn't an app that connects all companies and individuals with freight carriers | Companies and individuals in need of freight transportation.|
+| 3 | Waiting times are very high for truck drivers | They have to wait to return with more cargo | If they return empty, they are losing time and money | Freight carriers and truck owners. |
+| 4 |  Freight carriers don't have a truck to work with | They can't work in their field if they don't have a vehicle to use | Many workers don't have the purchasing power to buy a transport vehicle | Freight carriers and truck owners. |
+
+2. Interview summary
+> * [Highlights](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/e1ecf77d-cb22-48d2-a116-35eb23aa7010)
+> * [Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/f25432f6-d652-4ef1-8ce4-acd2688e8b17)
+3. "What, How, Why, Who" Metodology
+
+> * What? : Connect individuals who own heavy-duty cargo transportation vehicles with companies, factories, and individuals who need to move their cargo and ensure it reaches its destination safely. 
+> * Who? : Individuals who own cargo-carrying vehicles, and companies, factories, or individuals who need to transport their products and materials from one place to another.
+> * How? : Connect cargo carriers with companies and individuals through a mobile application that provides users with the best option for transporting their cargo. Additionally, the aim is to ensure that carriers achieve the highest profitability and convenience when undertaking their journeys.
+> * Why? : Provide a transparent marketplace for both carriers and entities seeking to transport their cargo, based on the supply and demand of the transported goods, as well as the distance and time utilized. Additionally, the goal is to optimize truck drivers' time by establishing schedules that facilitate transportation. Finally, it ensures that all trucks undertake their journeys with maximum capacity, both on outbound and return trips, to achieve the highest profitability.
+
+
+
+## **Income tracker: Laura Isabela Martinez**
+
+* This is an app that helps people to manage their incomes and expenses. For example, it would remind the user to pay bills, credit cards, debts, etc. Also, it would tell the user if they are expenses increased in a month comparing to others.
+
+1. Interview Structure
+
+> * [Complete interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/fa1292f4-d6a8-4135-ac6e-ac23a5725edb)
+
+> * [Questions](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386754/questions.pdf)
+
+> * [Transcript English](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386766/transcriptEnglish.pdf)
+
+> * [Transcript Spanish](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12386768/transcriptSpanish.pdf)
+
+> * [Interview Summary](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/11f72a84-fa71-4b0b-9ccd-d090980bbe6e)
+
+3. "What, How, Why, Who" Metodology
+
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | People forgetting about the deadlines of their credit cards payments. | They are worried about paying extra money or paying more fees. | They don't have the deadlines written down somewhere or they just forget to verify this deadlines. | People with credit life or with loans. | 
+| 2 | People not knowing how much they have to spend taking into account their incomes. | They are concerned about spending more than they actually have. | People would have to ask for loans | People without experience with their financial responsibilities. |
+| 3 | People not knowing how to prioritize their debt payments. | They seem to be frustrated about what debt they have to pay first. | They don't want to delay their payments. | People with multiple debts. | 
+| 4 | People not knowing how to use their money correctly. | They are stuck thinking about how they can invest their money. | They know that people don't leave their money behind just in a bank account instead they invest in something, but they don't know where to start | Young adults from 20 to 30 years old. | 
+
+
+## **Recyclable and reusable materials at the university: Juan Carlos Ferrer Echeverría**
+
+* There should be a convenient and easy-to-use platform for students and faculty to properly identify and dispose of recyclable materials, as well as connect them with resources for reusing or repurposing items. This platform can also help to support local businesses and organizations that are participating in circular economy initiatives.
+
+1. Interview structure:
+
+> * During your high school and college´s studies, which where the actions taken by these two institutions for the waste reduction inside their campus?: This questions is for understanding the interviewee environment education in her recent school experiences.
+> * Were you involved in some of this waste reductions effort?: This question has the purpose of knowing the involvement level of the interviewee in the solution of the problem.
+> * Why did you consider it is important for our society to implement material recycling and waste reductions measures?: This question has the purpose to understand the interviewee opinion of the implementation of the solution in our environment.
+> * How do you or your family manage waste and garbage at home?: This question has the purpose of knowing the interviewee environmental care habits.
+> * In your major program, has it ever been considered recycling and waste reduction topics?: The purpose of this question is knowing if the actual major program of the interviewee implements the awareness of waste reduction and recycling.
+> * How does the Triple Bottom Line work? Could you bring an example?: This question has the purpose of knowing how a management method, which the interviewee has used before, implements environmental care measures.
+
+
+2. Interview file and interview summary
+> * [Audio file of the interview](https://drive.google.com/file/d/1asnUUc-rdp0DKbQkGRUa6d5a2PX0OrLM/view?usp=sharing)
+> * [Interview highlights audio file](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/47cad041-d983-4cf2-ace5-0a3354c84621)
+
+3. "What, How, Why, Who" Methodology:
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | Students throw the garbage and waste where it belongs. | Students seems to be comfortable with the waste reduction methods implemented by the university, they have adapted to these measures and it seems that its no problem for them. | Most elementary and high schools also implements recycling and waste reduction measures, so that students get used to take care of the environment while growing up. | Students, cleaning staff, teachers and administrative staff. |
+| 2 | Local businesses don´t separate waste for garbage reduction | This enterprises don´t invest on a environmental care method or protocol planning, it is not part of their business model | It is not a priority for the company, instead, they prioritize the profit maximization. Also, the Colombian culture isn´t famous for its environmental care habits, so its normal that not much people is aware of this situation and the impact of this problem. | Local businesses, the community, workers, administrative staff |
+| 3 | Uniandes´ cleaning staff can manage efficiently the waste and recycling material | They work hard for taking care of their families. They could be tired of doing this hard labor. | They can separate easier the waste because of the student community labor by their side. By the other hand, their work involves a hard physical labor. | Uniandes´ cleaning staff, administrative staff and student community. | 
+| 4 | University administration staff setting the waste management policies and the recycling program | They are aware of the context we are living in, they are okay with their job, this situation affects them positively because with this labor their make better the campus environment and reduce the waste production. | They connect with the recycling centers, organize events for promote recycling and waste reduction, listenning to students proposal for upgrading the system. | Administrative staff, cleaning staff, students, teachers, recycling centers staff. |
+
+
+## **Group Finder for sports: Martin Ubaque **
+
+This is an app that helps people to find group around campus to play sports with.
+
+1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
+2. [Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/56fe9cc7-7946-4ae5-ae0c-ef6cd218c93f)
+3. [Interview transcript](https://uniandes-my.sharepoint.com/:w:/r/personal/m_ubaque_uniandes_edu_co/Documents/Interview%20transcript.docx?d=w76132461c64b4988bd076f358ecc286b&csf=1&web=1&e=9LshxA)
+4. "What, How, Why, Who" Metodology
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | A student is sitting between classes without doing anything. | He or she is extremely bored and wants to play a sport. | His or her friends are still in class and some dont even have classes that day. | An undergraduate student. | 
+| 2 | A student has finished classes but is waiting for his friend to pick him up. | He or she is curious about the trash can but has no one to go with. | His or her friends do not like sports and hate exercising, so they refus to go to the trash can. | An undergraduate student. |
+| 3 | A student was released early from his class and his ride is still two hours from that time.  | He or she does not know ewhat to do now for that time. | He or she has absolutely no friends at all despite being easy to socilize with.  | An undergraduate student. | 
+| 4 | A teacher has nothing to do | He or she wants to play a sport but has no one to play with. He or she is sad. | He or she is new in the country so they don't know other teachers yet. | A teacher from the university. | 
+
+
+## **Group Finder for Sports: Daniel Felipe Reyes Ramírez** 
+
+**Summary:**
+A mobile app that let's you match people who want to play certain sport on the campus sports center based on their interests.
+
+1. **Interview Structure**
+
+> _Introduction (Salute and Warm-up):_
+> Hi there! Thank you for taking the time to chat with us. Could you please introduce yourself and your connection to the sports center on campus?
+
+> _Understanding the Current Situation:_
+> - Can you describe your experience with the sports center on campus and the sports you're interested in playing?
+
+> _What specific challenges have you encountered when trying to find people to play sports like volleyball or tennis?_
+> - How often do you face difficulties in finding players for your preferred sports? Is this a recurring issue?
+
+> _Reasons Behind the Difficulty:_
+> - Could you elaborate on the reasons your friends are unable to join you for these sports? Is it due to scheduling conflicts or lack of interest?
+> - Have you tried any existing methods to find players, like reaching out through social media or bulletin boards? How successful have these methods been?
+
+> _Impact on Participation:_
+> - How does the difficulty in finding fellow players affect your motivation to engage in sports activities at the sports center?
+> -Have there been instances where you wanted to play but couldn't due to the lack of available players? How did that make you feel?
+
+> _Proposed Solution:_
+> - We're considering implementing a feature where users can indicate their interest and availability for specific sports activities. What are your thoughts on this "Looking for Group" feature, and how do you think it might help you?
+> - How do you envision using such a feature? Would you be more likely to participate in sports activities if you knew there were others interested in playing too?
+
+> _Feedback and Improvement:_
+> - In your opinion, what specific features or information should be included in the "Looking for Group" posts to make them more effective?
+
+> _Closing:_
+> - Thank you for sharing your insights and thoughts on this matter. Is there anything else you'd like to add or any suggestions you have to improve the overall sports experience at the campus sports center?
+
+3. Interview recording, interview highlight and transcript.
+
+* [Interview recording](https://youtu.be/usAg8eFazvk)
+* [Interview highlights](https://youtu.be/HbCiH51y4ME)
+* [Interview transcript](https://docs.google.com/document/d/10tSVMlQh1aTtCO-1tKJtaADKstaHd1lFaPT4BFzVGzI/edit?usp=sharing)
+
+4. "What, How, Why, Who" Methodology:
+
+| Situation | What?                                                                                     | How?                                                                                               | Why?                                                                                                                                                                                                                         | Who?                                                    |
+|-----------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| 1         | A student struggles to find a people to play sports with in the University's sport centre | She does not have any known friends who are interested in playing a certain sport with her         | She is not used to finding people outside her circle to play sports with                                                                                                                                                     | Young adult. Female. College student on her first year. |
+| 2         | A student finds it difficult to make friends in her university                            | She is shy and does not usually find good opportunities to make friends during class conversations | She did not train her social skills well as her last school years were remote (lockdown)                                                                                                                                     | Young adult. Female. College student on her first year. |
+| 3         | A student signs up for a basketball class but is not able to practice outside her class   | She must wait until the next class to be able to practice team moves                               | Basketball requires more than one player to be able to practice, and she does not have any friends that are either interested or have time availability                                                                      | Young adult. Female. College student on her first year. |
+| 4         | A student wants to practice tennis in the sports center                                   | She has the intention to play but does not know anyone to play with                                | She did not sign up for a tennis class so she does not know anyone who is interested in playing with her and she does not know when is someone playing so that she can ask them if they would like to play with her sometime | Young adult. Female. College student on her first year. |
+| 5         | A student wants to play sports with her friends but struggles with the time availability  | She has friends to play with but their schedules never match                                       | She has a very tight schedule as well as her friends so they are rarely able to find a time slot to play together                                                                                                            | Young adult. Female. College student on her first year. |
+
+
+**Group Finder for sports: Juan David Díaz**
+
+**Summary:**
+Mobile app that connects Uniandes students to practice sports according to similar interests and availability
+
+1. [MS2 - Interview Structure.pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12387051/MS2.-.Interview.Structure.pdf)
+
+
+2. [Full interview audio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/acb6ceb5-74ed-4f22-aeff-25f1653d82c5)
+
+3. [Interview highlight](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/b1c033d2-46b7-429a-b760-d84b986079d5)
+
+4. [Spanish and English Interview sports script.pdf](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12387147/Spanish.and.English.Interview.sports.script.pdf)
+ 
+
+
+
+**What, How, Why, Who Methodology:**
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1 | A student who is beginning his/her career and has not a lot of friends needs a way to connect and socialize on campus. | They are looking for ways to meet new people and establish social relationships in the academic environment. | The lack of social networks and contacts can make their university experience lonely and less enriching. | Student in their early semesters of university seeking social connection. |
+| 2 | A student who practiced a sport for his whole life and looks for competitive colleagues to enhance skills and challenge performance. | They are exploring ways to find individuals with similar levels of skill and passion for the sport. | They seek an environment that allows them to push their own limits and grow in their sports discipline. | Student with sports experience looking for competitive peers. |
+| 3 | A student wants to release stress by having fun in a group and engaging in recreational and creative activities. | They are searching for opportunities to participate in relaxing and enjoyable activities with other students. | They aim to balance academic demands with moments of leisure and enjoyment. | Student looking to relieve stress through group activities. |
+| 4 | A student wants to do some sport in between classes with friends to stay active and energized throughout the day. | They are seeking a convenient and quick way to engage in physical activities on campus with their friends. | They aim to make use of the gaps between classes to maintain an active and healthy lifestyle. | Student looking to exercise with friends between classes. |
+
+5. Journey Map:
+- Income Tracker:
+<img width="840" alt="JourneyMapIncomeTracker" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/92d9c4de-dfb5-434c-933f-6ed46f4d6513">
+
+- Truck Driver App:
+<img width="1350" alt="JourneyMap-Trucks" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c0243109-566d-473e-ac41-e8c9e540e8b7">
+
+
+6. - Brainstorming:
+We started exchanging any ideas that came to our mind and then we decided which were more reachable and matched better with the problem.
+The following were our ideas:
+> * Save information about a driver in case you want to contact him specifically for another job.
+> * Cycle between different sizes of trucks when asking for the service.
+> * Have categories for loads in case there is a problem when accepting a service.
+> * Filtering by truck brands and models if I want a trusting vehicle.
+> * Asking for more than one service at a time in case there is a lot of load.
+> * Prices according to truck size and max load
+> * Program a trip
+> * Selecting your favorite truck or driver
+> * Chat with the driver
+> * Truck’s real time location
+> * Provide trucks to carriers who don't own them
+> * Set the freight price according to supply and demand in the area
+> * Offer return freight to drivers who have already unloaded their cargo
+> * Establish a schedule for driver journeys
+> * Rate the performance of drivers
+> * Possibility to schedule round-trips
+> * Different payment methods
+> * Program a trip up to 30 days in advance
+> * Support service if there is a problem
+> * Rate the trucks
+
+
+7.- Prototype record:
+> * [TuCamión](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/0ca92786-91ec-4dfd-8de3-ed32d1c920a1)
+
+8.- Unified interviews highlights
+> * [Unified interviews highlights](https://uniandes-my.sharepoint.com/:v:/g/personal/df_reyesr_uniandes_edu_co/EX7F3nAPPnZOnSZS96V4g9gBitIcbwwX_B0cLUR0L9PAaw?e=WFOKc6)
+
