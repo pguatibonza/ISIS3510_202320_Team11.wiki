@@ -1,6 +1,4 @@
 
-# MS4
-
 ## Problem and solution
 Problem : 
 In Colombia, There is currently no direct connection between cargo transporters and companies or individuals in need of distributing their goods. This lack of connection hampers the cargo transportation process, leading to inefficiencies, delays, and a shortage of resources to carry out transports optimally.
