@@ -1,5 +1,4 @@
 
-# MS3
 
 ## Brainstorming process
 
