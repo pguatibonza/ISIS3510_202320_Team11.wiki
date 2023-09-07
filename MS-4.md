@@ -7,6 +7,15 @@ Solution :
 The solution we are designing consists of a platform that connects three types of individuals: distributing companies and traders, owners of cargo-carrying vehicles, and available drivers for transporting said cargo. Through the use of this platform, distributing companies will be able to safely and efficiently move their products to their final destination in accordance with market regulations.
 
 On the other hand, cargo transporters will gain access to increased income opportunities, as well as a steady and secure stream of work. Finally, owners of cargo-carrying vehicles will be able to monetize their investment without the need to actively seek out drivers.
+The application will consist of three main parts.
+
+Firstly, companies and individuals needing to distribute their cargo will be able to upload all the relevant information regarding the cargo. This will include information about the cargo itself and the journey details. Concerning the cargo, it will be necessary to know the client's name and type, their contact number, and email, along with the type of truck required, the weight of the cargo, its type, and its price. As for the journey, information about the pickup location for the cargo will be needed, including the business name, city, and location, as well as the range of dates when the cargo can be picked up. Additionally, information about the delivery location will be necessary.
+
+Once the announcement is published, all cargo postings will be registered, and user drivers will be able to filter them according to their preferences. They can view the options that seem most appealing based on price, proximity, and other criteria.
+
+Finally, users can register their vehicle or vehicles, specifying the type, capacity, preferred pickup location for cargo, and the preferred delivery locations.
+
+In summary, users can upload their trucks to the system so that they or other drivers can operate them, enabling them to carry out trips according to their location, preferred cargo type, type of vehicle used, and the most convenient schedule.
 
 ## Analytics persona
 
