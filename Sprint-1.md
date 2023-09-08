@@ -126,10 +126,13 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 
 ## Quality Scenarios
 
-| | QS1 | QS2 | QS3 |
-| --- | --- | --- | --- |
-| **Scenario name** | Battery consumption of the phone | Lack of consistent internet connection |
-| **Quality attributes**| Performance | Connectivity, Performance |
-| **App status and context** | The mobile app is showing the map with the live route of the truck. | The mobile app is showing the trucks available for the load. |
-| **Changes in the context** | The battery of my phone drops 10% in less than 15 minutes. | The user is leaving the office and he doesn't have wifi anymore. |
-| **System reaction** | The app shows a recommendation to close the map and use it when it is necessary.| The app notifies the user that the connection is poor and if he wants to continue with the process, he has to wait until he has connection again. |
+|  | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
+| --- | --- | --- | --- | --- | --- |
+| **QS1** | Battery consumption of the phone | Performance | The mobile app is showing the map with the live route of the truck. | The battery of my phone drops 10% in less than 15 minutes. | The app shows a recommendation to close the map and use it when it is necessary. |
+| **QS2** | Lack of consistent internet connection | Connectivity, Performance | The mobile app is showing the trucks available for the load. | The user is leaving the office and he doesn't have wifi anymore. | The app notifies the user that the connection is poor and if he wants to continue with the process, he has to wait until he has connection again. |
+| **QS3** | High server load | Performance, Scalability | The mobile app is trying to fetch the latest data about available trucks. | A sudden surge in users accessing the app simultaneously, causing high server load. | The app displays a message indicating slower response times and asks users to try again after a few minutes. |
+| **QS4** | Accessibility for visually impaired users | Accessibility | The mobile app is on the main dashboard. | A visually impaired user is navigating the app using a screen reader. | The app provides voice feedback and descriptions for all interactive elements, ensuring a seamless experience for the user. |
+| **QS5** | Multi-language support | Internationalization | The mobile app is set in English by default. | A user from Colombia wants to use the app in Spanish. | The app detects the user's locale or provides an option to switch languages, displaying all content in Spanish. |
+| **QS6** | Unauthorized data access | Security | A user is trying to access shipment details. | An unauthorized user attempts to view shipment details without proper authentication. | The app denies access, logs the unauthorized attempt, and notifies the admin or user about the potential security breach. |
+| **QS7** | Data Backup and Recovery | Resilience, Security | The mobile app stores user preferences and recent transactions. | The user accidentally deletes a recent transaction or the app crashes. | The app retrieves the lost data from the latest backup, ensuring minimal data loss and disruption for the user. |
+| **QS8** | GUI Responsiveness on Different Devices | Usability, GUI Responsiveness | The mobile app is being accessed on various devices with different screen sizes. | A user with a tablet accesses the app, which was previously used on a smartphone. | The app adjusts its layout and elements to fit the tablet's screen size, ensuring a consistent and user-friendly experience across devices. |
