@@ -77,6 +77,8 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 
 ## Analytics persona
 
+The next persona represents the individual responsible for product and new feature development within the app. She is an expert in areas such as project management and SCRUM methodologies and has extensive experience working with cross-functional teams. While she possesses vast expertise in product development, backlog generation, and user stories, she recognizes the importance of data-driven insights to enhance her decision-making process. Utilizing data will enable her to make more informed decisions about which features should be prioritized for development and which ones should be considered for removal from the app.
+
 ![Analytics persona](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/09d002e1-cb82-4cfc-841c-a5fe9f548453)
 
 ## Empathy maps
