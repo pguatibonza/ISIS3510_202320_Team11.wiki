@@ -20,7 +20,7 @@ In general, users can upload their trucks to the system so that they or other dr
 
 ## PAS diagrams
 
-**Truck driver**
+### Truck driver
 
 | Problem | Alternative | Solution |
 | ---- | ---- | ---- |
@@ -29,7 +29,7 @@ In general, users can upload their trucks to the system so that they or other dr
 |I often face delays and confusion at loading and unloading points.|-I rely on verbal instructions and paper documents provided at the site. <br>-I occasionally use GPS apps, but they don't provide specific guidance within industrial areas.<br>-I spend extra time looking for the exact location, which affects my schedule.|A "Digital Site Navigation" feature within the app that offers GPS-based navigation to guide drivers to precise loading and unloading points.|
 |I want to work but I don’t have a consistent schedule because I have to take care of my family and other stuff.|- I search for temporary jobs that I can do in few hours.<br>- I ask a friend to take care of my kids while I’m working.<br>- I work during midnight.|A platform where you can drive trucks and negotiate your schedule with truck owners without having any problem.|
 
-**Truck owner**
+### Truck owner
 
 | Problem | Alternative | Solution |
 | ---- | ---- | ---- |
@@ -40,7 +40,7 @@ In general, users can upload their trucks to the system so that they or other dr
 
 
 
-**People Needing Truck & Logistics Services**
+### People Needing Truck & Logistics Services
 
 | Problem | Alternative | Solution |
 | ---- | ---- | ---- |
