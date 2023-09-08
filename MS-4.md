@@ -10,11 +10,11 @@ On the other hand, cargo transporters will gain access to increased income oppor
 
 The application will consist of three main parts.
 
-Firstly, freight carriers will be able to register their trucks, specifying the type, capacity, preferred cargo pickup location, and preferred delivery locations.
+Firstly, freight carriers will be able to register their trucks, specifying the type, capacity, preferred cargo pickup location, and preferred delivery locations. They can also select the driver who is going to drive the truck.
 
 Next, companies and individuals in need of distributing their cargo will be able to upload all the relevant information related to that cargo. This information will cover details about the cargo itself and the journey. Concerning the cargo, it is necessary to provide the name and type of the client, their contact number, and email, along with the type of truck needed, the weight of the cargo, its type, and its price. Regarding the journey, information about the pickup location for the cargo is required, including the business name, city, and location, as well as the range of dates when the cargo can be picked up. Additionally, information about the delivery location is needed.
 
-Once the announcement is published, all cargo postings will be registered, and the user-driver will be able to filter them according to their preferences. They can then review the options that seem most appealing, accept them, fulfill their job, and meet the needs of the clients.
+Once the ad is published, a list of available vehicles for the trip will appear to the user. In this list, the user can make offers on the vehicle they find most suitable. As soon as the offer is made, the driver or owner of the vehicle will decide whether to accept or reject the request.
 
 In general, users can upload their trucks to the system so that they or other drivers can manage them, allowing them to carry out trips according to their location, preferred cargo type, type of vehicle used, and the most convenient schedule.
 
