@@ -1,1 +1,122 @@
-Entrega final
+
+## Problem and solution
+Problem : 
+In Colombia, There is currently no direct connection between cargo transporters and companies or individuals in need of distributing their goods. This lack of connection hampers the cargo transportation process, leading to inefficiencies, delays, and a shortage of resources to carry out transports optimally.
+
+Solution :
+The solution we are designing consists of a platform that connects three types of individuals: distributing companies and traders, owners of cargo-carrying vehicles, and available drivers for transporting said cargo. Through the use of this platform, distributing companies will be able to safely and efficiently move their products to their final destination in accordance with market regulations.
+
+On the other hand, cargo transporters will gain access to increased income opportunities, as well as a steady and secure stream of work. Finally, owners of cargo-carrying vehicles will be able to monetize their investment without the need to actively seek out drivers.
+
+The application will consist of three main parts.
+
+Firstly, freight carriers will be able to register their trucks, specifying the type, capacity, preferred cargo pickup location, and preferred delivery locations. They can also select the driver who is going to drive the truck.
+
+Next, companies and individuals in need of distributing their cargo will be able to upload all the relevant information related to that cargo. This information will cover details about the cargo itself and the journey. Concerning the cargo, it is necessary to provide the name and type of the client, their contact number, and email, along with the type of truck needed, the weight of the cargo, its type, and its price. Regarding the journey, information about the pickup location for the cargo is required, including the business name, city, and location, as well as the range of dates when the cargo can be picked up. Additionally, information about the delivery location is needed.
+
+Once the ad is published, a list of available vehicles for the trip will appear to the user. In this list, the user can make offers on the vehicle they find most suitable. As soon as the offer is made, the driver or owner of the vehicle will decide whether to accept or reject the request.
+
+In general, users can upload their trucks to the system so that they or other drivers can manage them, allowing them to carry out trips according to their location, preferred cargo type, type of vehicle used, and the most convenient schedule.
+
+## PAS diagrams
+
+**Truck driver**
+
+| Problem | Alternative | Solution |
+| ---- | ---- | ---- |
+|I dont have consistent work and its hard to find jobs.|- I rely on friends or personal contacts to get jobs. <br> - I check traditional job boards or agencies. <br> - Sometimes I attend local trucker meetups to network.|An app that centralizes freight transport jobs, offering real-time listings and notifications tailored to the drivers profile and preferences.|
+|Im never sure about the payment terms and rates when negotiating with new clients.|- I negotiate directly with clients. <br> - I consult with other drivers to get an idea of standard rates. <br> - I sometimes take a lower rate just to secure the job.|A transparent payment system within the app that standardizes rates, provides clear terms, and offers secure payment gateways.|
+|I often face delays and confusion at loading and unloading points.|-I rely on verbal instructions and paper documents provided at the site. <br>-I occasionally use GPS apps, but they don't provide specific guidance within industrial areas.<br>-I spend extra time looking for the exact location, which affects my schedule.|A "Digital Site Navigation" feature within the app that offers GPS-based navigation to guide drivers to precise loading and unloading points.|
+|I want to work but I don’t have a consistent schedule because I have to take care of my family and other stuff.|- I search for temporary jobs that I can do in few hours.<br>- I ask a friend to take care of my kids while I’m working.<br>- I work during midnight.|A platform where you can drive trucks and negotiate your schedule with truck owners without having any problem.|
+
+**Truck owner**
+
+| Problem | Alternative | Solution |
+| ---- | ---- | ---- |
+|Its costly when my trucks return empty after a delivery.|- I usually accept the loss as a cost of doing business. <br> - I try to find return loads through friends or contacts. <br> - I sometimes offer discounted rates for return loads.|An intelligent system within the app that suggests potential return loads using predictive analytics, ensuring trucks are always optimally utilized.|
+|My trucks often sit idle because I cant find drivers.|- I hire drivers on a contract basis. <br> - I ask around in my network to find drivers. <br> - I post job listings in local newspapers.|An integrated platform that connects truck owners with vetted drivers, complete with ratings, reviews, and availability schedules.|
+|Maintaining and repairing trucks is challenging and costly.|-I rely on local mechanics, but quality and reliability vary.-I hire in-house mechanics, which is expensive.-I use generic maintenance software, but it's not tailored to trucking needs.|A "Truck Maintenance Scheduler" feature within the app that allows to schedule routine maintenance and repairs for their trucks, Automated reminders and notifications for upcoming maintenance tasks.|
+| I have a truck but I don’t know what to do with it, and I’m really busy doing other stuff.|- I use sometimes my truck to personal transportation.<br>- I just leave the truck in the parking lot<br>- When a friend needs the truck for something, I lend him the truck.| A platform where you are able to register your trucks and make some extra income without  effort.|
+
+
+
+**People Needing Truck & Logistics Services**
+
+| Problem | Alternative | Solution |
+| ---- | ---- | ---- |
+|Finding reliable truck drivers or freight carriers is always a challenge.|- I use traditional logistics companies. <br> - I rely on recommendations from friends. <br> - I post my requirements on local bulletin boards.|A platform that lists verified drivers and freight carriers, allowing users to view profiles, reviews, and ratings, and even initiate a bidding system for competitive rates.|
+|Im always unsure about delivery times and cant track shipments in real-time.|- I keep calling or messaging drivers for updates. <br> - I use third-party tracking services, but they arent always accurate. <br> - I just hope for the best and wait.|A feature within the app that provides real-time tracking of shipments, complete with notifications, estimated delivery times, and route updates.|
+|Managing logistics for multiple shipments is overwhelming.|- I use spreadsheets. <br> - I use basic software. <br> - I hire extra staff just for logistics.|An all-in-one dashboard on the platform tailored for businesses, offering automated scheduling, reminders, and a comprehensive view of all shipments.|
+|Ensuring the security and safety of my shipments is a constant concern.|- I rely on trust alone when choosing carriers, which can be risky. <br>- I use insurance to mitigate potential losses, but it doesn't prevent incidents.<br>- I often have to monitor the shipments closely, which is time-consuming.|Within the platform, create a dedicated "Shipment Monitoring and Security Dashboard" that allows users (People Needing Truck & Logistics Services) to have real-time visibility into the safety and security of their shipments.
+
+## Context canvas
+![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
+
+## Personas
+
+### Business owner
+![Persona1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/f92e4c79-191e-401f-80ac-34a5b2c4901d)
+
+### Truck driver
+![Persona 2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/0d47e2ab-c3c5-40df-a217-ee1b5bcf5d04)
+
+### Business Transportation driver
+![Persona 3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/d7a58f26-38d9-47db-8e09-b38615afe525)
+
+## Analytics persona
+
+![PersonaAnalytics](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/241b5349-2bf9-4719-8c76-9c2fe13a9430)
+
+## Empathy maps
+
+### 1. Pick up truck owner 
+![Empathy map](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/45f8ffb7-8dd7-4cac-a685-719f45c606db)
+
+### 2. Pick up truck owner looking for a driver
+![empathy2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/11e50b4e-1a76-41dd-9c22-c54b79044b8c)
+
+### 3. Small frozen food business owner
+![empathy3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/554bba0b-1369-45ba-8bbc-7f21b8e997d3)
+
+### 4. Young Individual Moving to a New City
+![empathy4](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/1c6a3a92-5d6a-40ac-a90d-291b484aeb6e)
+
+### 5. Small gas transportation company for remote populations CEO
+![empathy5](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/68242935-26c8-4424-b2a1-8ac4926142f4)
+
+### 6. Head of company that needs to transport specific loads
+![empathy 6](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/3da54b78-5b89-45db-a220-d13c3bb568cd)
+
+## Business questions
+
+1. App´s Telemetry
+
+ * Which specific features or actions within the app tend to have slower response times or delays?
+
+2. Direct user experience improvement 
+ * Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. 
+
+ * Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. 
+
+ * What percentage of the journey has the transporter completed?
+
+ * How many consecutive hours has the transporter been driving?
+
+3. Features analysis
+
+ * Which is the most used payment method?
+
+ * Which is the functionality less used by the users?
+
+ * How would the addition of the "Real-Time Traffic Alerts" functionality enhance the user experience?
+4. Benefits from Data
+ * Which vehicles are nearing the renewal of their insurance policies? 
+5. 
+ * What are the top 3 cargo types transported in the last month? (Type 1 and 4)
+
+## VD map
+![TuCamion Visualization Data Map drawio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/f34f14d3-c2a7-4ef7-9efe-48bb0c49f54b)
+
+## Functional Scenarios
+
+## Quality Scenarios
