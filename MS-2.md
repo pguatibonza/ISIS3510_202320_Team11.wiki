@@ -87,11 +87,11 @@ This is an app that connects people who owns or have trucks and people or enterp
 
 This is an app that helps people to find group around campus to play sports with.
 
-1. [Interview Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ubaque_uniandes_edu_co/EdQ0sdlihVtLpz5Hv65EPjgBwSKWszlUCy6yQajDnusWSQ)
+1. [interview structure](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12563676/interview_structure.1.pdf)
 
 2. [Full interview](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/56fe9cc7-7946-4ae5-ae0c-ef6cd218c93f)
 
-3. [Interview transcript](https://uniandes-my.sharepoint.com/:w:/r/personal/m_ubaque_uniandes_edu_co/Documents/Interview%20transcript.docx?d=w76132461c64b4988bd076f358ecc286b&csf=1&web=1&e=9LshxA)
+3. [Interview transcript](https://github.com/pguatibonza/ISIS3510_202320_Team11/files/12563677/Interview.transcript.pdf)
 
 4. "What, How, Why, Who" Metodology
 
