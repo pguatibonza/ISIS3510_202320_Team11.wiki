@@ -66,9 +66,14 @@ The revenue model of our application is based on commissions. For each completed
 1. App´s Telemetry
 
  * Which specific features or actions within the app tend to have slower response times or delays?
+    This question belongs to the first type because it is related to crashes, bugs, and performance
+ * What is the distribution of android devices where our app is installed ?
+    This question belongs to the first type because it is related to device-related statistics.
 
+ 
 2. Direct user experience improvement 
  * Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. 
+ * 
 
  * Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. 
 
