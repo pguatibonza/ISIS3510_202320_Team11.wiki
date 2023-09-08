@@ -121,10 +121,10 @@ In general, users can upload their trucks to the system so that they or other dr
 
 ## Quality Scenarios
 
-| | QS1 |
-| --- | --- |
-| **Scenario name** | |
-| **Quality attributes**| |
-| **App status and context** | |
-| **Changes in the context** | |
-| **System reaction** | |
+| | QS1 | QS2 | QS3 |
+| --- | --- | --- | --- |
+| **Scenario name** | Battery consumption of the phone | Lack of consistent internet connection |
+| **Quality attributes**| Performance | Connectivity, Performance |
+| **App status and context** | The mobile app is showing the map with the live route of the truck. | The mobile app is showing the trucks available for the load. |
+| **Changes in the context** | The battery of my phone drops 10% in less than 15 minutes. | The user is leaving the office and he doesn't have wifi anymore. |
+| **System reaction** | The app shows a recommendation to close the map and use it when it is necessary.| The app notifies the user that the connection is poor and if he wants to continue with the process, he has to wait until he has connection again. |
