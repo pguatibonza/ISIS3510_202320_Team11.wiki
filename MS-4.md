@@ -18,6 +18,11 @@ Once the ad is published, a list of available vehicles for the trip will appear 
 
 In general, users can upload their trucks to the system so that they or other drivers can manage them, allowing them to carry out trips according to their location, preferred cargo type, type of vehicle used, and the most convenient schedule.
 
+The revenue model of our application is based on commissions. For each completed trip, a commission will be charged. The cargo distributor will have to pay a fee offered by the truck owner, and then a percentage of this fee goes to our business, while another portion goes to the driver.
+
+
+
+
 ## Analytics persona
 
 ![PersonaAnalytics](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/241b5349-2bf9-4719-8c76-9c2fe13a9430)
