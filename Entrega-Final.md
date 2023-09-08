@@ -120,3 +120,11 @@ In general, users can upload their trucks to the system so that they or other dr
 ## Functional Scenarios
 
 ## Quality Scenarios
+
+| | QS1 |
+| --- | --- |
+| **Scenario name** | |
+| **Quality attributes**| |
+| **App status and context** | |
+| **Changes in the context** | |
+| **System reaction** | |
