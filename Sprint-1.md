@@ -61,7 +61,8 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 |Ensuring the security and safety of my shipments is a constant concern.|- I rely on trust alone when choosing carriers, which can be risky. <br>- I use insurance to mitigate potential losses, but it doesn't prevent incidents.<br>- I often have to monitor the shipments closely, which is time-consuming.|Within the platform, create a dedicated "Shipment Monitoring and Security Dashboard" that allows users (People Needing Truck & Logistics Services) to have real-time visibility into the safety and security of their shipments.
 
 ## Context canvas
-![context_canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69693663/be9a6411-2138-40e2-aa99-1219fe6a6f79)
+![Context canvas](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/284b3f80-3a44-4208-a969-17c61338dc48)
+
 
 ## Personas
 
