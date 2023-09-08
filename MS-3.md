@@ -14,6 +14,9 @@ The ideas made were sent to the group chat where we organize and plan our work. 
 <br>
 <img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/1efb2e6a-022f-406d-80de-66394989e7fc.png" alt="Image 5" width="300" />
 
+![brainstorming](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/14b1e7c1-01cd-4679-9557-2fb0745b427c)
+
+
 ## Problem descriptions and decisions
 
 When choosing the solution for the problem, we first went through a divergent ideaton process by brainstorming. Here, we took into account, at least for a moment, every idea possible. We also looked at different extensions that the solution could have and functionalities that could make the use of the solution even better. However, after taking another look at it, we saw that we were considering a solution that was way bigger than it had to be. A lot of the ideas that we were thinking about including the solution were going far away from the main solution itself. That's when we brought back an idea taught in class: never forget the problem. We remembered that the point of the solution was to solve the main problem and not making it fun. At that point, we started discarding ideas that were not useful, such as filtering by car model or having categories for loads. Things like this were not useful because, after all, these are thing that can be discussed directly between the two parties involved in the solution. This idea of not including things that are already included in the user itself helped us to converge our ideas and focus on simpler but more efficient solution. Having this in mind, we focused not on making things for the user that he or she can do by themselves, for it is redundant, but helping them to to them if they have trouble. After focusing on specific ideas, we were able to ideate a describable solution, which will be explained next.
