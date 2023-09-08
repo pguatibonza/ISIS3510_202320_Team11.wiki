@@ -90,7 +90,3 @@ The revenue model of our application is based on commissions. For each completed
 
 ## VD map
 ![TuCamion Visualization Data Map drawio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/f34f14d3-c2a7-4ef7-9efe-48bb0c49f54b)
-
-## Functional Scenarios
-
-## Quality Scenarios
