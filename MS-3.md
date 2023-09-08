@@ -15,6 +15,7 @@ The ideas made were sent to the group chat where we organize and plan our work. 
 <img src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/1efb2e6a-022f-406d-80de-66394989e7fc.png" alt="Image 5" width="300" />
 
 ![brainstorming](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/14b1e7c1-01cd-4679-9557-2fb0745b427c)
+<img width="644" alt="Screenshot 2023-09-08 at 1 37 25 PM" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/8c13af77-cd03-4d0a-8527-7a8b9023bac4">
 
 
 ## Problem descriptions and decisions
