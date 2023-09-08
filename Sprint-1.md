@@ -98,30 +98,23 @@ Text...
 
 ## Business questions
 
-1. App´s Telemetry
+|\#| Type | Question |
+| --- | --- | --- |
+|1| 1. App's Telemetry| Which specific features or actions within the app tend to have slower response times or delays? | 
+|2| 2. Direct user experience improvement | Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. | 
+|3| 2. Direct user experience improvement | Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. | 
+|4| 2. Direct user experience improvement | What percentage of the journey has the transporter completed? | 
+|5| 2. Direct user experience improvement | How many consecutive hours has the transporter been driving? | 
+|6| 3. Features analysis| Which is the most used payment method? | 
+|7| 3. Features analysis| Which is the functionality less used by the users? | 
+|8| 3. Features analysis| How would the addition of the "Real-Time Traffic Alerts" functionality enhance the user experience? | 
+|9| 4. Benefits from Data| Which vehicles are nearing the renewal of their insurance policies? | 
+|10| 5. (1. App's Telemetry / 4. Benefits from Data)| What are the top 3 cargo types transported in the last month? | 
+|11| . | . | 
+|12| . | . | 
+|13| . | . | 
+|14| . | . | 
 
- * Which specific features or actions within the app tend to have slower response times or delays?
-
-2. Direct user experience improvement 
- * Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. 
-
- * Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. 
-
- * What percentage of the journey has the transporter completed?
-
- * How many consecutive hours has the transporter been driving?
-
-3. Features analysis
-
- * Which is the most used payment method?
-
- * Which is the functionality less used by the users?
-
- * How would the addition of the "Real-Time Traffic Alerts" functionality enhance the user experience?
-4. Benefits from Data
- * Which vehicles are nearing the renewal of their insurance policies? 
-5. 
- * What are the top 3 cargo types transported in the last month? (Type 1 and 4)
 
 ## VD map
 ![TuCamion Visualization Data Map drawio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/f34f14d3-c2a7-4ef7-9efe-48bb0c49f54b)
