@@ -124,6 +124,48 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 
 ## Functional Scenarios
 
+**Functional Scenario 1:** A business owner wants to find a truck for transporting goods
+
+"Given that I have a shipment ready, I want to find available trucks that match my requirements by browsing through the app so that I can ensure timely and safe delivery."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Business owner | The user logs into the app and inputs shipment details, including weight, type, and destination. | The application displays a list of available trucks that match the criteria, along with their ratings and reviews. | The user needs to be connected to the internet. If not, a message prompts them to check their connection. |
+
+**Functional Scenario 2:** A truck driver wants to find available jobs
+
+"Given that I am available for work, I want to view job listings tailored to my profile and preferences so that I can find suitable employment."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck driver | The user logs into the app and checks the 'Available Jobs' section. | The application displays a list of job listings that match the driver's profile, including location, truck type, and preferred routes. | The user needs to be connected to the internet. In case they're not, cached job listings will be displayed. |
+
+**Functional Scenario 3:** A business transportation driver wants to list his truck for hire
+
+"Given that my truck is available, I want to list it on the platform with all necessary details so that potential clients can hire it."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Business Transportation driver | The user logs into the app, goes to the 'List My Truck' section, and fills in all required details. | The application confirms the listing and makes the truck visible to potential clients searching for transportation. | The user needs to be connected to the internet. If not, a message prompts them to save the details and try listing later. |
+
+**Functional Scenario 4:** A truck driver wants to update his availability status
+
+"Given that my schedule has changed, I want to update my availability status on the app so that I only receive job offers when I'm free."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck driver | The user logs into the app and toggles his availability status. | The application updates the driver's status, ensuring he only receives job offers that match his availability. | The user needs to be connected to the internet. If not, a message prompts them to check their connection and try again. |
+
+**Functional Scenario 5:** A business owner wants to track the real-time location of their shipment
+
+"Given that my goods are in transit, I want to monitor the real-time location of the truck carrying my shipment so that I can ensure the safety and timely delivery of my products."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Business owner | The user logs into the app and selects the 'Track Shipment' option, entering the relevant shipment ID or selecting from their active shipments. | The application displays a live map showing the current location of the truck, its route, and estimated time of arrival. | The user needs to be connected to the internet. If the truck's GPS signal is lost, the last known location is displayed with a timestamp. |
+
+
+
 ## Quality Scenarios
 
 |  | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
