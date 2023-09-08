@@ -100,22 +100,22 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 
 ## Business questions
 
-|\#| Type | Question |
-| --- | --- | --- |
+|\#| Type | Question | Explanation |
+| --- | --- | --- | --- |
 |1| 1. App's Telemetry| Which specific features or actions within the app tend to have slower response times or delays? | 
-|2| 2. Direct user experience improvement | Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. | 
-|3| 2. Direct user experience improvement | Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. | 
-|4| 2. Direct user experience improvement | What percentage of the journey has the transporter completed? | 
-|5| 2. Direct user experience improvement | How many consecutive hours has the transporter been driving? | 
-|6| 3. Features analysis| Which is the most used payment method? | 
-|7| 3. Features analysis| Which is the functionality less used by the users? | 
-|8| 3. Features analysis| How would the addition of the "Real-Time Traffic Alerts" functionality enhance the user experience? | 
-|9| 4. Benefits from Data| Which vehicles are nearing the renewal of their insurance policies? | 
-|10| 5. (1. App's Telemetry / 4. Benefits from Data)| What are the top 3 cargo types transported in the last month? | 
-|11| . | . | 
-|12| . | . | 
-|13| . | . | 
-|14| . | . | 
+|2| 2. Direct user experience improvement | Are there adverse weather conditions, road closures, or any obstacles in the way that might cause delays for the driver leading to Cartagena?/ yes, then we have to notify the user that his shipment will take more time to reach the destiny. | .|
+|3| 2. Direct user experience improvement | Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. | .|
+|4| 2. Direct user experience improvement | At what stage of the shipping process is the transporter according to its location and process step?/ We notify the customer of the shipment status. | .|
+|5| 2. Direct user experience improvement | How many consecutive hours has the transporter been driving in the last week?/ Then we notify the driver and the truck owner to have driving time limits for drivers to prevent burnout during their service | .|
+|6| 3. Features analysis| What is the most commonly used payment method by business owners in the last quarter? | .|
+|7| 3. Features analysis| Which functionality is least used by the users in the last month? | .|
+|8| 3. Features analysis| How many users faced delays due to traffic issues in the past month and would benefit from the addition of the "Real-Time Traffic Alerts" functionality? | .|
+|9| 4. Benefits from Data| Which vehicles are nearing the renewal of their insurance policies? | .|
+|10| 5. (1. App's Telemetry / 4. Benefits from Data)| What are the top 3 cargo types transported in the last month? | .|
+|11| 4. Benefits from Data | What are the most preferred truck brands among truck drivers? | .|
+|12| 2. Direct user experience improvement | How long, on average, does it take for the to connect a customer request to a cargo transportation on a business day? | This question can help in understanding the responsiveness of the app, which directly affects the user experience. If the response time is long, it might indicate a need to expand our truck offerings. |
+|13| 5. (1. Feature analysis/ 4. Benefits from Data) | Which routes have the highest demand for cargo transportation in the past three months? | Understanding the most popular routes can help in optimizing the allocation of resources, planning for future expansions, and potentially offering discounts or promotions to stimulate business in less popular areas. |
+|14| 1. App's Telemetry | What is the average session duration of users on the app, and which sections do they spend the most time in? | This can provide insights into user engagement and highlight which parts of the app are most valuable or might need improvements.|
 
 
 ## VD map
