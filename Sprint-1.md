@@ -67,12 +67,21 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 ## Personas
 
 ### Business owner
+
+The next persona is a business owner who will be the primary customer of the app. Their main goals are to easily access cost-effective logistics and transportation services tailored to the type of products they need to move.
+
 ![Persona1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/f92e4c79-191e-401f-80ac-34a5b2c4901d)
 
 ### Truck driver
+
+The next persona is a driver who does not own a truck. They are looking to connect with someone who owns a truck and needs a driver, with the goal of earning income.
+
 ![Persona 2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/0d47e2ab-c3c5-40df-a217-ee1b5bcf5d04)
 
 ### Business Transportation driver
+
+The next persona is an individual who either owns a truck and wants to drive it or intends to hire a truck driver. They aim to generate income from their truck investment by securing a steady stream of customers.
+
 ![Persona 3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/d7a58f26-38d9-47db-8e09-b38615afe525)
 
 ## Analytics persona
@@ -199,6 +208,14 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app, goes to the 'Manage Shipments' section, and starts scheduling multiple shipments, specifying pickup and delivery details for each.| The app creates a comprehensive dashboard displaying all scheduled shipments, their status, and estimated delivery times, helping the user manage logistics efficiently. | The user needs internet connectivity to access and update the dashboard. |
 
+**Functional Scenario 10:** A truck owner wants to review and rate a driver after a completed job.
+
+"Given that a driver has completed a delivery job using my truck, I want to provide feedback and rate the driver's performance to ensure quality service for future jobs."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck owner | The user logs into the app, navigates to the 'Completed Jobs' section, selects the relevant job, and chooses the option to rate and review the driver. | The application allows the user to provide a star rating and leave a written review for the driver. This feedback is then visible to other truck owners and businesses in the driver's profile. | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
+
 ## Quality Scenarios
 
 |  | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
@@ -213,5 +230,4 @@ The next persona represents the individual responsible for product and new featu
 | **QS8** | GUI Responsiveness on Different Devices | Usability, GUI Responsiveness | The mobile app is being accessed on various devices with different screen sizes. | A user with a tablet accesses the app, which was previously used on a smartphone. | The app adjusts its layout and elements to fit the tablet's screen size, ensuring a consistent and user-friendly experience across devices. |
 | **QS9** | Efficient Load Search | Performance, Usability | The mobile app is used by a logistics manager to search for available trucks for a specific shipment.| The logistics manager initiates a search for available trucks with specific criteria, such as truck type and location. |  The app provides search results within seconds, allowing the logistics manager to quickly identify and select suitable trucks for the shipment, enhancing the user's experience and productivity.|
 | **QS10** |  Secure User Authentication Without Lockout | Security, Reliability | A user attempts to log in to their account.| An unauthorized user tries to access the account by entering incorrect login credentials multiple times. |  The app employs strong security measures to protect user accounts from unauthorized access. Instead of locking out the user, it temporarily delays login attempts after a certain number of failures to deter unauthorized access while allowing legitimate users to try again after a short delay. This approach balances security with user convenience.|
-
-
+| **QS11** | Data Encryption and Privacy | Security, Privacy | The mobile app stores and transmits sensitive user data, such as payment details and personal information. | A user is making a payment or transmitting personal details through the app. | The app encrypts all sensitive data using industry-standard encryption protocols. When transmitted, the data is sent over a secure, encrypted connection to ensure user privacy and data protection. Any stored sensitive data is also encrypted at rest, ensuring that even in the event of a data breach, the information remains unreadable and secure. |
