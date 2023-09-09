@@ -144,7 +144,11 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app and inputs shipment details, including weight, type, and destination. | The application displays a list of available trucks that match the criteria, along with their ratings and reviews. | The user needs to be connected to the internet. If not, a message prompts them to check their connection. |
 
-**Functional Scenario 2:** A truck driver wants to find available jobs
+** Functional Scenario 2:** A business owner wants to bid for the service of a truck.
+| --- | --- | --- | --- |
+| Business owner | After the system displays a list of available vehicles, the user makes an offer on the vehicle they consider most suitable. | The application allows the user to make an offer to the truck owner | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
+
+**Functional Scenario 3:** A truck driver wants to find available jobs
 
 "Given that I am available for work, I want to view job listings tailored to my profile and preferences so that I can find suitable employment."
 
@@ -152,7 +156,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck driver | The user logs into the app and checks the 'Available Jobs' section. | The application displays a list of job listings that match the driver's profile, including location, truck type, and preferred routes. | The user needs to be connected to the internet. In case they're not, cached job listings will be displayed. |
 
-**Functional Scenario 3:** A business transportation driver wants to list his truck for hire
+**Functional Scenario 4:** A business transportation driver wants to list his truck for hire
 
 "Given that my truck is available, I want to list it on the platform with all necessary details so that potential clients can hire it."
 
@@ -160,7 +164,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business Transportation driver | The user logs into the app, goes to the 'List My Truck' section, and fills in all required details. | The application confirms the listing and makes the truck visible to potential clients searching for transportation. | The user needs to be connected to the internet. If not, a message prompts them to save the details and try listing later. |
 
-**Functional Scenario 4:** A truck driver wants to update his availability status
+**Functional Scenario 5:** A truck driver wants to update his availability status
 
 "Given that my schedule has changed, I want to update my availability status on the app so that I only receive job offers when I'm free."
 
@@ -168,7 +172,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck driver | The user logs into the app and toggles his availability status. | The application updates the driver's status, ensuring he only receives job offers that match his availability. | The user needs to be connected to the internet. If not, a message prompts them to check their connection and try again. |
 
-**Functional Scenario 5:** A business owner wants to track the real-time location of their shipment
+**Functional Scenario 6:** A business owner wants to track the real-time location of their shipment
 
 "Given that my goods are in transit, I want to monitor the real-time location of the truck carrying my shipment so that I can ensure the safety and timely delivery of my products."
 
@@ -176,7 +180,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app and selects the 'Track Shipment' option, entering the relevant shipment ID or selecting from their active shipments. | The application displays a live map showing the current location of the truck, its route, and estimated time of arrival. | The user needs to be connected to the internet. If the truck's GPS signal is lost, the last known location is displayed with a timestamp. |
 
-**Functional Scenario 6:**  A truck driver encounters unexpected road closures during a delivery and needs to notify relevant parties.
+**Functional Scenario 7:**  A truck driver encounters unexpected road closures during a delivery and needs to notify relevant parties.
 
 "Given that I'm on a delivery job and encounter a road closure, I want to use the app to quickly notify the relevant parties, including the recipient and dispatcher, to keep them updated on the situation."
 
@@ -184,7 +188,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck driver | The user is en route to their destination when they encounter a road closure or unexpected obstacle. |  The app provides a feature that allows the driver to send notifications to the recipient, dispatcher, and any other relevant parties, explaining the situation and providing estimated delay times. | The user must have internet connectivity to send notifications through the app, ensuring all involved parties are informed of the situation in real-time. |
 
-**Functional Scenario 7:** A truck owner wants to find return loads for their empty truck.
+**Functional Scenario 8:** A truck owner wants to find return loads for their empty truck.
 
 "Given that my truck has completed a delivery and is currently empty, I want to find suitable return loads to maximize the utilization of my truck."
 
@@ -192,7 +196,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck owner | The user logs into the app and selects the 'Find Return Loads' option. | The application provides a list of potential return loads based on the truck's location, type, and capacity, along with estimated earnings for each load. | The user needs to be connected to the internet. The app uses predictive analytics to suggest return loads. |
 
-**Functional Scenario 8:**  A truck driver needs to navigate to a loading point.
+**Functional Scenario 9:**  A truck driver needs to navigate to a loading point.
 
 "Given that I have accepted a job, I need guidance to navigate to the precise loading location without getting lost."
 
@@ -200,7 +204,7 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck driver | The user selects the job they've accepted and clicks on the "Navigate to Loading Point" button. | The app opens a navigation feature that provides GPS-based directions to the loading location, including real-time traffic updates. | The user must have GPS enabled on their device, and the app requires internet connectivity for real-time updates. |
 
-**Functional Scenario 9:** A business owner wants to schedule multiple shipments
+**Functional Scenario 10:** A business owner wants to schedule multiple shipments
 
 "Given that I have several shipments to manage, I want to use the app to schedule and coordinate the logistics for all of them efficiently."
 
@@ -208,13 +212,24 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app, goes to the 'Manage Shipments' section, and starts scheduling multiple shipments, specifying pickup and delivery details for each.| The app creates a comprehensive dashboard displaying all scheduled shipments, their status, and estimated delivery times, helping the user manage logistics efficiently. | The user needs internet connectivity to access and update the dashboard. |
 
-**Functional Scenario 10:** A truck owner wants to review and rate a driver after a completed job.
+**Functional Scenario 11:** A truck owner wants to review and rate a driver after a completed job.
 
 "Given that a driver has completed a delivery job using my truck, I want to provide feedback and rate the driver's performance to ensure quality service for future jobs."
 
 | **Persona** | **User action** | **System response** | **Execution context** |
 | --- | --- | --- | --- |
 | Truck owner | The user logs into the app, navigates to the 'Completed Jobs' section, selects the relevant job, and chooses the option to rate and review the driver. | The application allows the user to provide a star rating and leave a written review for the driver. This feedback is then visible to other truck owners and businesses in the driver's profile. | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
+
+** Functional Scenario 12:** A Truck owner wants to assign a vehicle to a known driver.
+" Given that I have a truck and a I know very well a driver, I want to assign him to my truck."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck owner | The truck owner logs into the app, navigates to the 'My trucks' section, selects a truck, and assign it manually to a driver he already knows | The application allows the user to assign a truck to a driver | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
+
+
+
+
 
 ## Quality Scenarios
 
