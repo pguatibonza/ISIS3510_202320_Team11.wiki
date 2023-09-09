@@ -214,13 +214,13 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app, goes to the 'Manage Shipments' section, and starts scheduling multiple shipments, specifying pickup and delivery details for each.| The app creates a comprehensive dashboard displaying all scheduled shipments, their status, and estimated delivery times, helping the user manage logistics efficiently. | The user needs internet connectivity to access and update the dashboard. |
 
-**Functional Scenario 11:** A truck owner wants to review and rate a driver after a completed job.
+**Functional Scenario 11:** A Business owner wants to review and rate a driver after a completed job.
 
 "Given that a driver has completed a delivery job using my truck, I want to provide feedback and rate the driver's performance to ensure quality service for future jobs."
 
 | **Persona** | **User action** | **System response** | **Execution context** |
 | --- | --- | --- | --- |
-| Truck owner | The user logs into the app, navigates to the 'Completed Jobs' section, selects the relevant job, and chooses the option to rate and review the driver. | The application allows the user to provide a star rating and leave a written review for the driver. This feedback is then visible to other truck owners and businesses in the driver's profile. | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
+| Business owner | The user logs into the app, navigates to the 'Completed Jobs' section, selects the relevant job, and chooses the option to rate and review the driver. | The application allows the user to provide a star rating and leave a written review for the driver. This feedback is then visible to other truck owners and businesses in the driver's profile. | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
 
 **Functional Scenario 12:** A Truck owner wants to assign a vehicle to a known driver.
 " Given that I have a truck and a I know very well a driver, I want to assign him to my truck."
