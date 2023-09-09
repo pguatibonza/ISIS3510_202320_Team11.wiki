@@ -144,7 +144,9 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app and inputs shipment details, including weight, type, and destination. | The application displays a list of available trucks that match the criteria, along with their ratings and reviews. | The user needs to be connected to the internet. If not, a message prompts them to check their connection. |
 
-** Functional Scenario 2:** A business owner wants to bid for the service of a truck.
+**Functional Scenario 2:** A business owner wants to bid for the service of a truck
+
+| **Persona** | **User action** | **System response** | **Execution context** |
 | --- | --- | --- | --- |
 | Business owner | After the system displays a list of available vehicles, the user makes an offer on the vehicle they consider most suitable. | The application allows the user to make an offer to the truck owner | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
 
@@ -220,9 +222,8 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck owner | The user logs into the app, navigates to the 'Completed Jobs' section, selects the relevant job, and chooses the option to rate and review the driver. | The application allows the user to provide a star rating and leave a written review for the driver. This feedback is then visible to other truck owners and businesses in the driver's profile. | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
 
-** Functional Scenario 12:** A Truck owner wants to assign a vehicle to a known driver.
+**Functional Scenario 12:** A Truck owner wants to assign a vehicle to a known driver.
 " Given that I have a truck and a I know very well a driver, I want to assign him to my truck."
-
 | **Persona** | **User action** | **System response** | **Execution context** |
 | --- | --- | --- | --- |
 | Truck owner | The truck owner logs into the app, navigates to the 'My trucks' section, selects a truck, and assign it manually to a driver he already knows | The application allows the user to assign a truck to a driver | The user needs to be connected to the internet. The feedback system is designed to promote transparency and quality assurance within the platform. |
