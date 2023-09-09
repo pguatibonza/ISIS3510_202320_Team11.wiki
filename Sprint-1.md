@@ -175,6 +175,32 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Truck driver | The user is en route to their destination when they encounter a road closure or unexpected obstacle. |  The app provides a feature that allows the driver to send notifications to the recipient, dispatcher, and any other relevant parties, explaining the situation and providing estimated delay times. | The user must have internet connectivity to send notifications through the app, ensuring all involved parties are informed of the situation in real-time. |
 
+**Functional Scenario 7:** A truck owner wants to find return loads for their empty truck.
+
+"Given that my truck has completed a delivery and is currently empty, I want to find suitable return loads to maximize the utilization of my truck."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck owner | The user logs into the app and selects the 'Find Return Loads' option. | The application provides a list of potential return loads based on the truck's location, type, and capacity, along with estimated earnings for each load. | The user needs to be connected to the internet. The app uses predictive analytics to suggest return loads. |
+
+**Functional Scenario 8:**  A truck driver needs to navigate to a loading point.
+
+"Given that I have accepted a job, I need guidance to navigate to the precise loading location without getting lost."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck driver | The user selects the job they've accepted and clicks on the "Navigate to Loading Point" button. | The app opens a navigation feature that provides GPS-based directions to the loading location, including real-time traffic updates. | The user must have GPS enabled on their device, and the app requires internet connectivity for real-time updates. |
+
+**Functional Scenario 9:** A business owner wants to schedule multiple shipments
+
+"Given that I have several shipments to manage, I want to use the app to schedule and coordinate the logistics for all of them efficiently."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Business owner | The user logs into the app, goes to the 'Manage Shipments' section, and starts scheduling multiple shipments, specifying pickup and delivery details for each.
+  | The app creates a comprehensive dashboard displaying all scheduled shipments, their status, and estimated delivery times, helping the user manage logistics efficiently. | The user needs internet connectivity to access and update the dashboard. |
+
+
 ## Quality Scenarios
 
 |  | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
