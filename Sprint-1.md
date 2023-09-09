@@ -167,7 +167,13 @@ The next persona represents the individual responsible for product and new featu
 | --- | --- | --- | --- |
 | Business owner | The user logs into the app and selects the 'Track Shipment' option, entering the relevant shipment ID or selecting from their active shipments. | The application displays a live map showing the current location of the truck, its route, and estimated time of arrival. | The user needs to be connected to the internet. If the truck's GPS signal is lost, the last known location is displayed with a timestamp. |
 
+**Functional Scenario 6:**  A truck driver encounters unexpected road closures during a delivery and needs to notify relevant parties.
 
+"Given that I'm on a delivery job and encounter a road closure, I want to use the app to quickly notify the relevant parties, including the recipient and dispatcher, to keep them updated on the situation."
+
+| **Persona** | **User action** | **System response** | **Execution context** |
+| --- | --- | --- | --- |
+| Truck driver | The user is en route to their destination when they encounter a road closure or unexpected obstacle. |  The app provides a feature that allows the driver to send notifications to the recipient, dispatcher, and any other relevant parties, explaining the situation and providing estimated delay times. | The user must have internet connectivity to send notifications through the app, ensuring all involved parties are informed of the situation in real-time. |
 
 ## Quality Scenarios
 
