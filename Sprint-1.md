@@ -197,8 +197,7 @@ The next persona represents the individual responsible for product and new featu
 
 | **Persona** | **User action** | **System response** | **Execution context** |
 | --- | --- | --- | --- |
-| Business owner | The user logs into the app, goes to the 'Manage Shipments' section, and starts scheduling multiple shipments, specifying pickup and delivery details for each.
-  | The app creates a comprehensive dashboard displaying all scheduled shipments, their status, and estimated delivery times, helping the user manage logistics efficiently. | The user needs internet connectivity to access and update the dashboard. |
+| Business owner | The user logs into the app, goes to the 'Manage Shipments' section, and starts scheduling multiple shipments, specifying pickup and delivery details for each.| The app creates a comprehensive dashboard displaying all scheduled shipments, their status, and estimated delivery times, helping the user manage logistics efficiently. | The user needs internet connectivity to access and update the dashboard. |
 
 
 ## Quality Scenarios
