@@ -122,7 +122,8 @@ The next persona represents the individual responsible for product and new featu
 
 
 ## VD map
-![TuCamion Visualization Data Map drawio](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/f34f14d3-c2a7-4ef7-9efe-48bb0c49f54b)
+![TuCamion Visualization Data Map drawio(1)](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/83e5a5bb-3e09-48c8-8171-bd75e099bfe6)
+
 
 ## Functional Scenarios
 
