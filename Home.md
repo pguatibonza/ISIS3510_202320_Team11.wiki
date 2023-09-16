@@ -26,3 +26,6 @@ Problem 4 : Dificulties finding people to practice sports
   * [MS2](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/MS-2)
   * [MS3](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/MS-3)
   * [MS4](https://github.com/pguatibonza/ISIS3510_202320_Team11/wiki/MS-4)
+
+1. Sprint 2
+  * [MS6]
