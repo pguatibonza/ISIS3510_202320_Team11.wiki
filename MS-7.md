@@ -7,6 +7,33 @@ In Colombia, the logistical challenge has been the absence of a direct link betw
 
 ### Prototype
 
+#### Design system
+<img width="685" alt="01" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/8cde81d0-d83e-45d8-b742-0f95c300534a">
+
+#### Color palette
+<img width="685" alt="Color styles" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/acba19de-ce1b-40ef-855c-ba5092301161">
+
+#### Fonts
+<img width="685" alt="Fonts" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/828a274b-dc4e-46a9-b65a-b14a27726117">
+
+#### Icons
+<img width="685" alt="Icons" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/1ae2631a-1dff-4f38-852b-4b1a7e5810b6">
+
+#### Prototype
+https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/93810737-b4f9-42c4-820f-e8f29951d9aa
+
+#### Navigational patterns
+
+|Pattern|UI|
+|----|----|
+|Button navigation bar|<img width="626" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/6a97ebee-938e-438c-b307-73294ab99a55">|
+|Actions bar|<img width="615" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/6e31bdeb-d8a7-4b4f-bf3b-7ad71ae1d81c">|
+|Search bar|<img width="614" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/50be507c-47c4-4bab-accb-0c7166c10b30">|
+|Badge|<img width="610" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/830455e4-070f-4cbf-8b7b-62aa02e0ca18">|
+|Scroll view|<img width="288" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/54b3ca3f-4c4d-44de-a50e-4942607d9477">|
+|Lists|<img width="406" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/26d872bb-66a1-4afa-bacf-96d438e9cfc1">|
+|Text boxes|<img width="385" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ed2c8959-eb99-4388-80eb-e92d24ed2454">|
+|Progress indicator|<img width="460" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/19a2e552-1fef-4a71-a4a0-e2bfc1b3e2f9">|
 
 ### Smart Features
 
