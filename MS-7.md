@@ -35,6 +35,26 @@ https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/93810737-b
 |Text boxes|<img width="385" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ed2c8959-eb99-4388-80eb-e92d24ed2454">|
 |Progress indicator|<img width="460" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/19a2e552-1fef-4a71-a4a0-e2bfc1b3e2f9">|
 
+#### Implemented views
+![Create Load - date](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/0e576103-4f65-4b3c-bab8-4be9b09a8d53)
+![Create Load - destination](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/b774b061-0838-4b2a-b7aa-81eb39f498a4)
+![Create Load - details](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/d350914c-9bb0-4a41-9fff-59a5bb66f005)
+![Edit Load-1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/1c0b4d1e-37c9-4c56-9c4b-a664e70d49e6)
+![Edit Load](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/eb5b1257-0696-48cd-a8ef-2bd8762f4038)
+![Homepage](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/f7b775e5-55e4-4693-bb54-dcbd42b50ab6)
+![Landing](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/02d0b1fb-791b-455e-896a-de80b0b22ab5)
+![Loads](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ef11e634-3da0-409d-9d9b-c9fbd50ddc62)
+![Log In](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/beba0813-c44c-4ba8-8387-5276985453aa)
+![Send - 2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/2e6296d8-7e58-430b-aee8-e28200770e45)
+![Send - 3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/aca3f4f7-811a-44ea-821d-a955189a5419)
+![Send - 4](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/e9ef2a9b-0944-4b61-a45d-a5442da445ae)
+![Send - 5](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/6da71b5a-2603-4b52-8e0a-cb5883f80e71)
+![Send](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c9e8286c-3c61-4551-9cfa-98c15142b40f)
+![Sign In-1](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/e3182889-24c9-4a2e-9294-9c86364eab6e)
+![Sign In-2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/a4b8881d-e019-41d2-985d-8a38c3965705)
+![Sign In](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/3f8cf714-ec9a-4486-8892-794b9036c9fe)
+
+
 ### Smart Features
 
 The most important way our smart features helps us to generate value is the competitive advantage our business model has among the traditional way of hiring a cargo transportation service in the city, and even in our country. The cargo transportation companies´ process for carrying a determined load must consider the evaluation of the vehicle's safety, cargo information, driver data, company that owns the merchandise, company in charge of moving the load, security and legal permits, among many other processes, only for doing a single shipment. With our application, must of this data would be quickly registered when a new trip is started.
