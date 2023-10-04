@@ -9,7 +9,7 @@
 
 | ID | Implemented in | Type | Question | Rational |
 |---|---|---|---|---|
-|3| App as a feature | 2 - Direct user experience improvement | Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. | To efficiently match transporters with users, reducing wait times and optimizing the transportation process. |
+|3| App as a feature | 2 - Direct user experience improvement | Is the clicks ?/ Yes, then notify the transporter that he can take the cargo and deliver it. | To efficiently match transporters with users, reducing wait times and optimizing the transportation process. |
 |10|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the top 3 cargo types transported in the last month?|To gain insights into market trends and preferences, which can guide business strategies and partnerships.|
 |11|Analytics Engine|4. Benefits from Data|What are the most preferred truck brands among truck drivers?|To better understand driver preferences, which can inform promotions and recommendations for truck owners partnering with truck factories, we can explore opportunities to generate additional income for the app.|
 |13|Analytics Engine|5 (1. Feature analysis/ 4. Benefits from Data)|Which routes have the highest demand for cargo transportation in the past three months?|Understanding the most popular routes can help in optimizing the allocation of resources, planning for future expansions, and potentially offering discounts or promotions to stimulate business in less popular areas.|
@@ -53,7 +53,7 @@ The Singleton pattern ensures that there is only one instance of the class in th
 MVC enforces a clear separation of concerns, dividing the application into three interconnected components: Model, View, and Controller. This separation makes the codebase more modular, easier to understand, and maintain. MVC promotes several attribute requirements, like modularity, scalability, Maintainability, Testability,etc. The pattern ensures an organized codebase, making it easy to navigate, and allows for user interface updates without affecting the underlying logic. Adaptability to change is a key feature, and MVC is compatible with various platforms, making it suitable for different types of applications. Therefore, we used this pattern to ensure that all the non-functional requirements are accomplished.
 
 #### Observer
- In summary, the Observer pattern facilitates the creation of systems where objects can dynamically subscribe to and receive updates about changes in another object. It promotes flexibility, maintainability, and decoupling in software architectures. We use the observer pattern in our code to notify users(load owners, drivers and truck owners) the status of the trip. 
+ In summary, the Observer pattern facilitates the creation of systems where objects can dynamically subscribe to and receive updates about changes in another object. It promotes flexibility, maintainability, and decoupling in software architectures. We use the observer pattern in our code to notify users(load owners, drivers and truck owners) the status of the trip. Besides, the observer pattern is used to change the design of the app to dark mode. As soon as the phone reaches 6:00 pm (night), the observer notifies the controller, and it changes the light theme of the page to dark theme. The observer also notifies when it is 6:00 am (day), so the controller changes the theme again.
 
 
 
