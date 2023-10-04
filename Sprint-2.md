@@ -9,7 +9,7 @@
 
 | ID | Implemented in | Type | Question | Rational |
 |---|---|---|---|---|
-|3| App as a feature | 2 - Direct user experience improvement | Is the clicks ?/ Yes, then notify the transporter that he can take the cargo and deliver it. | To efficiently match transporters with users, reducing wait times and optimizing the transportation process. |
+|3| App as a feature | 2 - Direct user experience improvement |  ?/ Yes, then notify the transporter that he can take the cargo and deliver it. | To efficiently match transporters with users, reducing wait times and optimizing the transportation process. |
 |10|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the top 3 cargo types transported in the last month?|To gain insights into market trends and preferences, which can guide business strategies and partnerships.|
 |11|Analytics Engine|4. Benefits from Data|What are the most preferred truck brands among truck drivers?|To better understand driver preferences, which can inform promotions and recommendations for truck owners partnering with truck factories, we can explore opportunities to generate additional income for the app.|
 |13|Analytics Engine|5 (1. Feature analysis/ 4. Benefits from Data)|Which routes have the highest demand for cargo transportation in the past three months?|Understanding the most popular routes can help in optimizing the allocation of resources, planning for future expansions, and potentially offering discounts or promotions to stimulate business in less popular areas.|
