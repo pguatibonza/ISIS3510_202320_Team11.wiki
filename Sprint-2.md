@@ -45,5 +45,5 @@ The culmination of our intricate data processing is elegantly presented to our u
 
 ### Architectural design 
 
-![Clase UML - ArchitecturalDesign](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/6c5f6bb0-26e7-4817-8ac7-d07468b8349e)
+![Clase UML - ArchitecturalDesign](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/4530fd1c-8b0f-441a-b430-7fe95ad347f0)
 
