@@ -39,3 +39,9 @@ The culmination of our intricate data processing is elegantly presented to our u
 * Revolutionize Report Generation: Tapping into cloud-centric data processing platforms, such as AWS Lambda or Google Cloud Functions, would profoundly transform our report generation processes. This shift promises efficiency, accuracy, and a notable reduction in manual oversight.
 * Introduce Interactive Visualization Tools: Elevating our user engagement, the introduction of dynamic dashboards or visualization platforms would grant users the autonomy to delve into the reports. Such tools would facilitate interactive data exploration, enabling users to derive richer, more personalized insights from our amassed data.
 
+### UML diagram
+
+![Clase UML](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/95af1cae-54d2-43d0-ba99-51534414cd91)
+
+### Architectural design 
+
