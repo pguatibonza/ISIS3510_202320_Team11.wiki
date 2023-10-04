@@ -55,5 +55,11 @@ MVC enforces a clear separation of concerns, dividing the application into three
 #### Observer
  In summary, the Observer pattern facilitates the creation of systems where objects can dynamically subscribe to and receive updates about changes in another object. It promotes flexibility, maintainability, and decoupling in software architectures. We use the observer pattern in our code to notify users(load owners, drivers and truck owners) the status of the trip. Besides, the observer pattern is used to change the design of the app to dark mode. As soon as the phone reaches 6:00 pm (night), the observer notifies the controller, and it changes the light theme of the page to dark theme. The observer also notifies when it is 6:00 am (day), so the controller changes the theme again.
 
-
-
+| # | Name | Description | Screenshot| Feature Type |
+|---|---|---|---|---|
+| 1 |Registration| The persona inserts his data and authenticates as user(load owner, driver, truck owner). This functionality is connected to the backend | --- | Authentication|
+|2 |Login |The user inserts his credentials and can access to the his respective functionalities. This functionality is connected to the backend|---|Authentication|
+|3 |List Trips |The load owner can see all the historic data of the trips he has created|---|---|
+|4| Create AccessPoint |The load owner creates an accesspoint where the load is going to be picked or dropped |---|---|
+|5 |Location |The user can see his location |---|Sensor|
+|6|Dark mode |---|---|---|
