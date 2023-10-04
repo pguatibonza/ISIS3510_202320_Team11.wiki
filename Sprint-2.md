@@ -39,11 +39,11 @@ The culmination of our intricate data processing is elegantly presented to our u
 * Revolutionize Report Generation: Tapping into cloud-centric data processing platforms, such as AWS Lambda or Google Cloud Functions, would profoundly transform our report generation processes. This shift promises efficiency, accuracy, and a notable reduction in manual oversight.
 * Introduce Interactive Visualization Tools: Elevating our user engagement, the introduction of dynamic dashboards or visualization platforms would grant users the autonomy to delve into the reports. Such tools would facilitate interactive data exploration, enabling users to derive richer, more personalized insights from our amassed data.
 
-### UML diagram
+## UML diagram
 
 ![Clase UML](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/95af1cae-54d2-43d0-ba99-51534414cd91)
 
-### Architectural design 
+## Architectural design 
 ![Clase UML - ArchitecturalDesign](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/55f8af8f-b475-4e9e-8777-5d9f19c3527c)
 
 #### Singleton Pattern 
@@ -55,11 +55,24 @@ MVC enforces a clear separation of concerns, dividing the application into three
 #### Observer
  In summary, the Observer pattern facilitates the creation of systems where objects can dynamically subscribe to and receive updates about changes in another object. It promotes flexibility, maintainability, and decoupling in software architectures. We use the observer pattern in our code to notify users(load owners, drivers and truck owners) the status of the trip. Besides, the observer pattern is used to change the design of the app to dark mode. As soon as the phone reaches 6:00 pm (night), the observer notifies the controller, and it changes the light theme of the page to dark theme. The observer also notifies when it is 6:00 am (day), so the controller changes the theme again.
 
-| # | Name | Description | Screenshot| Feature Type |
+## Implemented Features
+
+| # |Name | Description | Screenshot| Feature Type |
 |---|---|---|---|---|
-| 1 |Registration| The persona inserts his data and authenticates as user(load owner, driver, truck owner). This functionality is connected to the backend | --- | Authentication|
-|2 |Login |The user inserts his credentials and can access to the his respective functionalities. This functionality is connected to the backend|---|Authentication|
-|3 |List Trips |The load owner can see all the historic data of the trips he has created|---|---|
-|4| Create AccessPoint |The load owner creates an accesspoint where the load is going to be picked or dropped |---|---|
-|5 |Location |The user can see his location |---|Sensor|
-|6|Dark mode |---|---|---|
+| 1 | Registration | The persona inserts his data and authenticates as user(load owner, driver, truck owner). This functionality is connected to the backend |<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/e6d819a4-c8d1-43a1-ab0b-340b0caf3903"> <img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ddff42f3-4c35-473b-9665-862f9b293d9b">| Allows Users Authentication|
+|2 |Login |The user inserts his credentials and can access to the his respective functionalities. This functionality is connected to the backend|<img width="263" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/b906d1cf-bd80-4d5c-b05e-601948f24a3c"> <img width="271" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ae221741-3484-4fe2-8c81-028811290124">| Allows Users Authentication |
+|3|Dark mode |Changes automatically home's theme between light mode and dark mode. If it is between 6 pm and 6 am, dark mode is applied, else is light mode.|<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/d10980f1-462b-4eee-a667-4604c8d67442">|Smart feature.|
+|4 |City shown on home |The city where the user is located is shown on home so he can know where his trips can start from|<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/5155aaca-5c50-410b-b564-2c095050c805">|Context aware|
+| 5|GPS for localization |The app retrieves via GPS on the phone the exact longitude and latitude of the user in order to be able the city where he is|
+<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/18dc3b9d-a623-4edd-b7ba-9bcc427e28d3">|Uses one sensor|
+
+| |List Trips |The load owner can see all the historic data of the trips he has created|---||
+|| Create AccessPoint |The load owner creates an accesspoint where the load is going to be picked or dropped ||Context aware|
+| |Location |The user can see his location |---|Sensor|
+
+
+### Ethics
+
+https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/34f6bf7a-79e8-456d-b036-842060a4224b
+
+
