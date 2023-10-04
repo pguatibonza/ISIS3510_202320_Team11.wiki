@@ -1,0 +1,41 @@
+## Repositories
+### Flutter repository
+### Kotlin repository
+### Backend repository
+
+## Business questions to implement
+
+### BQ as feature in the app
+
+| ID | Implemented in | Type | Question | Rational |
+|---|---|---|---|---|
+|3| App as a feature | 2 - Direct user experience improvement | Is there a user who needs cargo transportation and a transporter is available nearby?/ Yes, then notify the transporter that he can take the cargo and deliver it. | To efficiently match transporters with users, reducing wait times and optimizing the transportation process. |
+|10|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the top 3 cargo types transported in the last month?|To gain insights into market trends and preferences, which can guide business strategies and partnerships.|
+|11|Analytics Engine|4. Benefits from Data|What are the most preferred truck brands among truck drivers?|To better understand driver preferences, which can inform promotions and recommendations for truck owners partnering with truck factories, we can explore opportunities to generate additional income for the app.|
+|13|Analytics Engine|5 (1. Feature analysis/ 4. Benefits from Data)|Which routes have the highest demand for cargo transportation in the past three months?|Understanding the most popular routes can help in optimizing the allocation of resources, planning for future expansions, and potentially offering discounts or promotions to stimulate business in less popular areas.|
+
+
+## Analytics Pipeline
+![sprint2-diagrama](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/aa35b0b0-e77c-4e52-875f-602d3cc24a2c)
+
+### Data Source Layer:
+Our dynamic data source primarily stems from real-time user interactions within our mobile application. Each time the app communicates with our backend, whether it's for data retrieval or submission, it taps into the API. Meanwhile, all enduring data, which includes user profiles, app settings, and historical records, finds its residence in SQLite databases, ensuring swift and seamless access.
+
+### Ingestion and Integration Layer:
+At the moment, our data ingestion mechanism requires manual initiation. This is achieved by sending a POST request to our designated /api/report endpoint. Recognizing the limitations of this manual approach, we're actively researching ways to upgrade this process. One promising avenue is leveraging a cloud-based solution like Cloud Scheduler, which would automate these data ingestion tasks and reduce potential human error.
+
+### Storage Layer:
+While embarking on development tasks, SQLite databases serve as our cornerstone for data storage. Their lightweight structure and reliability make them an excellent choice for local testing and preliminary data handling.
+
+### Processing/Computation Layer:
+Our data analytics prowess is centralized within the /api/report endpoint of our Django backend. This intricate component shoulders the responsibility of data extraction, processing, and eventual report formation. It's engineered to efficiently sift through our SQLite database, execute sophisticated data algorithms, and curate insightful reports that capture the essence of our data.
+
+### Presentation Layer:
+The culmination of our intricate data processing is elegantly presented to our user base via email communications. These timely emails, dispatched using the robust SMTP protocol, not only encompass the crafted reports but also highlight the timestamp of their creation, ensuring users are always updated with the latest insights.
+
+### Prospective Enhancements:
+
+* Transition to Cloud Paradigms: By adopting cloud-driven storage and database solutions, we stand to gain unparalleled scalability and bolstered data integrity. This migration would also fortify our data security protocols and guarantee seamless data access, irrespective of traffic surges.
+* Revolutionize Report Generation: Tapping into cloud-centric data processing platforms, such as AWS Lambda or Google Cloud Functions, would profoundly transform our report generation processes. This shift promises efficiency, accuracy, and a notable reduction in manual oversight.
+* Introduce Interactive Visualization Tools: Elevating our user engagement, the introduction of dynamic dashboards or visualization platforms would grant users the autonomy to delve into the reports. Such tools would facilitate interactive data exploration, enabling users to derive richer, more personalized insights from our amassed data.
+
