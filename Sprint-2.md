@@ -1,7 +1,7 @@
 ## Repositories
-Flutter repository
-[Kotlin Repository](https://github.com/isamgalindo/MiCamion2)
-Backend repository
+- Flutter repository
+- [Kotlin Repository](https://github.com/isamgalindo/MiCamion2)
+- Backend repository
 
 ## Business questions to implement
 
