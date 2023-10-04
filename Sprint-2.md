@@ -1,7 +1,7 @@
 ## Repositories
-### Flutter repository
-### Kotlin repository
-### Backend repository
+Flutter repository
+Kotlin repository
+Backend repository
 
 ## Business questions to implement
 
