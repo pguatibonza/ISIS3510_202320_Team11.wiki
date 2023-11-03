@@ -4,20 +4,28 @@
 - [Backend Repository](https://github.com/pguatibonza/ISIS3510_202320_Team11_Back)
 
 ## Design Solutions
+TODO
 
 ## Functionalities and Design Details
+TODO
 
 ### Features delivered in this Sprint
+TODO
 
 ### BQs for this Sprint
+TODO
 
 ### Eventual Connectivity Strategies
+TODO
 
 ### Local Storage Strategies
+TODO
 
 ### Multi-threading Strategies
+TODO
 
 ### Caching Strategies
+TODO
 
 ## Ethics
 
