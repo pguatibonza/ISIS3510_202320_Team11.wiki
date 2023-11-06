@@ -75,7 +75,8 @@ Lastly, in the trip detail view, it is necessary to display the locations of bot
 
 
 ### Caching Strategies
-TODO
+
+Regarding caching strategies in the frontend, our approach involves using a package, such as Cache Manager, which allows us to store and manage data efficiently. Initially, we check for the existence of the 'trips' file in the cache. If this file is null and already synchronized, indicating a lack of cached data, we then retrieve the necessary information from the backend. Upon receiving the data from the backend, it's stored asynchronously in the cache with the 'trips' key. Subsequently, when this key is not empty, the file content is read as a string and then processed to display the relevant information to the 'load owner'. This caching method helps streamline data retrieval and display, optimizing the user experience by reducing backend calls when cached data is available.
 
 ## Ethics
 
