@@ -64,7 +64,15 @@ TODO
 Shared Preferences, as a local storage strategy in the frontend, allows the persistent storage of simple key-value pairs on the device. It's commonly utilized for retaining small amounts of data like user preferences, settings, or cached information. In our implementation, we utilize Shared Preferences to store user data, enabling its display in the Profile View. Additionally, this tool is employed for storing characteristics during the creation of a load, presenting these details in the final trip information. Leveraging Shared Preferences helps streamline the user experience by storing crucial user information, reducing the need to repeatedly retrieve this data from the backend, especially when creating new trips.
 
 ### Multi-threading Strategies
-TODO
+
+For multithreading techniques we used the concurrency design pattern. In the case of Kotlin, we used coroutines and its libraries. The way we used them was to create a coroutine apart from the main “thread” to do the long tasks while using the main thread to let the user know that something is going on in the back and that he has to wait or that he can keep using the app while something is being fetched. This is used in the authentication: while the main thread displays a loading screen, the coroutine goes to the back to authenticate the user. It is also used to fetch the Load Owner trips without stopping the main thread.
+
+In the case of Flutter, multithreading strategies are utilized in various parts of the application. First and foremost, it is used for connecting to the backend, which can be divided into several occasions. Initially, it is employed during the authentication process. When a user logs in, it checks and retrieves the corresponding token.
+
+Subsequently, the application employs multithreading when accessing information about trips displayed on the home screen for the "load owner." Similarly, when creating a new trip, there are two stages involved. First, a point of access needs to be created, which includes two multithreading strategies. The first strategy involves mapping the user's location and converting it into an address, while the second one is responsible for posting the point of access to the backend. The second stage involves posting cargo information to finally create the trip.
+
+Lastly, in the trip detail view, it is necessary to display the locations of both the pickup and drop-off points on a map using Google services. To ensure that the information is displayed seamlessly and the screen doesn't wait for Google services' responses, multithreading strategies are employed to enhance the user experience.
+
 
 ### Caching Strategies
 TODO
