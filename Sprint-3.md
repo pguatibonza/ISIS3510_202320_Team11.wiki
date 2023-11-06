@@ -15,7 +15,8 @@ Eventual Connectivity Strategy: Retries were implemented as a workaround to sudd
 
 Here's an example of how the getTop3RoutesByPickupAndDropoff() function manages connection loss using retries:
 
-<img width="883" alt="Captura de pantalla 2023-11-06 a la(s) 3 53 30 p  m" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/ae6f87bb-4997-4b5b-b654-455ea214b347">
+![code](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/87ecffaa-4aa1-4b71-8f29-328471f33371)
+
 
 ### Scenario 2: Losing Connection When Assigning a Trip to a Trailer
 
@@ -23,7 +24,7 @@ Behavior: When a user assigns a trip to a trailer, the corresponding backend end
 
 Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a workaround to sudden connection loss during database interactions when assigning a trip to a trailer.
 
-<img width="891" alt="Captura de pantalla 2023-11-06 a la(s) 3 54 33 p  m" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/3086b9e8-8e25-41c7-bfa3-e63b4795dc24">
+![code2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/6bd36514-43a6-49e5-b889-2e259e43e7c6)
 
 
 ## Functionalities and Design Details
