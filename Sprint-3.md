@@ -4,6 +4,9 @@
 - [Backend Repository](https://github.com/pguatibonza/ISIS3510_202320_Team11_Back)
 
 ## Design Solutions
+### Design decisions and the why behind them
+To ensure the application can handle possible connection problems, we've made design choices focusing on an "eventual connectivity" approach. This means incorporating a strategy that involves retries during critical database operations. The goal is to tackle temporary connection issues that might occur. For example, in situations where reports are being generated or trips are being assigned to trailers, the system retries database actions if it encounters an "OperationalError," which signals a potential loss of connection. We've set a specific number of retry attempts and intervals between attempts to re-establish the connection and execute these operations. We made this decision to create a more resilient and strong system that can manage temporary connection problems without immediately failing. The retry mechanism provides a cushion, allowing the system to recover from short-lived network disruptions and continue essential operations. Additionally, logging these issues after exhausting all retries helps developers track and understand these occurrences, providing insights into the frequency and patterns of connection problems. This helps in continuously enhancing the application's ability to handle such issues.
+
 ### Scenario 1: Losing Connection When Generating Report
 
 Behavior: When a user tries to generate a report, the backend endpoint is called (/report), triggering the generateReport() function. Subsequently, the function accesses various sub-functions that interact with the database.
