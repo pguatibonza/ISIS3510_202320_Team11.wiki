@@ -57,7 +57,8 @@ TODO
 |Analytics Engine|5 (1. Feature analysis/ 4. Benefits from Data)|What is the mean trip time?|To analyze average trip durations, providing valuable insights for optimizing routes, enhancing user experience, and fostering efficient logistics strategies.|
 
 ### Eventual Connectivity Strategies
-TODO
+
+In our system, the eventual connectivity strategy primarily relied on implementing retry mechanisms for critical database operations to manage and recover from sudden connection losses. This approach specifically focused on scenarios involving the generation of reports and the assignment of trips to trailers. The implemented strategy involved retry attempts at predetermined intervals when connection issues, indicated by the OperationalError, occurred during database interactions. The system automatically initiated these retries to re-establish the connection, ensuring the continuity of essential operations. This general strategy of retry attempts was vital in enabling the system to effectively handle transient connectivity problems, reducing the immediate impact of connection losses and providing a more robust and fault-tolerant system. By employing these retry mechanisms, the system aimed to ensure the smooth functioning of critical processes despite temporary connection disruptions, ultimately improving the user experience and system reliability.
 
 ### Local Storage Strategies
 
