@@ -8,7 +8,8 @@
 
 Behavior: When a user tries to generate a report, the backend endpoint is called (/report), triggering the generateReport() function. Subsequently, the function accesses various sub-functions that interact with the database.
 
-Eventual Connectivity Strategy: Retries were implemented as a workaround to sudden connection loss during database interactions within the sub-functions. If a connection issue arises, the function attempts a certain number of retries before potentially logging the failure and handling it accordingly.
+Eventual Connectivity Strategy: Retries were implemented as a workaround to sudden connection loss during database interactions within the sub-functions. If a connection issue arises, the function attempts 3 retries before potentially logging the failure and handling it accordingly.
+
 Here's an example of how the getTop3RoutesByPickupAndDropoff() function manages connection loss using retries:
 
 <img width="883" alt="Captura de pantalla 2023-11-06 a la(s) 3 53 30 p  m" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/ae6f87bb-4997-4b5b-b654-455ea214b347">
