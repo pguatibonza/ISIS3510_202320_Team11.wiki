@@ -30,7 +30,17 @@ Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a w
 TODO
 
 ### Features delivered in this Sprint
-TODO
+| # |Name | Description | Screenshot| Feature Type |
+|---|---|---|---|---|
+| 1 | Registration | The persona inserts his data and authenticates as user(load owner, driver, truck owner). This functionality is connected to the backend |<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/e6d819a4-c8d1-43a1-ab0b-340b0caf3903"> <img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ddff42f3-4c35-473b-9665-862f9b293d9b">| Allows Users Authentication|
+|2 |Login |The user inserts his credentials and can access to the his respective functionalities. This functionality is connected to the backend|<img width="263" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/b906d1cf-bd80-4d5c-b05e-601948f24a3c"> <img width="271" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ae221741-3484-4fe2-8c81-028811290124">| Allows Users Authentication |
+|3|Dark mode |Changes automatically home's theme between light mode and dark mode. If it is between 6 pm and 6 am, dark mode is applied, else is light mode.|<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/d10980f1-462b-4eee-a667-4604c8d67442">|Smart feature.|
+|4 |City shown on home |The city where the user is located is shown on home so he can know where his trips can start from|<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/5155aaca-5c50-410b-b564-2c095050c805">|Context aware|
+| 5|GPS for localization |The app retrieves via GPS on the phone the exact longitude and latitude of the user in order to be able the city where he is|<img width="282" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/18dc3b9d-a623-4edd-b7ba-9bcc427e28d3">|Uses one sensor|
+| 6 | List Trips | The load owner can see all the historic data of the trips he has created | * | * |
+| 7 | Create AccessPoint | The load owner creates an accesspoint where the load is going to be picked or dropped  | * | Context aware |
+| 8 | Location | The user can see his location | * | Sensor |
+
 
 ### BQs for this Sprint
 | Implemented in | Type | Question | Rational |
