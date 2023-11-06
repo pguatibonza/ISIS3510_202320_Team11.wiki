@@ -24,7 +24,7 @@ Behavior: When a user assigns a trip to a trailer, the corresponding backend end
 
 Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a workaround to sudden connection loss during database interactions when assigning a trip to a trailer.
 
-![code2](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/6bd36514-43a6-49e5-b889-2e259e43e7c6)
+![code3](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/29c16b0a-693a-4343-aed5-a64670938212)
 
 
 ## Functionalities and Design Details
