@@ -14,7 +14,7 @@ TODO
 
 ### BQs for this Sprint
 | Implemented in | Type | Question | Rational |
-|---|---|---|---|---|
+|---|---|---|---|
 | Analytics Engine | 1: App's Telemetry | What are the function calls in the backend services that take the longest? | To identify potential bottlenecks or issues in the app that may hinder user experience and require optimization. |
 |Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)| What are the most common places where loads are picked up? |To identify popular pick-up locations, empowering data-driven decisions for business growth, targeted marketing, and strategic partnerships within high-demand areas|
 |Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the most common places where loads are dropped off?|To uncover drop-off patterns, enabling strategic business decisions and partnership opportunities based on market demand and user behavior. |
