@@ -40,11 +40,11 @@ TODO
 | 6 | List Trips | The load owner can see all the historic data of the trips he has created | * | * |
 | 7 | Create AccessPoint | The load owner creates an accesspoint where the load is going to be picked or dropped  | * | Context aware |
 | 8 | Location | The user can see his location | * | Sensor |
-| 8 | Smart feature : Fill fields of location automatically | The user can see his location | * | * |
-| 9 | Create Load | * | * | * |
-| 10 | Location | The user can see his location | * | Sensor |
-| 11 | Trip Detail | The user can see his location | * | Sensor |
-| 12 | See location of the pickup and dropoff points | * | * | * |
+| 9 | Smart feature : Fill fields of location automatically | The user can see his location | * | * |
+| 10 | Create Load | * | * | * |
+| 11 | Location | The user can see his location | * | * |
+| 12 | Trip Detail | The user can see his location | * | * |
+| 13 | See location of the pickup and dropoff points | * | * | * |
 
 
 
