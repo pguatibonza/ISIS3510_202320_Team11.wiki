@@ -60,7 +60,8 @@ TODO
 TODO
 
 ### Local Storage Strategies
-TODO
+
+Shared Preferences, as a local storage strategy in the frontend, allows the persistent storage of simple key-value pairs on the device. It's commonly utilized for retaining small amounts of data like user preferences, settings, or cached information. In our implementation, we utilize Shared Preferences to store user data, enabling its display in the Profile View. Additionally, this tool is employed for storing characteristics during the creation of a load, presenting these details in the final trip information. Leveraging Shared Preferences helps streamline the user experience by storing crucial user information, reducing the need to repeatedly retrieve this data from the backend, especially when creating new trips.
 
 ### Multi-threading Strategies
 TODO
