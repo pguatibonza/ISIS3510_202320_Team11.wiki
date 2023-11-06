@@ -64,7 +64,7 @@ In our system, the eventual connectivity strategy primarily relied on implementi
 
 #### Shared Preferences Package
 Shared Preferences, as a local storage strategy in the frontend, allows the persistent storage of simple key-value pairs on the device. It's commonly utilized for retaining small amounts of data like user preferences, settings, or cached information. In our implementation, we utilize Shared Preferences to store user data, enabling its display in the Profile View. Additionally, this tool is employed for storing characteristics during the creation of a load, presenting these details in the final trip information. Leveraging Shared Preferences helps streamline the user experience by storing crucial user information, reducing the need to repeatedly retrieve this data from the backend, especially when creating new trips.
-
+Flutter : 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/8efb4843-b4fc-44f1-a7e5-d552ec422061)
 
 
@@ -74,6 +74,7 @@ Shared Preferences, as a local storage strategy in the frontend, allows the pers
 For multithreading techniques we used the concurrency design pattern. In the case of Kotlin, we used coroutines and its libraries. The way we used them was to create a coroutine apart from the main “thread” to do the long tasks while using the main thread to let the user know that something is going on in the back and that he has to wait or that he can keep using the app while something is being fetched. This is used in the authentication: while the main thread displays a loading screen, the coroutine goes to the back to authenticate the user. It is also used to fetch the Load Owner trips without stopping the main thread.
 
 In the case of Flutter, multithreading strategies are utilized in various parts of the application. First and foremost, it is used for connecting to the backend, which can be divided into several occasions. Initially, it is employed during the authentication process. When a user logs in, it checks and retrieves the corresponding token.
+
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/387e4c6d-bb6c-4519-ba7f-44319ffe79fb)
 
 
@@ -92,7 +93,7 @@ Lastly, in the trip detail view, it is necessary to display the locations of bot
 
 #### Cache Manager Package
 Regarding caching strategies in the frontend, our approach involves using a package, such as Cache Manager, which allows us to store and manage data efficiently. Initially, we check for the existence of the 'trips' file in the cache. If this file is null and already synchronized, indicating a lack of cached data, we then retrieve the necessary information from the backend. Upon receiving the data from the backend, it's stored asynchronously in the cache with the 'trips' key. Subsequently, when this key is not empty, the file content is read as a string and then processed to display the relevant information to the 'load owner'. This caching method helps streamline data retrieval and display, optimizing the user experience by reducing backend calls when cached data is available.
-
+Flutter: 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/d9b8243f-479e-489a-b6ab-a99172ac237b)
 
 
