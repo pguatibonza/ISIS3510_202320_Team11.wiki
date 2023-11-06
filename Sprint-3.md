@@ -28,7 +28,6 @@ Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a w
 
 
 ## Functionalities and Design Details
-TODO
 
 ### Features delivered in this Sprint
 | # |Name | Description | Screenshot| Feature Type |
