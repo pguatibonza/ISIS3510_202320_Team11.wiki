@@ -7,6 +7,7 @@
 ### Scenario 1: Losing Connection When Generating Report
 
 Behavior: When a user tries to generate a report, the backend endpoint is called (/report), triggering the generateReport() function. Subsequently, the function accesses various sub-functions that interact with the database.
+
 Eventual Connectivity Strategy: Retries were implemented as a workaround to sudden connection loss during database interactions within the sub-functions. If a connection issue arises, the function attempts a certain number of retries before potentially logging the failure and handling it accordingly.
 Here's an example of how the getTop3RoutesByPickupAndDropoff() function manages connection loss using retries:
 
@@ -15,6 +16,7 @@ Here's an example of how the getTop3RoutesByPickupAndDropoff() function manages 
 ### Scenario 2: Losing Connection When Assigning a Trip to a Trailer
 
 Behavior: When a user assigns a trip to a trailer, the corresponding backend endpoint is called, triggering functions that interact with the database for assignments and updates.
+
 Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a workaround to sudden connection loss during database interactions when assigning a trip to a trailer.
 
 <img width="891" alt="Captura de pantalla 2023-11-06 a la(s) 3 54 33 p  m" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/3086b9e8-8e25-41c7-bfa3-e63b4795dc24">
