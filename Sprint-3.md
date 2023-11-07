@@ -59,6 +59,11 @@ Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a w
 ### Eventual Connectivity Strategies
 
 In our system, the eventual connectivity strategy primarily relied on implementing retry mechanisms for critical database operations to manage and recover from sudden connection losses. This approach specifically focused on scenarios involving the generation of reports and the assignment of trips to trailers. The implemented strategy involved retry attempts at predetermined intervals when connection issues, indicated by the OperationalError, occurred during database interactions. The system automatically initiated these retries to re-establish the connection, ensuring the continuity of essential operations. This general strategy of retry attempts was vital in enabling the system to effectively handle transient connectivity problems, reducing the immediate impact of connection losses and providing a more robust and fault-tolerant system. By employing these retry mechanisms, the system aimed to ensure the smooth functioning of critical processes despite temporary connection disruptions, ultimately improving the user experience and system reliability.
+- Kotlin:
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/51ef3bde-d5e3-48f3-bc67-5da23be0dc9f)
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/d630c13f-3178-44f5-b95b-29908efe26c4)
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/a024f614-df02-484b-9c27-fb3226085f58)
+
 
 ### Local Storage Strategies
 
