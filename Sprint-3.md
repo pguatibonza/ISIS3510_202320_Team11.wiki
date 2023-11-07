@@ -60,9 +60,18 @@ Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a w
 
 In our system, the eventual connectivity strategy primarily relied on implementing retry mechanisms for critical database operations to manage and recover from sudden connection losses. This approach specifically focused on scenarios involving the generation of reports and the assignment of trips to trailers. The implemented strategy involved retry attempts at predetermined intervals when connection issues, indicated by the OperationalError, occurred during database interactions. The system automatically initiated these retries to re-establish the connection, ensuring the continuity of essential operations. This general strategy of retry attempts was vital in enabling the system to effectively handle transient connectivity problems, reducing the immediate impact of connection losses and providing a more robust and fault-tolerant system. By employing these retry mechanisms, the system aimed to ensure the smooth functioning of critical processes despite temporary connection disruptions, ultimately improving the user experience and system reliability.
 - Kotlin:
+
+The NetworkConnection class in the provided code efficiently monitors changes in internet connectivity in an Android application. It extends LiveData<Boolean>, allowing for reactive observation of connectivity status. The onActive and onInactive methods handle the registration and unregistration of network callbacks based on observer presence. The connectivityManager property accesses the ConnectivityManager service for network monitoring. The connectionCallback method creates a NetworkCallback to respond to network availability and loss events, while the updateNetworkConnection method checks and updates the network connectivity status. For pre-N Android versions, a networkReceiver registers a broadcast receiver to listen for connectivity changes and update the LiveData. 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/51ef3bde-d5e3-48f3-bc67-5da23be0dc9f)
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/d630c13f-3178-44f5-b95b-29908efe26c4)
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/a024f614-df02-484b-9c27-fb3226085f58)
+For implementing it in our MainActivity.kt, we create an instance of the NetworkConnection class, which encapsulates the logic for checking the network connection status. It takes the application context as a parameter, which is typically used for accessing application-level resources. The networkConnection.observe() statement watches the network connection status using a callback or lambda function. We use it for  indicating that the system is listening for changes in the network connection status, and if it changes, it shows a message to the user advicing the change of status connection.
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/b546451f-5ea9-4180-a85c-8b3e1e0b58ce)
+Below we can see how the system reacts when the internet connection is lost and the messages it shows to the user to improve the user experience:
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/5dd797bf-0b1f-46f2-abb3-3f3eb31a4713)
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/896aaa70-eae3-4be2-a77d-fe74dab98af5)
+
+
 
 
 ### Local Storage Strategies
