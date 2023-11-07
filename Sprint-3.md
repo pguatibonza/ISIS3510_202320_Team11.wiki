@@ -64,8 +64,11 @@ In our system, the eventual connectivity strategy primarily relied on implementi
 
 #### Shared Preferences Package
 Shared Preferences, as a local storage strategy in the frontend, allows the persistent storage of simple key-value pairs on the device. It's commonly utilized for retaining small amounts of data like user preferences, settings, or cached information. In our implementation, we utilize Shared Preferences to store user data, enabling its display in the Profile View. Additionally, this tool is employed for storing characteristics during the creation of a load, presenting these details in the final trip information. Leveraging Shared Preferences helps streamline the user experience by storing crucial user information, reducing the need to repeatedly retrieve this data from the backend, especially when creating new trips.
-Flutter : 
+- Flutter : 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/8efb4843-b4fc-44f1-a7e5-d552ec422061)
+- Kotlin: 
+!['CodeSnap Editor Login](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/74e3ca93-d9fb-48ff-bbb3-a63ab471fbcb)
+![Profile View](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/f5fcafca-95f9-4ff4-bfe3-1f952ab9a9a4)
 
 
 ### Multi-threading Strategies
