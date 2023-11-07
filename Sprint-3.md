@@ -58,11 +58,10 @@ Eventual Connectivity Strategy: Similar to Scenario 1, retries were added as a w
 | 7 | Create AccessPoint | The load owner creates an accesspoint where the load is going to be picked or dropped  |<img width="205" alt="Screenshot 2023-11-06 at 7 00 00 PM" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/ce9e8301-a7ed-4efd-b123-b371bd1f2d6c">| Context aware |
 | 8 | Location | The user can see his location |<img width="215" alt="Screenshot 2023-11-06 at 7 01 42 PM" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/e4c2fc4c-7062-4a71-a95b-51a6dbea1eab">| Sensor |
 | 9 | Smart feature : Fill fields of location automatically | The user can see his location |<img width="214" alt="Screenshot 2023-11-06 at 7 02 32 PM" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/a65a7b25-1624-44a0-8559-fa66b15e831e">| * |
-| 10 | Create Load | * | * | * |
-| 11 | Location | The user can see his location | * | * |
+| 10 | List trucks for a truck owner | A truck owner can get a list of his trucks, in case that there is a lack of internet connection, then the cached trips will be displayed. The truck owner will be notified when cached data is being shown and when backend data is.  | <img width="347" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/8df62b73-fb56-4bee-a434-d8ad4d2feec4"> <img width="357" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/ea3e7725-b4d4-445b-ab0c-80d31056833e"> | Eventual connectivity and cache management |
+| 11 | Create a truck | The truck owner can create a truck. The truck will be created only if he has internet connection. | <img width="347" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/1fdb5530-55dc-4312-bea4-a950045799b1"> | Eventual connectivity. |
 | 12 | Trip Detail | The user can see his location | * | * |
 | 13 | See location of the pickup and dropoff points | * | * | * |
-
 
 
 ### BQs for this Sprint
