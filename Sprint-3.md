@@ -7,9 +7,24 @@
 ### Design decisions and the why behind them
 To ensure the application can handle possible connection problems, we've made design choices focusing on an "eventual connectivity" approach. This means incorporating a strategy that involves retries during critical database operations. The goal is to tackle temporary connection issues that might occur. For example, in situations where reports are being generated or trips are being assigned to trailers, the system retries database actions if it encounters an "OperationalError," which signals a potential loss of connection. We've set a specific number of retry attempts and intervals between attempts to re-establish the connection and execute these operations. We made this decision to create a more resilient and strong system that can manage temporary connection problems without immediately failing. The retry mechanism provides a cushion, allowing the system to recover from short-lived network disruptions and continue essential operations. Additionally, logging these issues after exhausting all retries helps developers track and understand these occurrences, providing insights into the frequency and patterns of connection problems. This helps in continuously enhancing the application's ability to handle such issues.
 
-### Scenario 1: Losing Connection When Generating Report
+### Scenario 1: Losing Connection When Logging In
+
+Behavior: When a user tries to logging into the app or signing up, the app detects when there is no connection available to internet. Consequently, the apps notifies the user a change of the connection status.
+
+Eventual Connectivity Strategy: when the user has an available connection once again, he/she is redirected to the log in view for continuing with the process. This front-end feature is possible with the use of the ConnectivityManager component.
+
+Here is the code implemented for this feature:
+
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/51ef3bde-d5e3-48f3-bc67-5da23be0dc9f)
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/d630c13f-3178-44f5-b95b-29908efe26c4)
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/a024f614-df02-484b-9c27-fb3226085f58)
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/b546451f-5ea9-4180-a85c-8b3e1e0b58ce)
+
+### Scenario 2: Losing Connection When Generating Report
 
 Behavior: When a user tries to generate a report, the backend endpoint is called (/report), triggering the generateReport() function. Subsequently, the function accesses various sub-functions that interact with the database.
+
+
 
 Eventual Connectivity Strategy: Retries were implemented as a workaround to sudden connection loss during database interactions within the sub-functions. If a connection issue arises, the function attempts 3 retries before potentially logging the failure and handling it accordingly.
 
@@ -18,7 +33,7 @@ Here's an example of how the getTop3RoutesByPickupAndDropoff() function manages 
 ![code](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/87ecffaa-4aa1-4b71-8f29-328471f33371)
 
 
-### Scenario 2: Losing Connection When Assigning a Trip to a Trailer
+### Scenario 3: Losing Connection When Assigning a Trip to a Trailer
 
 Behavior: When a user assigns a trip to a trailer, the corresponding backend endpoint is called, triggering functions that interact with the database for assignments and updates.
 
