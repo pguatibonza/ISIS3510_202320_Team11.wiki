@@ -48,13 +48,12 @@ Design, implement and justify micro-optimization strategies within the app. For 
 
 ### Eventual Connectivity Strategies
 
-**Backend** 
+**Backend - Retries when database operation fails** 
 
 In our system, the eventual connectivity strategy primarily relied on implementing retry mechanisms for critical database operations to manage and recover from sudden connection losses. This approach specifically focused on scenarios involving the generation of reports and the assignment of trips to trailers. The implemented strategy involved retry attempts at predetermined intervals when connection issues, indicated by the OperationalError, occurred during database interactions. The system automatically initiated these retries to re-establish the connection, ensuring the continuity of essential operations. This general strategy of retry attempts was vital in enabling the system to effectively handle transient connectivity problems, reducing the immediate impact of connection losses and providing a more robust and fault-tolerant system. By employing these retry mechanisms, the system aimed to ensure the smooth functioning of critical processes despite temporary connection disruptions, ultimately improving the user experience and system reliability. 
 
-**Frontend**
+**Frontend - Connection status verification and informative message**
 
-###Connection status verification and informative message
 Our strategy consists of, when performing tasks that require connectivity, check for internet connection. If access to internet is ensured, then the action flow continues normally. If not, it will show a dialog to the user informing the lack of connectivity. This dialog is removed once internet connection is detected again. Following are the components implemented to perform this:
 
 Connectivity Controller: it defines a class responsible for monitoring and updating the internet connection status. It utilizes the Connectivity package to check for changes in connectivity. If there is no internet connection, it sets the hasInternet variable to false and displays a red Snackbar notifying the user to connect to the internet. When the connection is restored, the Snackbar is closed. The onInit method ensures that the connectivity status is monitored when the controller is initialized.
