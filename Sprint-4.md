@@ -48,11 +48,11 @@ Design, implement and justify micro-optimization strategies within the app. For 
 
 ### Eventual Connectivity Strategies
 
-**Backend - Retries when database operation fails** 
+**Backend - Python - Retries when database operation fails** 
 
 In our system, the eventual connectivity strategy primarily relied on implementing retry mechanisms for critical database operations to manage and recover from sudden connection losses. This approach specifically focused on scenarios involving the generation of reports and the assignment of trips to trailers. The implemented strategy involved retry attempts at predetermined intervals when connection issues, indicated by the OperationalError, occurred during database interactions. The system automatically initiated these retries to re-establish the connection, ensuring the continuity of essential operations. This general strategy of retry attempts was vital in enabling the system to effectively handle transient connectivity problems, reducing the immediate impact of connection losses and providing a more robust and fault-tolerant system. By employing these retry mechanisms, the system aimed to ensure the smooth functioning of critical processes despite temporary connection disruptions, ultimately improving the user experience and system reliability. 
 
-**Frontend - Connection status verification and informative message**
+**Frontend - Flutter - Connection status verification and informative message**
 
 Our strategy consists of, when performing tasks that require connectivity, check for internet connection. If access to internet is ensured, then the action flow continues normally. If not, it will show a dialog to the user informing the lack of connectivity. This dialog is removed once internet connection is detected again. Following are the components implemented to perform this:
 
@@ -84,8 +84,8 @@ When user tries to see a trip detail:
 
 ![ev_con_trip_details](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/fd8a7a16-da2e-4fb8-b98d-31c57bb18f70)
 
-
-For our first eventual connectivity scenario, where the user lost connectivity during the log in process, we use the next components:
+**Frontend - Kotlin - Connection status verification and informative message**
+This approach was made to attack the scenario where the user lost connectivity during the log in process. For that purpose we implemented the following components:
 
 The NetworkConnection class in the provided code efficiently monitors changes in internet connectivity in an Android application. It extends LiveData<Boolean>, allowing for reactive observation of connectivity status. The onActive and onInactive methods handle the registration and unregistration of network callbacks based on observer presence. The connectivityManager property accesses the ConnectivityManager service for network monitoring. The connectionCallback method creates a NetworkCallback to respond to network availability and loss events, while the updateNetworkConnection method checks and updates the network connectivity status. For pre-N Android versions, a networkReceiver registers a broadcast receiver to listen for connectivity changes and update the LiveData. 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/51ef3bde-d5e3-48f3-bc67-5da23be0dc9f)
