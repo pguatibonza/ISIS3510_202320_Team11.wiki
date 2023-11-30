@@ -49,9 +49,42 @@ Design, implement and justify micro-optimization strategies within the app. For 
 ### Eventual Connectivity Strategies
 
 **Backend** 
+
 In our system, the eventual connectivity strategy primarily relied on implementing retry mechanisms for critical database operations to manage and recover from sudden connection losses. This approach specifically focused on scenarios involving the generation of reports and the assignment of trips to trailers. The implemented strategy involved retry attempts at predetermined intervals when connection issues, indicated by the OperationalError, occurred during database interactions. The system automatically initiated these retries to re-establish the connection, ensuring the continuity of essential operations. This general strategy of retry attempts was vital in enabling the system to effectively handle transient connectivity problems, reducing the immediate impact of connection losses and providing a more robust and fault-tolerant system. By employing these retry mechanisms, the system aimed to ensure the smooth functioning of critical processes despite temporary connection disruptions, ultimately improving the user experience and system reliability. 
 
 **Frontend**
+
+###Connection status verification and informative message
+Our strategy consists of, when performing tasks that require connectivity, check for internet connection. If access to internet is ensured, then the action flow continues normally. If not, it will show a dialog to the user informing the lack of connectivity. This dialog is removed once internet connection is detected again. Following are the components implemented to perform this:
+
+Connectivity Controller: it defines a class responsible for monitoring and updating the internet connection status. It utilizes the Connectivity package to check for changes in connectivity. If there is no internet connection, it sets the hasInternet variable to false and displays a red Snackbar notifying the user to connect to the internet. When the connection is restored, the Snackbar is closed. The onInit method ensures that the connectivity status is monitored when the controller is initialized.
+![connectivity_controller](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/5467b35d-b6cb-44c8-8d6c-dcb5347d6576)
+
+The CustomAlertDialog is a customizable dialog to inform the user about a lack of internet connectivity. The showAlertDialog method is a static function to easily display this alert dialog when needed. This dialog is a more formal way to notify the user, presenting a pop-up with a title, content, and an "OK" button to acknowledge the message.
+![custom_alert_dialog](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/2d41d39b-c9e3-4ca2-8846-2d435a4a6f71)
+
+Now, some of the scenarios and snippets when this strategy is implemented:
+
+When user tries to login:
+
+![ev_con_login](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/663d1af9-49d6-4cc4-b1a5-5f9738198654)
+
+When user tries to sign-up:
+
+![ev_con_signup](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/ae5fb238-0a90-429c-b450-5a8a2773f46f)
+
+When user tries to add a truck:
+
+![ev_con_addtruck](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/94ca47ab-2fdc-44d6-ade1-d18f034b3492)
+
+When user adds an AccessPoint:
+
+![ev_con_add_acc_points](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/7289adc2-2d36-49ef-906e-15df9fd7a107)
+
+When user tries to see a trip detail:
+
+![ev_con_trip_details](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/fd8a7a16-da2e-4fb8-b98d-31c57bb18f70)
+
 
 For our first eventual connectivity scenario, where the user lost connectivity during the log in process, we use the next components:
 
