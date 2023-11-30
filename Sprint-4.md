@@ -64,23 +64,23 @@ The CustomAlertDialog is a customizable dialog to inform the user about a lack o
 
 Now, some of the scenarios and snippets when this strategy is implemented:
 
-When user tries to login:
+When user tries to login: the login takes place only if the conditional of internet connection is true, else the custom dialog is shown.
 
 ![ev_con_login](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/663d1af9-49d6-4cc4-b1a5-5f9738198654)
 
-When user tries to sign-up:
+When user tries to sign-up: the sign-up takes place only if the conditional of internet connection is true, else the custom dialog is shown.
 
 ![ev_con_signup](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/ae5fb238-0a90-429c-b450-5a8a2773f46f)
 
-When user tries to add a truck:
+When user tries to add a truck: the addition takes place only if the conditional of internet connection is true, else the custom dialog is shown.
 
 ![ev_con_addtruck](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/94ca47ab-2fdc-44d6-ade1-d18f034b3492)
 
-When user adds an AccessPoint:
+When user adds an AccessPoint: the addition takes place only if the conditional of internet connection is true, else the custom dialog is shown.
 
 ![ev_con_add_acc_points](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/7289adc2-2d36-49ef-906e-15df9fd7a107)
 
-When user tries to see a trip detail:
+When user tries to see a trip detail: this action takes place only if the conditional of internet connection is true, else the custom dialog is shown.
 
 ![ev_con_trip_details](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/fd8a7a16-da2e-4fb8-b98d-31c57bb18f70)
 
