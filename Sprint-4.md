@@ -34,9 +34,16 @@ Design, implement and justify micro-optimization strategies within the app. For 
 ### BQs for this Sprint
 |Sprint | Implemented in | Type | Question | Rational |
 |---|---|---|---|---|
-|*| Analytics Engine | 1: App's Telemetry | What are the function calls in the backend services that take the longest? | To identify potential bottlenecks or issues in the app that may hinder user experience and require optimization. |
-|*|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)| What are the most common places where loads are picked up? |To identify popular pick-up locations, empowering data-driven decisions for business growth, targeted marketing, and strategic partnerships within high-demand areas|
-|*|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the most common places where loads are dropped off?|To uncover drop-off patterns, enabling strategic business decisions and partnership opportunities based on market demand and user behavior. |
+|2| App as a feature | 2 - Direct user experience improvement | Which city is the load owner located at ? | To efficiently match transporters with users, reducing wait times and optimizing the transportation process. |
+|2|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the top 3 cargo types transported in the last month?|To gain insights into market trends and preferences, which can guide business strategies and partnerships.|
+|2|Analytics Engine|4. Benefits from Data|What are the most preferred truck brands among truck drivers?|To better understand driver preferences, which can inform promotions and recommendations for truck owners partnering with truck factories, we can explore opportunities to generate additional income for the app.|
+|2|Analytics Engine|5 (1. Feature analysis/ 4. Benefits from Data)|Which routes have the highest demand for cargo transportation in the past three months?|Understanding the most popular routes can help in optimizing the allocation of resources, planning for future expansions, and potentially offering discounts or promotions to stimulate business in less popular areas.|
+|3| Analytics Engine | 1: App's Telemetry | What are the function calls in the backend services that take the longest? | To identify potential bottlenecks or issues in the app that may hinder user experience and require optimization. |
+|3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)| What are the most common places where loads are picked up? |To identify popular pick-up locations, empowering data-driven decisions for business growth, targeted marketing, and strategic partnerships within high-demand areas|
+|3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the most common places where loads are dropped off?|To uncover drop-off patterns, enabling strategic business decisions and partnership opportunities based on market demand and user behavior. |
+|4|*|*|*|*|
+|4|*|*|*|*|
+|4|*|*|*|*|
 
 
 ### Eventual Connectivity Strategies
