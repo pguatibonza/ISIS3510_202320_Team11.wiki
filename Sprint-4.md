@@ -41,9 +41,9 @@ Design, implement and justify micro-optimization strategies within the app. For 
 |3| Analytics Engine | 1: App's Telemetry | What are the function calls in the backend services that take the longest? | To identify potential bottlenecks or issues in the app that may hinder user experience and require optimization. |
 |3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)| What are the most common places where loads are picked up? |To identify popular pick-up locations, empowering data-driven decisions for business growth, targeted marketing, and strategic partnerships within high-demand areas|
 |3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What are the most common places where loads are dropped off?|To uncover drop-off patterns, enabling strategic business decisions and partnership opportunities based on market demand and user behavior. |
-|4|*|*|*|*|
-|4|*|*|*|*|
-|4|*|*|*|*|
+|4|Analytics Engine|4. Benefits from Data | Who are the users who have not used the app within the last month? | To gather useful information for marketing and customer journey campaigns in order to reconvert users.|
+|4|Analytics Engine|4. Benefits from Data |What are the trailers that have done the most amount of journeys? |To gather useful information about the life cycle of the vehicle since it joined the company. This will be useful to sell to companies that sell car maintenance.|
+|4|Analytics Engine|4. Benefits from Data |What are the trailers that have transported the heaviest total of load weight in their journeys? |To gather useful information about the life cycle of the vehicle since it joined the company. This will be useful to sell to companies that sell car maintenance.|
 
 
 ### Eventual Connectivity Strategies
@@ -142,5 +142,7 @@ Flutter:
 
 ## Ethics
 
-https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/7e852770-5918-4028-8171-85b9f5a700d5
+https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/f661c0ff-f54d-4130-9671-32bb24ebe297
+
+
 
