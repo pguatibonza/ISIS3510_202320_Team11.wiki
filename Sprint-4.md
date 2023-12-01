@@ -4,8 +4,7 @@
 - [Backend Repository](https://github.com/pguatibonza/ISIS3510_202320_Team11_Back)
 
 ## Value proposition
-Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue
-model, and collected data.
+"Revolutionizing Colombian Logistics! Our platform continues to be the go-to solution for connecting distributing companies with cargo transporters effortlessly. Acknowledging the connectivity challenges faced by truck drivers in remote areas, we've empowered the app to function seamlessly without internet in specific features. But that's not all – we've also introduced robust analytics to gather valuable insights into user behavior, allowing us to tailor the experience to individual preferences. Moreover, we're fostering collaborations and alliances with other companies to provide additional benefits, such as exclusive maintenance services for truck owners. This holistic approach ensures a reliable, efficient, and innovative logistics solution for all users. Explore the future of Colombian commerce with us!"
 
 ## Micro-optimization strategies implementation within the app
 Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before the micro-optimization implementation, then implement the optimization, finally use the profiling tool again to test the modified features.
