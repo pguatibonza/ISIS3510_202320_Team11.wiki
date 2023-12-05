@@ -43,6 +43,9 @@ Design, implement and justify micro-optimization strategies within the app. For 
 |4|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)| Who are the users who have not used the app within the last month? | To gather useful information for marketing and customer journey campaigns in order to reconvert users.|
 |4|Analytics Engine|4. Benefits from Data |What are the trailers that have done the most amount of journeys? |To gather useful information about the life cycle of the vehicle since it joined the company. This will be useful to sell to companies that sell car maintenance.|
 |4|Analytics Engine|4. Benefits from Data |What are the trailers that have transported the heaviest total of load weight in their journeys? |To gather useful information about the life cycle of the vehicle since it joined the company. This will be useful to sell to companies that sell car maintenance.|
+|3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What is the most common status of trips currently?| |
+|3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What is the most common status of trailer currently?| |
+|3|Analytics Engine|5. (1. App's Telemetry / 4. Benefits from Data)|What is the most common type of users registered in the app?| |
 
 
 ### Eventual Connectivity Strategies
