@@ -184,6 +184,35 @@ Before applying optimizations, the profiler might show longer frame rendering ti
 
 The application of efficient list building strategies in ListView.builder significantly contributes to the overall performance of the app, particularly in sections where large lists of data are displayed. This approach aligns with best practices in Flutter development, emphasizing the importance of efficient rendering techniques and thoughtful widget construction for dynamic content. The resultant performance improvements not only enhance the user experience but also contribute to a more resource-efficient application.
 
+* Current App state: 
+
+When starting the app, we can se the next app performance within the memory usage. In here we can see how from all the attributes that can consume memory, the strongest one is the code, where we can identify that the app when beginning needs to compile must of the code.
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/de304889-e8ac-4d35-8ff8-37b6ec88e650)
+
+Another important aspect to treat is the CPU enhancement within the application startoff. In here we can see the amount of resources the app uses when starting up in our device.
+
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/d42adac1-4291-412f-8ec1-d3c5da218301)
+
+Lastly, but not less important, we can also review the app´s energy consume, where we can analyze how the app uses a low energy consume within its startup. This a good signal that our app doesn´t consumes most of the device´s energy, so that the user can use it in the background with some other apps, and having no problems: 
+
+![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/ac197b9e-caca-4ad7-a42a-bfce653b1aed)
+
+* viewBinding Property implementation: 
+
+The 'viewBinding' property in Android, when enabled, leverages the View Binding feature to improve app performance and code efficiency. It makes better the app by generating type safety, where it generates a binding class for each XML layout file in ourproject. This binding class contains direct references to all the views with proper types. This eliminates the need for manual type casting that is often required when using findViewById. As a result, the code becomes more type-safe, reducing the chances of runtime errors.
+
+In the other hand, Since View Binding generates direct references to views, there is no need to check for null values, as opposed to findViewById, which can return null if the view is not found. View Binding eliminates the possibility of null pointer exceptions related to view references. 
+
+In addition,  it enhances code readability by providing a more concise and clear syntax for accessing views. Instead of using verbose findViewById calls, we can directly reference views using the generated binding class, making the code more readable and maintainable. However, View Binding can also perform compile-time checks to ensure that our layout references are valid. This means that if we make a typo or reference a non-existing view in your layout, the build process will fail, providing early feedback on potential issues. Also,this can contribute to more efficient CPU usage during the development process.
+
+Talking about memory usage, View Binding reduces the amount of boilerplate code needed for view initialization. This reduction in code can lead to lower memory consumption, especially in larger projects with numerous layout files. The null safety property also affects this attribute. The energy consumption is affected by the efficient View Access,  potentially reducing the energy consumption associated with view initialization and rendering. Also, the type safety offered by View Binding ensures that the correct types are used when accessing views. This can prevent type-related errors at runtime, contributing to a more stable and energy-efficient application. This is how we implement this property in our build.gradle file: 
+
+![binding](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/74050ab1-8956-4332-bafe-f66ace11ced4)
+
+* After viewBinding implementation:
+
+
+
 
 ## Functionalities and Design Details
 
@@ -282,6 +311,16 @@ Below we can see how the system reacts when the internet connection is lost and 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/5dd797bf-0b1f-46f2-abb3-3f3eb31a4713)
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/896aaa70-eae3-4be2-a77d-fe74dab98af5)
 
+In the application, the app sends the user multiple alerts of lost connectivity in every feature for notifying the user that the internet connection is lost and it cannot pull information from the database or upload data. For example, in the driver view, if the driver wants to look at his/her trip history, first of all, the trip history can´t update, and then the application sends the user a message similar to this one: 
+
+
+<img width="692" alt="eventual2" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/150b3b05-7534-4f0d-aea3-8a5bdc9e5383">
+
+
+This is made with the next code component at the HistoryTripDetailed.kt file, where if the application couldn´t finish it tasks, the app sends a toast message for notifying the user the situation: 
+
+ 
+![eventual](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/4602014e-dfbc-4957-99a8-7c4a85c651e0)
 
 
 
