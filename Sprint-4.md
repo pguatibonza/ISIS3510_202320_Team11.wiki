@@ -275,6 +275,7 @@ This is another example of accessing the backend. This strategy was implemented 
 
 ### Caching Strategies
 
+#### Flutter
 #### Cache Manager Package
 Regarding caching strategies in the frontend, our approach involves using a package, such as Cache Manager, which allows us to store and manage data efficiently. Initially, we check for the existence of the 'trips' file in the cache. If this file is null and already synchronized, indicating a lack of cached data, we then retrieve the necessary information from the backend. Upon receiving the data from the backend, it's stored asynchronously in the cache with the 'trips' key. Subsequently, when this key is not empty, the file content is read as a string and then processed to display the relevant information to the 'load owner'. This caching method helps streamline data retrieval and display, optimizing the user experience by reducing backend calls when cached data is available.
 Flutter: 
@@ -285,6 +286,37 @@ For the Sprint 4 this strategy was implemented in order to keep track of the his
 
 
 
+### Kotlin
+#### Lazy Loading with In-Memory Caching
+In-Memory Caching:
+The code uses two MutableMap objects, loadCache and accessPointCache, as in-memory caches. These maps store Load and AccessPoint objects, respectively, keyed by their identifiers (assumed to be String in this case).
+
+Lazy Loading:
+When the application needs a Load or an AccessPoint object, it first checks if the object is already in the cache (i.e., previously fetched and stored).
+
+If the object is in the cache (getOrPut finds it), it is retrieved directly from the cache, avoiding a network call.
+If the object is not in the cache (getOrPut does not find it), a network request is made to fetch the object, which is then stored in the cache for future use.
+
+```kotlin
+val loadCache = mutableMapOf<String, Load>()
+        val accessPointCache = mutableMapOf<String, AccessPoint>()
+
+        GlobalScope.launch(Dispatchers.Main) {
+            val tripsResponse = userService.getAllTrips().awaitResponse()
+            if (tripsResponse.isSuccessful) {
+                val trips = tripsResponse.body()
+                trips?.firstOrNull { it.status == "IP" }?.let { trip ->
+                    val load = loadCache.getOrPut(trip.load.toString()) {
+                        userService.getLoadById(trip.load).awaitResponse().body()!!
+                    }
+
+                    findViewById<TextView>(R.id.loadTypeDetail).text = load.type
+                    findViewById<TextView>(R.id.weightDetail).text = load.weight.toString()
+
+                    val pickUpAccessPoint = accessPointCache.getOrPut(trip.pickup.toString()) {
+                        userService.getAccessPointById(trip.pickup).awaitResponse().body()!!
+                    }
+```
 
 ## Ethics
 
