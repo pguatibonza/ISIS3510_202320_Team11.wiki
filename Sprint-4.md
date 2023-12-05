@@ -105,6 +105,9 @@ Below we can see how the system reacts when the internet connection is lost and 
 Shared Preferences, as a local storage strategy in the frontend, allows the persistent storage of simple key-value pairs on the device. It's commonly utilized for retaining small amounts of data like user preferences, settings, or cached information. In our implementation, we utilize Shared Preferences to store user data, enabling its display in the Profile View. Additionally, this tool is employed for storing characteristics during the creation of a load, presenting these details in the final trip information. Leveraging Shared Preferences helps streamline the user experience by storing crucial user information, reducing the need to repeatedly retrieve this data from the backend, especially when creating new trips.
 - Flutter : 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/8efb4843-b4fc-44f1-a7e5-d552ec422061)
+Local Storage strategy implemented in Sprint 4:
+![local_storage_trailer_shared_preferences](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/61283255-cf10-438f-97a9-3f87a5b4e3d8)
+
 - Kotlin: 
 !['CodeSnap Editor Login](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/74e3ca93-d9fb-48ff-bbb3-a63ab471fbcb)
 ![Profile View](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/141882033/f5fcafca-95f9-4ff4-bfe3-1f952ab9a9a4)
@@ -129,6 +132,9 @@ Lastly, in the trip detail view, it is necessary to display the locations of bot
 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/ecb735d0-ac10-48fd-bcb9-5f80e93b782e)
 
+This is another example of accessing the backend. This strategy was implemented during the Sprint 4 and it allows to retrieve a trailer given a user identifier. 
+![multi_threading_traler_get_trailer](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/39b623db-e04e-4ec1-ba25-c1c3a0f88692)
+
 
 
 ### Caching Strategies
@@ -137,6 +143,11 @@ Lastly, in the trip detail view, it is necessary to display the locations of bot
 Regarding caching strategies in the frontend, our approach involves using a package, such as Cache Manager, which allows us to store and manage data efficiently. Initially, we check for the existence of the 'trips' file in the cache. If this file is null and already synchronized, indicating a lack of cached data, we then retrieve the necessary information from the backend. Upon receiving the data from the backend, it's stored asynchronously in the cache with the 'trips' key. Subsequently, when this key is not empty, the file content is read as a string and then processed to display the relevant information to the 'load owner'. This caching method helps streamline data retrieval and display, optimizing the user experience by reducing backend calls when cached data is available.
 Flutter: 
 ![image](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/69604116/d9b8243f-479e-489a-b6ab-a99172ac237b)
+
+For the Sprint 4 this strategy was implemented in order to keep track of the historic of trips.
+![cache_historic_trips](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/d6e84b70-512b-4af6-a4b4-6653f865ecba)
+
+
 
 
 ## Ethics
