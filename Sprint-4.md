@@ -211,6 +211,7 @@ Talking about memory usage, View Binding reduces the amount of boilerplate code 
 
 * After viewBinding implementation:
 
+<img width="646" alt="pantalla 2023-12-04 235910" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/70666774/35320b90-998f-45c9-b07a-ed0eec7fea0e">
 
 
 
