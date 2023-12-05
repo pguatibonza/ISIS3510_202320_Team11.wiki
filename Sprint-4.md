@@ -272,6 +272,38 @@ This is another example of accessing the backend. This strategy was implemented 
 ![multi_threading_traler_get_trailer](https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/20101153/39b623db-e04e-4ec1-ba25-c1c3a0f88692)
 
 
+#### Kotlin
+
+#### CoroutineScope
+Coroutines are used for asynchronous programming and CoroutineScope defines the scope in which the coroutines are executed. This concept is primarily related to threading and concurrency rather than memory or caching strategies.
+The use of Dispatchers.Main and Dispatchers.IO within the coroutine scope indicates the utilization of different threads for different types of operations:
+Dispatchers.Main: This dispatcher is used to run coroutines on the main thread, which is crucial for UI-related tasks in Android applications.
+Dispatchers.IO: This dispatcher is used for offloading blocking IO tasks to a shared pool of threads, thus keeping the UI thread responsive.
+
+CoroutineScope(Dispatchers.Main) ensures that the coroutine is tied to the main thread for UI updates, while withContext(Dispatchers.IO) switches the context to a background thread for executing network operations or other IO tasks.
+
+```kotlin
+private fun loadTrips() {
+        CoroutineScope(Dispatchers.Main).launch {
+            try {
+                val trips = withContext(Dispatchers.IO) {
+                    userService.getAllTrips().execute().body() ?: listOf()
+                }
+
+                trips.forEach { trip ->
+                    val tripCard = LayoutInflater.from(this@HistoryView)
+                        .inflate(R.layout.trip_card, container, false)
+                    setupTripCard(tripCard, trip)
+                    container.addView(tripCard)
+                }
+            } catch (e: Exception) {
+                Toast.makeText(applicationContext, "Error: ${e.message}", Toast.LENGTH_SHORT).show()
+                Log.e("HistoryView", "Failed to load trips", e)
+            }
+        }
+    }
+```
+
 
 ### Caching Strategies
 
