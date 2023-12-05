@@ -137,6 +137,53 @@ _Conclusion:_
 
 This optimization demonstrates the importance of selecting the appropriate widget type based on the content's nature. By utilizing StatelessWidget for static content, the app benefits from reduced resource usage, optimized frame rendering times, and a more efficient initial loading process. This approach not only enhances the app's performance but also aligns with best practices in Flutter development for creating more maintainable and efficient applications
 
+### Efficient List Building in ListView.builder
+
+**Background:**
+
+Efficient list building in Flutter applications, especially when dealing with dynamic and potentially large datasets, is crucial for maintaining smooth performance and responsiveness. The ListView.builder widget is designed to build list items lazily, only constructing the widgets that are currently visible on the screen. However, further optimizations can be applied to enhance its efficiency.
+
+**Scenario:**
+
+In the "Truck History" page of the app, the truck owner views a history of trips, each represented as a card in a list. This list is dynamically loaded and can potentially contain a significant number of trip records, making efficient list rendering important for app performance.
+
+<img width="357" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/27fdab87-643e-481e-9c44-62cb8f882fc8">
+
+**Profiler Observations Before Optimization:**
+Before applying optimizations, the profiler might show longer frame rendering times or increased memory usage during the scrolling and loading of the list, indicating inefficiencies in handling large lists or complex list items.
+
+<img width="1469" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/c400f6e9-d88a-44d2-90f7-a530b4e8499c">
+
+**Optimization Strategy:**
+
+* Efficient List Item Building: Ensuring that the build method of each list item (TruckHistoryCard) is optimized for performance, with minimal complexity and nested widgets.
+
+* Key Usage in List Items: Implementing ValueKey for list items, especially if the list is dynamic. This helps Flutter efficiently identify which items have changed and need to be rebuilt, thus optimizing the rendering process.
+
+* Reduced Placeholder Overhead: Replacing generic Container widgets with SizedBox.shrink() for list items with missing data, reducing the overhead of rendering unnecessary widgets.
+
+**Expected Benefits:**
+
+* Enhanced Scrolling Performance: Smoother and more responsive scrolling experience, especially with large lists.
+
+* Optimized Memory and CPU Usage: Reduced memory footprint and CPU usage due to efficient rendering of list items and minimal widget rebuilds.
+
+* Improved Frame Rendering Time: More consistent frame rendering times, as indicated by shorter frame time spikes in the performance graph.
+
+**Profiler Observations After Optimization:**
+
+* A visible reduction in CPU spikes during list scrolling and loading.
+
+* Shorter frame rendering time spikes, indicating more efficient frame rendering.
+
+* Average PFS passed from 36 FPS to 44 FPS.
+
+<img width="1458" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/258cba06-5691-4ccd-8f46-c0cd3d4e9f8b">
+
+**Conclusion:**
+
+The application of efficient list building strategies in ListView.builder significantly contributes to the overall performance of the app, particularly in sections where large lists of data are displayed. This approach aligns with best practices in Flutter development, emphasizing the importance of efficient rendering techniques and thoughtful widget construction for dynamic content. The resultant performance improvements not only enhance the user experience but also contribute to a more resource-efficient application.
+
 
 ## Functionalities and Design Details
 
