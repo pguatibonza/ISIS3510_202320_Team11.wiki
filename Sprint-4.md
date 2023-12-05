@@ -7,7 +7,135 @@
 "Revolutionizing Colombian Logistics! Our platform bridges the logistical gap by connecting cargo transporters directly with those in need of goods distribution. In addition to our digital space that facilitates seamless coordination between distributing companies, traders, and cargo-carrying vehicle owners and drivers, we've introduced offline features to cater to remote areas where trucks often operate. Our system ensures efficient runtime even on limited hardware phones, making it accessible to all. Companies can effortlessly match with ideal cargo transporters, while vehicle owners enjoy a plethora of tailored job opportunities. But that's not all – we've incorporated a robust analytics engine that enables us to understand user behavior, providing personalized benefits and forming strategic alliances with other companies. Experience the future of Colombian commerce with our innovative, efficient, and safe logistics solution. Dive into a logistics revolution today!"
 
 ## Micro-optimization strategies implementation within the app
-Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before the micro-optimization implementation, then implement the optimization, finally use the profiling tool again to test the modified features.
+
+
+### Use of 'Const' in constant variables to reconstruct less of  the widget tree during a rebuild
+
+Using const for widgets and variables that do not change state is a good practice in Flutter. This helps the framework to reconstruct less of the widget tree during a rebuild, which can lead to performance improvements, particularly in reducing the workload of the garbage collector.
+
+**Scenario:** 
+
+The truck owner starts their journey on the Home page of the application, and from there, they decide to navigate to the "Manage your trucks" section. In this section, they can see a list of their trucks, which includes one that is currently in transit.
+
+With a specific interest in the truck that's on the move, the truck owner selects that particular truck's card, leading them to the dedicated "Truck Details" page.
+
+Inside the "Truck Details" page, they encounter a tab bar that offers three distinct options. The first option provides real-time updates and information about the truck's ongoing trip. The second option grants access to comprehensive details about the truck itself, such as its specifications. Finally, the third option enables them to review the history of past trips, giving insights into the truck's performance over time.
+
+<img width="357" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/acbe1421-98a1-45fc-b0d5-b0a3a1bab9e8"> <img width="357" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/96e647f6-ed9c-4ad6-b8bc-63fef8be0fd7">
+
+**Current state of the implementation:** 
+
+In the application, many of the variables, widgets, and operations that remain static and unchanged over time are not designated as constant variables. This omission places an additional burden on the garbage collector, as it must deal with non-constant elements, thereby prolonging the process of reconstructing the widget tree during a rebuild. This occurs each time the user toggles between pages in the tab bar, resulting in increased app load times and potentially affecting overall performance.
+
+**Profiler showcasing the current state of this scenario:**
+
+_Memory:_
+
+<img width="1467" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/3c25585d-c88a-4f7e-af9a-a038021de39f">
+
+_Performance:_
+
+<img width="1468" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/0b09f3b0-a36c-476a-b289-ca8ca844d828">
+
+**Profiler showcasing the state of the app with the micro-optimization strategy implementation:**
+
+_Memory:_
+
+<img width="1461" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/a10b8fcc-2dee-49b9-82aa-44679b981ac7">
+
+_Performance:_
+
+<img width="1467" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/3619de45-18db-4afa-931f-c5ef6fe71f9e">
+
+**Analysis of the results:**
+
+_Memory Usage Analysis_
+
+Before Optimization:
+
+* Fewer blue dots in the memory usage graph, which represent garbage collector (GC) events.
+
+After Optimization:
+
+* An increased frequency of blue dots, indicating more frequent GC events.
+
+Interpretation:
+
+The increased GC activity post-optimization suggests that the application is creating fewer long-lived objects. By marking widgets and variables as const, these objects become compile-time constants. This means they are instantiated once and shared across rebuilds, rather than being recreated each time the widget rebuilds.
+
+As a result, there's less memory allocation for short-lived objects, leading to more frequent but smaller GC events. This indicates an efficient use of memory, reducing potential memory leaks and improving overall memory management within the app.
+
+
+_Performance Analysis_
+
+Before Optimization:
+
+* Presence of tall orange columns in the performance graph, indicating frames that took longer to render.
+
+After Optimization:
+
+* Reduced height and number of orange columns, suggesting improved frame rendering times.
+
+Interpretation:
+
+The orange columns in Flutter's performance graph represent the time taken to render each frame. Tall columns indicate frames that are taking longer, potentially leading to jank or stutter in animations.
+
+By converting widgets to const where applicable, you reduce the need for the framework to rebuild these widgets. This leads to less work during the frame rendering process, allowing the application to maintain a more consistent frame rate close to the ideal 60 frames per second.
+
+The reduction in tall orange columns post-optimization indicates that more frames are being rendered within the 16ms threshold, aligning with the 60Hz refresh rate of most screens. This contributes to smoother animations and an overall more responsive UI.
+
+_**Concluding Remarks**_
+
+This analysis demonstrates the effectiveness of using const in Flutter for both memory management and rendering performance. By reducing the need for frequent widget rebuilds and minimizing memory allocation for short-lived objects, the application becomes more efficient and provides a smoother user experience. Such optimizations are crucial, especially for applications with complex UIs and frequent widget updates.
+
+
+### Changing Unnecessary Stateful Widgets to Stateless Widgets
+
+This is a valuable optimization. Stateless widgets are less resource-intensive than stateful widgets because they don't maintain a state object. If a widget's UI depends only on its configuration and the BuildContext, it should be stateless. This change can improve the performance of your app, particularly in terms of memory usage and widget rebuild efficiency.
+
+In Flutter development, choosing between a StatefulWidget and a StatelessWidget is critical for app performance. While StatefulWidget is essential for widgets that change state, StatelessWidget is more efficient for widgets that don't require mutable state.
+
+**Scenario:**
+In the app's "Truck Details" page, the truck owner navigates through different tabs to access various information about their trucks. This page initially uses StatefulWidget for tabs that do not require state changes, specifically the "Truck Information" tab where static details about the truck are displayed.
+
+<img width="357" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/7bb5a84b-ca0d-4d5e-b766-95e21d9317bc">
+
+**Current Implementation Challenges:**
+Using StatefulWidget for static content, like in the "Truck Information" tab, leads to unnecessary overhead. Each stateful widget maintains a state object, which consumes more memory and processing resources. Additionally, it can lead to redundant rebuilds of the widget tree whenever the state changes or the widget needs to be redrawn, even if the content is static.
+
+**Optimization Strategy:**
+Convert stateful widgets that do not require a mutable state to stateless widgets. For instance, the "Truck Information" tab, which presents static data, can be converted to a StatelessWidget. This change reduces the overhead of state management and minimizes unnecessary widget rebuilds.
+
+**Profiler showcasing the current state of this scenario:**
+
+_Performance:_
+
+<img width="1467" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/1920a4ad-b384-4dcd-9ec7-9bf30a71ad03">
+
+**Profiler showcasing the state of the app with the micro-optimization strategy implementation:**
+
+_Performance:_
+
+<img width="1461" alt="image" src="https://github.com/pguatibonza/ISIS3510_202320_Team11/assets/54145170/950b4383-8a33-4cad-a10e-9fd29db34f7d">
+
+**Analysis of the results:**
+
+_Profiler Observations After Optimization:_
+
+A noticeable reduction in the height of the frame-rendering columns in the performance graph, indicating shorter frame rendering times.
+The red shader compilation columns started earlier, suggesting more efficient compilation and rendering processes.
+
+_Interpretation:_
+
+The reduced height of frame-rendering columns post-optimization suggests that the app now renders frames more efficiently. This improvement is likely due to the decreased workload on the framework in managing stateless widgets compared to stateful ones, especially when dealing with static content.
+
+The earlier appearance of shader compilation columns indicates that shaders are being compiled sooner in the app's lifecycle. This earlier compilation contributes to a smoother initial rendering experience, as shaders are prepared in advance for the upcoming rendering tasks.
+
+Overall, these changes contribute to a smoother and more responsive user interface, particularly in sections of the app with static content.
+
+_Conclusion:_
+
+This optimization demonstrates the importance of selecting the appropriate widget type based on the content's nature. By utilizing StatelessWidget for static content, the app benefits from reduced resource usage, optimized frame rendering times, and a more efficient initial loading process. This approach not only enhances the app's performance but also aligns with best practices in Flutter development for creating more maintainable and efficient applications
 
 
 ## Functionalities and Design Details
